@@ -1,0 +1,15 @@
+# 内部文档（含私有项目信息），不公开
+internal/
+# 密钥与本地配置
+.env
+*.key
+.claude/settings.local.json
+# 缓存与大文件
+cache/
+data/raw/
+data/fulltext/
+*.parquet
+*.duckdb
+__pycache__/
+.venv/
+.ipynb_checkpoints/
