@@ -41,14 +41,18 @@ CONTEXT_TYPES = ("Tissue", "Disease", "Topic")
 TYPE_ORDER = ["Platform", "Method", "AnalysisTask", "Dataset", "Tissue", "Disease", "Topic"]
 
 
-def load(kg, sources):
+def load(kg, sources, corpus_path=CORPUS):
     pe = pd.read_parquet(ROOT / "data" / "kg" / kg / "paper_entity.parquet")
     if sources:
         pe = pe[pe["source"].isin(sources)]
     pe["node"] = pe["ent_type"] + ":" + pe["ent_key"]
     # 按"工作"聚合：预印本和正式版算同一项工作，年份取组内最早的日期（build_corpus.py 的 work_id）
-    corpus = pd.read_parquet(CORPUS, columns=["pmid", "work_id", "work_date"])
-    pe = pe.merge(corpus, on="pmid", how="left")
+    cols = pd.read_parquet(corpus_path).columns
+    if "work_id" in cols:
+        corpus = pd.read_parquet(corpus_path, columns=["pmid", "work_id", "work_date"])
+        pe = pe.merge(corpus, on="pmid", how="left")
+    else:
+        pe["work_id"], pe["work_date"] = pe["pmid"], None
     pe["work_id"] = pe["work_id"].fillna(pe["pmid"])
     pe["wyear"] = pd.to_numeric(pe["work_date"].astype(str).str[:4], errors="coerce").fillna(pe["pub_year"])
     pe = pe[pe["wyear"].notna()]
@@ -191,10 +195,11 @@ def main():
     ap.add_argument("--mode", nargs="+", default=["pair", "triple"])
     ap.add_argument("--min-support", type=int, default=1)
     ap.add_argument("--max-cands", type=int, default=60000)
+    ap.add_argument("--corpus", default=str(CORPUS))
     args = ap.parse_args()
     rng = np.random.default_rng(0)
-    papers = load(args.kg, args.source)
-    corpus = pd.read_parquet(CORPUS, columns=["pmid", "title", "abstract"])
+    papers = load(args.kg, args.source, args.corpus)
+    corpus = pd.read_parquet(args.corpus, columns=["pmid", "title", "abstract"])
     texts = dict(zip(corpus.pmid, corpus.title.fillna("") + " " + corpus.abstract.fillna("")))
     print(f"论文 {len(papers)} 篇；年份 {papers.year.min()}–{papers.year.max()}")
 

@@ -83,5 +83,19 @@ python scripts/corpus/fetch_pubmed.py --name sc_spatial_atac --count-only     # 
 python scripts/corpus/fetch_pubmed.py --name sc_spatial_atac                  # → data/corpus/sc_spatial_atac_raw.parquet
 ```
 
-之后的步骤：用 DeepSeek 打 tracker 那套弱标签（参考 tracker 的 `scripts/batch_annotate.py`，复制到本项目再改）→ 第 2 步的摘要抽取 → 第 4 步建图（`--name kg_sc_spatial_atac`）→ E6：比较两个图谱上的预测效果、单篇成本、别名冲突。
-开始之前先补充受控任务词表里的单细胞任务（见 STATUS.md），并升级 schema 版本。
+之后的步骤（扩展领域只用 DeepSeek，不需要 tracker 弱标签，图谱完全来自抽取）：
+
+```bash
+# 6.1 生成抽取输入（同第 2 步，把语料换成 sc_spatial_atac_raw.parquet；category_tracker 留空）
+# 6.2 摘要抽取
+python scripts/deepseek/extract.py --input data/corpus/sc_spatial_atac_extract_input.jsonl --level abstract \
+    --out annotations/deepseek_abstract/sc_spatial_atac_extract-v1.jsonl --budget 400 --workers 8
+# 6.3 建图和预测：用 --corpus 指定扩展语料
+python scripts/kg/build_kg.py --source annotations/deepseek_abstract/sc_spatial_atac_extract-v1.jsonl \
+    --name kg_sc_spatial_atac --corpus data/corpus/sc_spatial_atac_raw.parquet
+python scripts/forecast/forecast.py --kg kg_sc_spatial_atac --name E6_expanded --corpus data/corpus/sc_spatial_atac_raw.parquet
+```
+
+- 规模约 7.7 万篇 × $0.0043 ≈ $330（按占位价格），务必先核实价格，用 `--limit` 分段跑。
+- E6 对比：同一套流程在两个领域上的单篇成本和耗时（`logs/llm_usage.jsonl`）、别名冲突数、预测效果；以及只在空间组学子集上评测时，加入单细胞文献能不能提升预测（"方法从单细胞迁移到空间组学"）。
+- 开始之前先补充受控任务词表里的单细胞任务（见 STATUS.md），升级到 schema v2，prompt_version 也要相应升级。

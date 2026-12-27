@@ -1,0 +1,28 @@
+{
+  "sources": [
+    "tracker",
+    "annotations/deepseek_abstract/silver400_extract-v1.jsonl",
+    "annotations/gold/gold_extract-v1.jsonl"
+  ],
+  "n_papers": 18798,
+  "n_paper_entity_edges": 72486,
+  "n_entity_relations": 261,
+  "entities_by_type": {
+    "Method": 455,
+    "Platform": 237,
+    "Dataset": 183,
+    "Disease": 169,
+    "AnalysisTask": 120,
+    "Tissue": 108,
+    "Topic": 17
+  },
+  "edges_by_rel": {
+    "PERFORMS_TASK": 43940,
+    "STUDIES": 17438,
+    "USES_PLATFORM": 10213,
+    "USES_METHOD": 506,
+    "PROPOSES": 185,
+    "USES_DATASET": 164,
+    "PRODUCES_DATASET": 40
+  }
+}

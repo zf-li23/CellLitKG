@@ -85,7 +85,7 @@ def from_jsonl(path: str, amap):
                 continue
             c, k = canon(amap, t["type"], t.get("norm") or t.get("mention"))
             if r.get("head") == "P":
-                pe.append({"pmid": rec["pmid"], "rel": r["type"], "ent_type": t["type"], "ent": c, "ent_key": k,
+                pe.append({"pmid": rec["pmid"], "rec_category": rec.get("category"), "rel": r["type"], "ent_type": t["type"], "ent": c, "ent_key": k,
                            "evidence": r.get("evidence"), "confidence": CONF.get(r.get("confidence")),
                            "source": source, "evidence_level": rec.get("evidence_level")})
             else:
@@ -104,8 +104,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--source", nargs="+", required=True)
     ap.add_argument("--name", required=True)
+    ap.add_argument("--corpus", default=str(CORPUS), help="语料 parquet（扩展领域用 data/corpus/<name>_raw.parquet）")
     args = ap.parse_args()
-    corpus = pd.read_parquet(CORPUS)
+    corpus = pd.read_parquet(args.corpus)
+    for col, default in (("pub_date", None), ("category", None), ("domains", ""), ("technology", ""), ("tags", ""),
+                         ("biological_topic", "")):
+        if col not in corpus:
+            corpus[col] = default
     amap = load_aliases()
     pe, ee = [], []
     for s in args.source:
@@ -117,6 +122,9 @@ def main():
             ee += b
     meta = corpus[["pmid", "pub_year", "pub_date", "category", "domains", "title"]]
     PE = pd.DataFrame(pe).merge(meta, on="pmid", how="left")
+    if "rec_category" in PE:  # 语料没有类别时（扩展领域），用抽取记录里模型判定的类别
+        PE["category"] = PE["category"].fillna(PE["rec_category"])
+        PE = PE.drop(columns=["rec_category"])
     EE = pd.DataFrame(ee, columns=["pmid", "rel", "head_type", "head", "head_key", "tail_type", "tail", "tail_key",
                                    "attrs", "evidence", "confidence", "source", "evidence_level"]
                       ).merge(meta, on="pmid", how="left")
