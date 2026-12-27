@@ -65,7 +65,9 @@ def run_one(item, level, system, user_tpl, model):
         kind = "全文节选：标题、摘要、Methods、Data availability、结果中的表格"
     user = user_tpl.format(evidence_level=level, pmid=item["pmid"], pub_year=item.get("pub_year"),
                            title=item["title"], text_kind=kind, text=text)
-    res = chat_json(system, user, item_id=f"{level}:{item['pmid']}", prompt_version=PROMPT_VERSION, model=model)
+    # 全文输入长、推理长：推理 token 也计入 max_tokens，8192 会截断 JSON（2026-12-28 实测 121/139 次截断）
+    res = chat_json(system, user, item_id=f"{level}:{item['pmid']}", prompt_version=PROMPT_VERSION, model=model,
+                    max_tokens=32768 if level == "fulltext" else 8192, max_retries=3 if level == "fulltext" else 5)
     if res["parsed"] is None:
         return None, ["JSON 解析失败"], res
     rec = fill_fields(res["parsed"], item, level, res.get("model", model))
@@ -111,7 +113,11 @@ def main():
                 continue
             if not res.get("cached"):
                 spent += cost_usd(res.get("usage", {}))
-            if rec is not None:
+            if rec is None:
+                fe.write(json.dumps({"pmid": x["pmid"], "errors": errs + [str(res.get("finish_reason"))]},
+                                    ensure_ascii=False) + "\n")
+                n_err += 1
+            else:
                 # 校验没通过的记录也保存（带 _validation_errors），评测时可以选择剔除或保留
                 if errs:
                     rec["_validation_errors"] = errs

@@ -21,6 +21,7 @@ import collections
 import json
 import math
 import random
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -44,14 +45,31 @@ def prep(a):
     random.Random(a.seed).shuffle(gold)
     AUD.mkdir(parents=True, exist_ok=True)
     n_rel = 0
+    rng = random.Random(a.seed)
     with open(AUD / "audit_sheet.jsonl", "w") as f:
         for g in gold[: a.n]:
             ents = {e["id"]: e for e in g.get("entities", [])}
             name = lambda i: "PAPER" if i == "P" else f"{ents.get(i, {}).get('type')}:{ents.get(i, {}).get('norm')}"
+            text = re.sub(r"\s+", " ", Path(paths[g["pmid"]]).read_text())
+            # 每篇最多 max_per_paper 条：按关系类型轮流抽，保证各类型都有
+            by_type = collections.defaultdict(list)
             for k, r in enumerate(g["relations"]):
+                by_type[r["type"]].append((k, r))
+            for v in by_type.values():
+                rng.shuffle(v)
+            picked = []
+            while len(picked) < a.max_per_paper and any(by_type.values()):
+                for t in sorted(by_type):
+                    if by_type[t] and len(picked) < a.max_per_paper:
+                        picked.append(by_type[t].pop())
+            for k, r in sorted(picked):
+                ev = re.sub(r"\s+", " ", r.get("evidence") or "")
+                i = text.find(ev) if ev else -1
+                ctx = text[max(0, i - 300): i + len(ev) + 300] if i >= 0 else None
                 f.write(json.dumps({"audit_id": f"{g['pmid']}-{k}", "pmid": g["pmid"], "fulltext_path": paths[g["pmid"]],
                                     "type": r["type"], "head": name(r["head"]), "tail": name(r["tail"]),
                                     "evidence": r.get("evidence"), "attrs": r.get("attrs"),
+                                    "evidence_found": i >= 0, "context": ctx,
                                     "verdict": None, "note": None}, ensure_ascii=False) + "\n")
                 n_rel += 1
     print(f"抽检 {min(a.n, len(gold))} 篇，{n_rel} 条关系 → {AUD / 'audit_sheet.jsonl'}")
@@ -89,6 +107,7 @@ def main():
     p.add_argument("--gold", required=True)
     p.add_argument("--inputs", required=True)
     p.add_argument("--n", type=int, default=20)
+    p.add_argument("--max-per-paper", type=int, default=12)
     p.add_argument("--seed", type=int, default=20261228)
     s = sub.add_parser("score")
     s.add_argument("--judged", required=True)

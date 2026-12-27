@@ -90,9 +90,12 @@ def chat_json(system: str, user: str, *, item_id: str, prompt_version: str, mode
                 f.write(json.dumps({"item_id": item_id, "prompt_version": prompt_version, "model": out["model"],
                                     "usage": usage, "cost_usd": round(cost_usd(usage), 6),
                                     "seconds": out["seconds"], "ts": time.strftime("%Y-%m-%dT%H:%M:%S")}) + "\n")
-            if parsed is None and attempt < max_retries:
-                last_err = "JSON 解析失败"
-                continue
+            if parsed is None:
+                last_err = f"JSON 解析失败（finish_reason={out['finish_reason']}，completion_tokens={usage.get('completion_tokens')}）"
+                if attempt < max_retries:
+                    continue
+                out["cached"] = False
+                return out  # 解析失败的结果不缓存，下次重跑会重新请求
             cp.parent.mkdir(parents=True, exist_ok=True)
             cp.write_text(json.dumps(out, ensure_ascii=False))
             out["cached"] = False
