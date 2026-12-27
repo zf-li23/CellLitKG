@@ -1,0 +1,26 @@
+{"pmid": "39787997", "errors": ["e1: bad Platform.modality"]}
+{"pmid": "37468587", "errors": ["USES_DATASET: illegal head/tail P(P)->e2(Platform)", "USES_DATASET: evidence required", "STUDIES: evidence not an exact substring: 588 arteries within intact decidua from 66 individuals betwe"]}
+{"pmid": "33745888", "errors": ["STUDIES: evidence not an exact substring: We evaluated neutrophil phenotype and function using in vitr", "PERFORMS_TASK: evidence not an exact substring: We evaluated neutrophil phenotype and function using in vitr"]}
+{"pmid": "37642290", "errors": ["STUDIES: evidence not an exact substring: the m7G modification patterns in head and neck squamous cell"]}
+{"pmid": "37343324", "errors": ["PERFORMS_TASK: evidence not an exact substring: we eventually selected the indicators and built a comprehens"]}
+{"pmid": "41372421", "errors": ["e6: mention not in text: spatial CITE-seq", "USES_PLATFORM: evidence not an exact substring: it uncovers co-localized molecule correlations in spatial CI"]}
+{"pmid": "31848351", "errors": ["duplicate relation ('PERFORMS_TASK', 'P', 'e8')"]}
+{"pmid": "38862516", "errors": ["PERFORMS_TASK: evidence not an exact substring: In I4 single-cell multi-omics data, we identified a \"spacefl"]}
+{"pmid": "40269964", "errors": ["e6: mention not in text: CD3 + T-cell distance", "PERFORMS_TASK: evidence not an exact substring: CD3 + T-cell distance was significantly higher in EMD, refle"]}
+{"pmid": "41122166", "errors": ["e1: bad Platform.modality"]}
+{"pmid": "41256699", "errors": ["PERFORMS_TASK: evidence not an exact substring: we identify transcriptionally plastic centroacinar-like cell"]}
+{"pmid": "40719080", "errors": ["USES_PLATFORM: evidence not an exact substring: single-cell ATAC sequencing suggests that a cis-regulatory r", "PERFORMS_TASK: evidence not an exact substring: a cis-regulatory region, located 4 kb proximal to the Myog p"]}
+{"pmid": "40366019", "errors": ["COMPARES: evidence not an exact substring: We showcase here CausalCCC on different single-cell and spat", "COMPARES: evidence not an exact substring: We showcase here CausalCCC on different single-cell and spat", "COMPARES: evidence not an exact substring: We showcase here CausalCCC on different single-cell and spat"]}
+{"pmid": "42709043", "errors": ["USES_PLATFORM: evidence not an exact substring: Pseudospots mimicking 55 μm Visium spots were generated from", "STUDIES: evidence not an exact substring: deconvolution of Breast Cancer Spatial Transcriptomics Datas", "PERFORMS_TASK: evidence not an exact substring: Pseudospots mimicking 55 μm Visium spots were generated from"]}
+{"pmid": "42331557", "errors": ["duplicate relation ('COMPARES', 'e1', 'e2')"]}
+{"pmid": "42487511", "errors": ["e1: mention not in text: spatial transcriptomics"]}
+{"pmid": "37185232", "errors": ["PERFORMS_TASK: evidence not an exact substring: was associated with worse overall survival (OS) and cancer-s"]}
+{"pmid": "42658029", "errors": ["e4: bad Method.kind", "e5: bad Method.kind"]}
+{"pmid": "39639369", "errors": ["USES_PLATFORM: evidence not an exact substring: More integrin αV + cells are observed in immunotherapy expos", "PERFORMS_TASK: evidence not an exact substring: More integrin αV + cells are observed in immunotherapy expos"]}
+{"pmid": "34806041", "errors": ["USES_PLATFORM: evidence not an exact substring: This is followed by the ViewRNA single-molecule fluorescence"]}
+{"pmid": "42942149", "errors": ["e1: mention not in text: CCCVieW", "PROPOSES: evidence not an exact substring: CCCVieW also includes MuCIA, a Tweedie regression-based stat", "PERFORMS_TASK: evidence not an exact substring: CCCVieW uses a unified cell-type annotation workflow"]}
+{"pmid": "42611564", "errors": ["STUDIES: illegal head/tail P(P)->e11(None)"]}
+{"pmid": "37811897", "errors": ["PROPOSES: evidence not an exact substring: an integrated spatial omics resource in cancer (SORC", "USES_PLATFORM: evidence not an exact substring: we matched reference single-cell RNA sequencing data in the "]}
+{"pmid": "38092913", "errors": ["e1: bad Platform.modality", "e4: mention not in text: SMART-seq2", "USES_PLATFORM: evidence not an exact substring: predicted alternative gene isoform expression observed in a "]}
+{"pmid": "40473310", "errors": ["USES_PLATFORM: evidence not an exact substring: nanostring GeoMx spatial transcriptomics"]}
+{"pmid": "40410053", "errors": ["e11: mention not in text: spatial multiomics"]}

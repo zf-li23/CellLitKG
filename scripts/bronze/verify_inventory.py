@@ -143,7 +143,7 @@ def main():
         if res["corpus_match"]:
             row = corpus[corpus["pmid"] == res["corpus_match"]["pmid"]].iloc[0]
             found.append(("corpus", res["corpus_match"]["score"], int(row["pub_year"]) if pd.notna(row["pub_year"]) else None,
-                          (row["doi"] or "").lower() or None))
+                          (row["doi"].lower() if isinstance(row["doi"], str) and row["doi"] else None)))
         title_hits = [x for x in found if x[1] >= 90]
         if not title_hits:
             verdict = "not_found"

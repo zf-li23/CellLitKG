@@ -9,7 +9,13 @@ gold_priority arithmetic, and that every `evidence` is an exact substring of tit
 """
 import argparse
 import json
+import re
 import sys
+
+
+def _ws(s):
+    """统一各种 Unicode 空白（不间断空格、窄空格等）为普通空格，避免逐字检查误报。"""
+    return re.sub(r"\s+", " ", s.replace("\u00a0", " ").replace("\u2009", " ").replace("\u202f", " "))
 
 CATEGORIES = {"Research", "Technology", "Benchmark", "Review", "Data Resource", "Protocol"}
 SCOPE = {"core", "applied", "peripheral"}
@@ -69,7 +75,7 @@ def check(rec, src):
         errs.append("bad familiarity")
     text = None
     if src is not None:
-        text = (src.get("title") or "") + "\n" + (src.get("abstract") or "")
+        text = _ws((src.get("title") or "") + "\n" + (src.get("abstract") or ""))
     ents = {}
     for e in rec["entities"]:
         if e.get("type") not in ETYPES:
@@ -87,7 +93,7 @@ def check(rec, src):
                 errs.append(f"{e['id']}: bad modalities")
         if e.get("type") == "Platform" and a.get("modality") not in MODALITIES:
             errs.append(f"{e['id']}: bad Platform.modality")
-        if lvl == "abstract" and text is not None and e.get("mention") and e["mention"] not in text:
+        if lvl in ("abstract", "fulltext") and text is not None and e.get("mention") and _ws(e["mention"]) not in text:
             errs.append(f"{e['id']}: mention not in text: {e['mention'][:60]}")
     if rec["in_scope"] == "peripheral" and rec["relations"]:
         errs.append("peripheral paper must have no relations")
@@ -114,7 +120,7 @@ def check(rec, src):
                 errs.append(f"{t}: evidence required")
             elif len(ev) > 300:
                 errs.append(f"{t}: evidence >300 chars")
-            elif lvl == "abstract" and text is not None and ev not in text:
+            elif lvl in ("abstract", "fulltext") and text is not None and _ws(ev) not in text:
                 errs.append(f"{t}: evidence not an exact substring: {ev[:60]}")
         elif ev is not None:
             errs.append(f"{t}: evidence must be null at level {lvl}")

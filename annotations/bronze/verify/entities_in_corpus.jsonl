@@ -1,0 +1,420 @@
+{"name": "cell2location", "type": "Method", "claimed_year": null, "n_papers": 27, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "SpatialDWLS", "type": "Method", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "RCTD", "type": "Method", "claimed_year": null, "n_papers": 45, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "Stereoscope", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2026, "file": "benchmarks.jsonl"}
+{"name": "SPOTlight", "type": "Method", "claimed_year": null, "n_papers": 11, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "DestVI", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "STRIDE", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "Seurat v3", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "DSTG", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "Tangram", "type": "Method", "claimed_year": null, "n_papers": 15, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "gimVI", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "SpaGE", "type": "Method", "claimed_year": null, "n_papers": 4, "first_year_in_corpus": 2020, "file": "benchmarks.jsonl"}
+{"name": "LIGER", "type": "Method", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2020, "file": "benchmarks.jsonl"}
+{"name": "novoSpaRc", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "SpaOTsc", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "stPlus", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "CARD", "type": "Method", "claimed_year": null, "n_papers": 28, "first_year_in_corpus": 2017, "file": "benchmarks.jsonl"}
+{"name": "SpatialDecon", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "Redeconve", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "MuSiC", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2026, "file": "benchmarks.jsonl"}
+{"name": "STdeconvolve", "type": "Method", "claimed_year": null, "n_papers": 5, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "BayesSpace", "type": "Method", "claimed_year": null, "n_papers": 7, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "SpaGCN", "type": "Method", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "STAGATE", "type": "Method", "claimed_year": null, "n_papers": 11, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "GraphST", "type": "Method", "claimed_year": null, "n_papers": 12, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "SEDR", "type": "Method", "claimed_year": null, "n_papers": 8, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "CCST", "type": "Method", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "DeepST", "type": "Method", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "conST", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2026, "file": "benchmarks.jsonl"}
+{"name": "SpaceFlow", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "stLearn", "type": "Method", "claimed_year": null, "n_papers": 7, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "BASS", "type": "Method", "claimed_year": null, "n_papers": 4, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "SpatialPCA", "type": "Method", "claimed_year": null, "n_papers": 4, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "DR-SC", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "PRECAST", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "Giotto", "type": "Method", "claimed_year": null, "n_papers": 7, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "Louvain/Leiden clustering", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "PASTE", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "PASTE2", "type": "Method", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "STAligner", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "SPIRAL", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "GPSA", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2024, "file": "benchmarks.jsonl"}
+{"name": "Harmony", "type": "Method", "claimed_year": null, "n_papers": 29, "first_year_in_corpus": 2019, "file": "benchmarks.jsonl"}
+{"name": "SpatialDE", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "SPARK", "type": "Method", "claimed_year": null, "n_papers": 7, "first_year_in_corpus": 2020, "file": "benchmarks.jsonl"}
+{"name": "SPARK-X", "type": "Method", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "nnSVG", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "SOMDE", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "sepal", "type": "Method", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "MERINGUE", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "Moran's I", "type": "Method", "claimed_year": null, "n_papers": 18, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "scGCO", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "trendsceek", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2018, "file": "benchmarks.jsonl"}
+{"name": "CellPhoneDB", "type": "Method", "claimed_year": null, "n_papers": 18, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "CellChat", "type": "Method", "claimed_year": null, "n_papers": 181, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "SingleCellSignalR", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2025, "file": "benchmarks.jsonl"}
+{"name": "Connectome", "type": "Method", "claimed_year": null, "n_papers": 6, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "NicheNet", "type": "Method", "claimed_year": null, "n_papers": 33, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "iTALK", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "LIANA", "type": "Method", "claimed_year": null, "n_papers": 7, "first_year_in_corpus": 2024, "file": "benchmarks.jsonl"}
+{"name": "CytoTalk", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "Slingshot", "type": "Method", "claimed_year": null, "n_papers": 7, "first_year_in_corpus": 2024, "file": "benchmarks.jsonl"}
+{"name": "PAGA", "type": "Method", "claimed_year": null, "n_papers": 5, "first_year_in_corpus": 2024, "file": "benchmarks.jsonl"}
+{"name": "Monocle", "type": "Method", "claimed_year": null, "n_papers": 23, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "Monocle 3", "type": "Method", "claimed_year": null, "n_papers": 4, "first_year_in_corpus": 2024, "file": "benchmarks.jsonl"}
+{"name": "Diffusion pseudotime (DPT)", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2024, "file": "benchmarks.jsonl"}
+{"name": "scANVI", "type": "Method", "claimed_year": null, "n_papers": 4, "first_year_in_corpus": 2026, "file": "benchmarks.jsonl"}
+{"name": "Scanorama", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "scVI", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2025, "file": "benchmarks.jsonl"}
+{"name": "BBKNN", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2026, "file": "benchmarks.jsonl"}
+{"name": "MNN (fastMNN)", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "scGPT", "type": "Method", "claimed_year": null, "n_papers": 5, "first_year_in_corpus": 2025, "file": "benchmarks.jsonl"}
+{"name": "Geneformer", "type": "Method", "claimed_year": null, "n_papers": 5, "first_year_in_corpus": 2025, "file": "benchmarks.jsonl"}
+{"name": "U-Net", "type": "Method", "claimed_year": null, "n_papers": 6, "first_year_in_corpus": 2020, "file": "benchmarks.jsonl"}
+{"name": "Cellpose", "type": "Method", "claimed_year": null, "n_papers": 9, "first_year_in_corpus": 2026, "file": "benchmarks.jsonl"}
+{"name": "StarDist", "type": "Method", "claimed_year": null, "n_papers": 8, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "Mesmer (DeepCell)", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "CellProfiler", "type": "Method", "claimed_year": null, "n_papers": 14, "first_year_in_corpus": 2019, "file": "benchmarks.jsonl"}
+{"name": "ilastik", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2019, "file": "benchmarks.jsonl"}
+{"name": "Baysor", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "pciSeq", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "Watershed segmentation", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "UNI", "type": "Method", "claimed_year": null, "n_papers": 4, "first_year_in_corpus": 2025, "file": "benchmarks.jsonl"}
+{"name": "CONCH", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2025, "file": "benchmarks.jsonl"}
+{"name": "CTransPath", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "Phikon", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2026, "file": "benchmarks.jsonl"}
+{"name": "Prov-GigaPath", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "Virchow", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2025, "file": "benchmarks.jsonl"}
+{"name": "PLIP", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "Visium", "type": "Platform", "claimed_year": null, "n_papers": 589, "first_year_in_corpus": 2020, "file": "benchmarks.jsonl"}
+{"name": "Stereo-seq", "type": "Platform", "claimed_year": null, "n_papers": 133, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "Slide-seqV2", "type": "Platform", "claimed_year": null, "n_papers": 18, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "DBiT-seq", "type": "Platform", "claimed_year": null, "n_papers": 9, "first_year_in_corpus": 2020, "file": "benchmarks.jsonl"}
+{"name": "Seq-Scope", "type": "Platform", "claimed_year": null, "n_papers": 12, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "HDST", "type": "Platform", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2021, "file": "benchmarks.jsonl"}
+{"name": "Xenium", "type": "Platform", "claimed_year": null, "n_papers": 279, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "CosMx SMI", "type": "Platform", "claimed_year": null, "n_papers": 14, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "MERSCOPE", "type": "Platform", "claimed_year": null, "n_papers": 22, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "Visium HD", "type": "Platform", "claimed_year": null, "n_papers": 109, "first_year_in_corpus": 2024, "file": "benchmarks.jsonl"}
+{"name": "GEARS", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2024, "file": "benchmarks.jsonl"}
+{"name": "scFoundation", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2026, "file": "benchmarks.jsonl"}
+{"name": "ST-Net", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "HisToGene", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "Hist2ST", "type": "Method", "claimed_year": null, "n_papers": 2, "first_year_in_corpus": 2022, "file": "benchmarks.jsonl"}
+{"name": "BLEEP", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "benchmarks.jsonl"}
+{"name": "THItoGene", "type": "Method", "claimed_year": null, "n_papers": 1, "first_year_in_corpus": 2023, "file": "benchmarks.jsonl"}
+{"name": "Spatial Transcriptomics (ST)", "type": "Platform", "claimed_year": null, "n_papers": 27, "first_year_in_corpus": 2018, "file": "datasets.jsonl"}
+{"name": "MERFISH", "type": "Platform", "claimed_year": null, "n_papers": 185, "first_year_in_corpus": 2016, "file": "datasets.jsonl"}
+{"name": "osmFISH", "type": "Platform", "claimed_year": null, "n_papers": 9, "first_year_in_corpus": 2018, "file": "datasets.jsonl"}
+{"name": "seqFISH+", "type": "Platform", "claimed_year": null, "n_papers": 16, "first_year_in_corpus": 2019, "file": "datasets.jsonl"}
+{"name": "seqFISH", "type": "Platform", "claimed_year": null, "n_papers": 49, "first_year_in_corpus": 2016, "file": "datasets.jsonl"}
+{"name": "STARmap", "type": "Platform", "claimed_year": null, "n_papers": 26, "first_year_in_corpus": 2020, "file": "datasets.jsonl"}
+{"name": "Slide-seq", "type": "Platform", "claimed_year": null, "n_papers": 44, "first_year_in_corpus": 2021, "file": "datasets.jsonl"}
+{"name": "MIBI-TOF", "type": "Platform", "claimed_year": null, "n_papers": 20, "first_year_in_corpus": 2018, "file": "datasets.jsonl"}
+{"name": "IMC", "type": "Platform", "claimed_year": null, "n_papers": 270, "first_year_in_corpus": 2017, "file": "datasets.jsonl"}
+{"name": "CODEX", "type": "Platform", "claimed_year": null, "n_papers": 103, "first_year_in_corpus": 2020, "file": "datasets.jsonl"}
+{"name": "Multiplexed imaging (unspecified)", "type": "Platform", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "datasets.jsonl"}
+{"name": "SLAT", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_alignment_integration.jsonl"}
+{"name": "STalign", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_alignment_integration.jsonl"}
+{"name": "moscot", "type": "Method", "claimed_year": 2025, "n_papers": 2, "first_year_in_corpus": 2025, "file": "methods_alignment_integration.jsonl"}
+{"name": "CAST", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2022, "file": "methods_alignment_integration.jsonl"}
+{"name": "STitch3D", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_alignment_integration.jsonl"}
+{"name": "Spateo", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2024, "file": "methods_alignment_integration.jsonl"}
+{"name": "Seurat v5", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2026, "file": "methods_alignment_integration.jsonl"}
+{"name": "Seurat v4 (WNN)", "type": "Method", "claimed_year": null, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_alignment_integration.jsonl"}
+{"name": "scvi-tools", "type": "Method", "claimed_year": 2022, "n_papers": 3, "first_year_in_corpus": 2022, "file": "methods_alignment_integration.jsonl"}
+{"name": "scArches", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_alignment_integration.jsonl"}
+{"name": "STUtility", "type": "Method", "claimed_year": 2021, "n_papers": 2, "first_year_in_corpus": 2020, "file": "methods_alignment_integration.jsonl"}
+{"name": "Eggplant", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_alignment_integration.jsonl"}
+{"name": "DeST-OT", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2024, "file": "methods_alignment_integration.jsonl"}
+{"name": "INSTINCT", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_alignment_integration.jsonl"}
+{"name": "CellPhoneDB v5", "type": "Method", "claimed_year": 2025, "n_papers": 2, "first_year_in_corpus": 2025, "file": "methods_ccc.jsonl"}
+{"name": "CellChat v2", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_ccc.jsonl"}
+{"name": "MultiNicheNet", "type": "Method", "claimed_year": 2023, "n_papers": 3, "first_year_in_corpus": 2026, "file": "methods_ccc.jsonl"}
+{"name": "LIANA+", "type": "Method", "claimed_year": 2024, "n_papers": 4, "first_year_in_corpus": 2024, "file": "methods_ccc.jsonl"}
+{"name": "COMMOT", "type": "Method", "claimed_year": 2023, "n_papers": 5, "first_year_in_corpus": 2023, "file": "methods_ccc.jsonl"}
+{"name": "SpaTalk", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_ccc.jsonl"}
+{"name": "NCEM", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_ccc.jsonl"}
+{"name": "MISTy", "type": "Method", "claimed_year": 2022, "n_papers": 13, "first_year_in_corpus": 2022, "file": "methods_ccc.jsonl"}
+{"name": "SVCA", "type": "Method", "claimed_year": 2019, "n_papers": 1, "first_year_in_corpus": 2019, "file": "methods_ccc.jsonl"}
+{"name": "DeepLinc", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_ccc.jsonl"}
+{"name": "SpatialDM", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_ccc.jsonl"}
+{"name": "Tensor-cell2cell", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_ccc.jsonl"}
+{"name": "HoloNet", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_ccc.jsonl"}
+{"name": "FlowSig", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_ccc.jsonl"}
+{"name": "Niche-DE", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_ccc.jsonl"}
+{"name": "CellNeighborEX", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_ccc.jsonl"}
+{"name": "NICHES", "type": "Method", "claimed_year": 2023, "n_papers": 5, "first_year_in_corpus": 2023, "file": "methods_ccc.jsonl"}
+{"name": "DIALOGUE", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_ccc.jsonl"}
+{"name": "spaCI", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_ccc.jsonl"}
+{"name": "CellAgentChat", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_ccc.jsonl"}
+{"name": "Scriabin", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2022, "file": "methods_ccc.jsonl"}
+{"name": "SpaCeNet", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_ccc.jsonl"}
+{"name": "PhenoGraph", "type": "Method", "claimed_year": 2015, "n_papers": 5, "first_year_in_corpus": 2022, "file": "methods_cell_annotation.jsonl"}
+{"name": "FlowSOM", "type": "Method", "claimed_year": 2015, "n_papers": 3, "first_year_in_corpus": 2025, "file": "methods_cell_annotation.jsonl"}
+{"name": "CELESTA", "type": "Method", "claimed_year": 2022, "n_papers": 3, "first_year_in_corpus": 2022, "file": "methods_cell_annotation.jsonl"}
+{"name": "Astir", "type": "Method", "claimed_year": 2021, "n_papers": 1, "first_year_in_corpus": 2021, "file": "methods_cell_annotation.jsonl"}
+{"name": "STELLAR", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_cell_annotation.jsonl"}
+{"name": "CellSighter", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_cell_annotation.jsonl"}
+{"name": "MAPS", "type": "Method", "claimed_year": 2023, "n_papers": 4, "first_year_in_corpus": 2016, "file": "methods_cell_annotation.jsonl"}
+{"name": "CellTypist", "type": "Method", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2026, "file": "methods_cell_annotation.jsonl"}
+{"name": "SingleR", "type": "Method", "claimed_year": 2019, "n_papers": 8, "first_year_in_corpus": 2023, "file": "methods_cell_annotation.jsonl"}
+{"name": "Azimuth", "type": "Method", "claimed_year": 2021, "n_papers": 3, "first_year_in_corpus": 2025, "file": "methods_cell_annotation.jsonl"}
+{"name": "Insitutype", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_cell_annotation.jsonl"}
+{"name": "Garnett", "type": "Method", "claimed_year": 2019, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_cell_annotation.jsonl"}
+{"name": "scmap", "type": "Method", "claimed_year": 2018, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_cell_annotation.jsonl"}
+{"name": "Pixie", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_cell_annotation.jsonl"}
+{"name": "Scyan", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_cell_annotation.jsonl"}
+{"name": "HE2RNA", "type": "Method", "claimed_year": 2020, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_cross_modal.jsonl"}
+{"name": "DeepSpaCE", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_cross_modal.jsonl"}
+{"name": "Loki / OmiCLIP", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_cross_modal.jsonl"}
+{"name": "GHIST", "type": "Method", "claimed_year": 2025, "n_papers": 2, "first_year_in_corpus": 2025, "file": "methods_cross_modal.jsonl"}
+{"name": "Stem (diffusion)", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_cross_modal.jsonl"}
+{"name": "C-SIDE", "type": "Method", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2022, "file": "methods_deconvolution.jsonl"}
+{"name": "DWLS", "type": "Method", "claimed_year": 2019, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_deconvolution.jsonl"}
+{"name": "CIBERSORTx", "type": "Method", "claimed_year": 2019, "n_papers": 20, "first_year_in_corpus": 2022, "file": "methods_deconvolution.jsonl"}
+{"name": "BayesPrism", "type": "Method", "claimed_year": 2022, "n_papers": 8, "first_year_in_corpus": 2022, "file": "methods_deconvolution.jsonl"}
+{"name": "MIA", "type": "Method", "claimed_year": 2020, "n_papers": 21, "first_year_in_corpus": 2022, "file": "methods_deconvolution.jsonl"}
+{"name": "NMFreg", "type": "Method", "claimed_year": 2019, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_deconvolution.jsonl"}
+{"name": "CellDART", "type": "Method", "claimed_year": 2022, "n_papers": 3, "first_year_in_corpus": 2022, "file": "methods_deconvolution.jsonl"}
+{"name": "CytoSPACE", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "SpaCET", "type": "Method", "claimed_year": 2023, "n_papers": 4, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "EnDecon", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "STdGCN", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "SPACEL", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "SpatialScope", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "TACCO", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2026, "file": "methods_deconvolution.jsonl"}
+{"name": "SONAR", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "Spotiphy", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2025, "file": "methods_deconvolution.jsonl"}
+{"name": "POLARIS", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "Celloscope", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_deconvolution.jsonl"}
+{"name": "scBERT", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_foundation_models.jsonl"}
+{"name": "UCE", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_foundation_models.jsonl"}
+{"name": "GeneCompass", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_foundation_models.jsonl"}
+{"name": "scPRINT", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "CellPLM", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "Nicheformer", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_foundation_models.jsonl"}
+{"name": "scGPT-spatial", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "Cell2Sentence", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "C2S-Scale", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "GenePT", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_foundation_models.jsonl"}
+{"name": "scMulan", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "TranscriptFormer", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "State", "type": "Method", "claimed_year": 2025, "n_papers": 65, "first_year_in_corpus": 2017, "file": "methods_foundation_models.jsonl"}
+{"name": "CellFM", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "KRONOS", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_foundation_models.jsonl"}
+{"name": "VirTues", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_foundation_models.jsonl"}
+{"name": "CELLama", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_foundation_models.jsonl"}
+{"name": "SToFM", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "stFormer", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_foundation_models.jsonl"}
+{"name": "GET (General Expression Transformer)", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_foundation_models.jsonl"}
+{"name": "SCENIC", "type": "Method", "claimed_year": 2017, "n_papers": 35, "first_year_in_corpus": 2023, "file": "methods_grn_coexpression.jsonl"}
+{"name": "pySCENIC", "type": "Method", "claimed_year": 2020, "n_papers": 9, "first_year_in_corpus": 2023, "file": "methods_grn_coexpression.jsonl"}
+{"name": "SCENIC+", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_grn_coexpression.jsonl"}
+{"name": "CellOracle", "type": "Method", "claimed_year": 2023, "n_papers": 3, "first_year_in_corpus": 2024, "file": "methods_grn_coexpression.jsonl"}
+{"name": "WGCNA", "type": "Method", "claimed_year": 2008, "n_papers": 121, "first_year_in_corpus": 2020, "file": "methods_grn_coexpression.jsonl"}
+{"name": "hdWGCNA", "type": "Method", "claimed_year": 2023, "n_papers": 47, "first_year_in_corpus": 2023, "file": "methods_grn_coexpression.jsonl"}
+{"name": "SpaceX", "type": "Method", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2022, "file": "methods_grn_coexpression.jsonl"}
+{"name": "GRNBoost2", "type": "Method", "claimed_year": 2019, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_grn_coexpression.jsonl"}
+{"name": "SpaGRN", "type": "Method", "claimed_year": 2025, "n_papers": 2, "first_year_in_corpus": 2025, "file": "methods_grn_coexpression.jsonl"}
+{"name": "NSF (nonnegative spatial factorization)", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_grn_coexpression.jsonl"}
+{"name": "Smoother", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_grn_coexpression.jsonl"}
+{"name": "QuPath", "type": "Method", "claimed_year": 2017, "n_papers": 52, "first_year_in_corpus": 2020, "file": "methods_image_processing.jsonl"}
+{"name": "MCMICRO", "type": "Method", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2022, "file": "methods_image_processing.jsonl"}
+{"name": "ASHLAR", "type": "Method", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2019, "file": "methods_image_processing.jsonl"}
+{"name": "steinbock", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_image_processing.jsonl"}
+{"name": "IMCSegmentationPipeline", "type": "Method", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_image_processing.jsonl"}
+{"name": "starfish", "type": "Method", "claimed_year": 2019, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_image_processing.jsonl"}
+{"name": "napari", "type": "Method", "claimed_year": 2019, "n_papers": 10, "first_year_in_corpus": 2023, "file": "methods_image_processing.jsonl"}
+{"name": "Fiji", "type": "Method", "claimed_year": 2012, "n_papers": 5, "first_year_in_corpus": 2024, "file": "methods_image_processing.jsonl"}
+{"name": "BaSiC", "type": "Method", "claimed_year": 2017, "n_papers": 1, "first_year_in_corpus": 2019, "file": "methods_image_processing.jsonl"}
+{"name": "Vitessce", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_image_processing.jsonl"}
+{"name": "TissUUmaps", "type": "Method", "claimed_year": 2023, "n_papers": 4, "first_year_in_corpus": 2023, "file": "methods_image_processing.jsonl"}
+{"name": "histoCAT", "type": "Method", "claimed_year": 2017, "n_papers": 3, "first_year_in_corpus": 2019, "file": "methods_image_processing.jsonl"}
+{"name": "IMC-Denoise", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_image_processing.jsonl"}
+{"name": "Spotiflow", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_image_processing.jsonl"}
+{"name": "Big-FISH", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_image_processing.jsonl"}
+{"name": "DistMap", "type": "Method", "claimed_year": 2017, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_imputation_mapping.jsonl"}
+{"name": "Seurat (v1 spatial mapping)", "type": "Method", "claimed_year": 2015, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_imputation_mapping.jsonl"}
+{"name": "XFuse", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_imputation_mapping.jsonl"}
+{"name": "iStar", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2024, "file": "methods_imputation_mapping.jsonl"}
+{"name": "TESLA", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_imputation_mapping.jsonl"}
+{"name": "Sprod", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_imputation_mapping.jsonl"}
+{"name": "ENVI", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_imputation_mapping.jsonl"}
+{"name": "CellTrek", "type": "Method", "claimed_year": 2022, "n_papers": 6, "first_year_in_corpus": 2022, "file": "methods_imputation_mapping.jsonl"}
+{"name": "CeLEry", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_imputation_mapping.jsonl"}
+{"name": "uniPort", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_imputation_mapping.jsonl"}
+{"name": "stDiff", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_imputation_mapping.jsonl"}
+{"name": "SpaIM", "type": "Method", "claimed_year": 2025, "n_papers": 3, "first_year_in_corpus": 2025, "file": "methods_imputation_mapping.jsonl"}
+{"name": "Perler", "type": "Method", "claimed_year": 2021, "n_papers": 1, "first_year_in_corpus": 2021, "file": "methods_imputation_mapping.jsonl"}
+{"name": "Cardinal", "type": "Method", "claimed_year": 2015, "n_papers": 3, "first_year_in_corpus": 2019, "file": "methods_metabolic_mapping.jsonl"}
+{"name": "METASPACE", "type": "Method", "claimed_year": 2017, "n_papers": 12, "first_year_in_corpus": 2020, "file": "methods_metabolic_mapping.jsonl"}
+{"name": "SpaceM", "type": "Method", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_metabolic_mapping.jsonl"}
+{"name": "scFEA", "type": "Method", "claimed_year": 2021, "n_papers": 3, "first_year_in_corpus": 2021, "file": "methods_metabolic_mapping.jsonl"}
+{"name": "Compass", "type": "Method", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_metabolic_mapping.jsonl"}
+{"name": "msiPL", "type": "Method", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_metabolic_mapping.jsonl"}
+{"name": "SCiLS Lab", "type": "Method", "claimed_year": 2012, "n_papers": 4, "first_year_in_corpus": 2017, "file": "methods_metabolic_mapping.jsonl"}
+{"name": "MSiReader", "type": "Method", "claimed_year": 2013, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_metabolic_mapping.jsonl"}
+{"name": "MOFA+", "type": "Method", "claimed_year": 2020, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_multiomics.jsonl"}
+{"name": "MEFISTO", "type": "Method", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2022, "file": "methods_multiomics.jsonl"}
+{"name": "totalVI", "type": "Method", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_multiomics.jsonl"}
+{"name": "MultiVI", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_multiomics.jsonl"}
+{"name": "GLUE", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_multiomics.jsonl"}
+{"name": "MaxFuse", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_multiomics.jsonl"}
+{"name": "MISO", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_multiomics.jsonl"}
+{"name": "COSMOS (spatial multi-omics)", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_multiomics.jsonl"}
+{"name": "SpaMosaic", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_multiomics.jsonl"}
+{"name": "PRAGA", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_multiomics.jsonl"}
+{"name": "ArchR", "type": "Method", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_multiomics.jsonl"}
+{"name": "Signac", "type": "Method", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_multiomics.jsonl"}
+{"name": "MUON", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_multiomics.jsonl"}
+{"name": "Cellular Neighborhoods (CN)", "type": "Method", "claimed_year": 2020, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_niche_statistics.jsonl"}
+{"name": "Tissue schematics", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_niche_statistics.jsonl"}
+{"name": "Spatial-LDA", "type": "Method", "claimed_year": 2020, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_niche_statistics.jsonl"}
+{"name": "CytoCommunity", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_niche_statistics.jsonl"}
+{"name": "NicheCompass", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_niche_statistics.jsonl"}
+{"name": "Squidpy", "type": "Method", "claimed_year": 2022, "n_papers": 6, "first_year_in_corpus": 2022, "file": "methods_niche_statistics.jsonl"}
+{"name": "Scanpy", "type": "Method", "claimed_year": null, "n_papers": 11, "first_year_in_corpus": 2023, "file": "methods_niche_statistics.jsonl"}
+{"name": "spatstat", "type": "Method", "claimed_year": 2005, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_niche_statistics.jsonl"}
+{"name": "SPIAT", "type": "Method", "claimed_year": 2023, "n_papers": 3, "first_year_in_corpus": 2023, "file": "methods_niche_statistics.jsonl"}
+{"name": "scimap", "type": "Method", "claimed_year": 2024, "n_papers": 3, "first_year_in_corpus": 2024, "file": "methods_niche_statistics.jsonl"}
+{"name": "imcRtools", "type": "Method", "claimed_year": 2023, "n_papers": 3, "first_year_in_corpus": 2022, "file": "methods_niche_statistics.jsonl"}
+{"name": "Voyager", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_niche_statistics.jsonl"}
+{"name": "GraphCompass", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_niche_statistics.jsonl"}
+{"name": "ONTraC", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_niche_statistics.jsonl"}
+{"name": "Ripley's K", "type": "Method", "claimed_year": 1977, "n_papers": 10, "first_year_in_corpus": 2021, "file": "methods_niche_statistics.jsonl"}
+{"name": "scNiche", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_niche_statistics.jsonl"}
+{"name": "SpatialData", "type": "Method", "claimed_year": 2025, "n_papers": 4, "first_year_in_corpus": 2024, "file": "methods_niche_statistics.jsonl"}
+{"name": "Space Ranger", "type": "Method", "claimed_year": 2019, "n_papers": 8, "first_year_in_corpus": 2023, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "ST Pipeline", "type": "Method", "claimed_year": 2017, "n_papers": 1, "first_year_in_corpus": 2017, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "spacemake", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "SpatialExperiment", "type": "Method", "claimed_year": 2022, "n_papers": 7, "first_year_in_corpus": 2022, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "spatialLIBD", "type": "Method", "claimed_year": 2022, "n_papers": 5, "first_year_in_corpus": 2021, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "SpotClean", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "SCTransform", "type": "Method", "claimed_year": 2019, "n_papers": 3, "first_year_in_corpus": 2024, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "Stereopy", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2025, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "SAW (Stereo-seq Analysis Workflow)", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "Xenium Ranger", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "SpotSweeper", "type": "Method", "claimed_year": 2025, "n_papers": 4, "first_year_in_corpus": 2024, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "scater", "type": "Method", "claimed_year": 2017, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_preprocessing_qc.jsonl"}
+{"name": "Cellpose 2.0", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_segmentation.jsonl"}
+{"name": "Cellpose3", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_segmentation.jsonl"}
+{"name": "SSAM", "type": "Method", "claimed_year": 2021, "n_papers": 3, "first_year_in_corpus": 2021, "file": "methods_segmentation.jsonl"}
+{"name": "ClusterMap", "type": "Method", "claimed_year": 2021, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_segmentation.jsonl"}
+{"name": "JSTA", "type": "Method", "claimed_year": 2021, "n_papers": 1, "first_year_in_corpus": 2021, "file": "methods_segmentation.jsonl"}
+{"name": "BIDCell", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_segmentation.jsonl"}
+{"name": "SCS", "type": "Method", "claimed_year": 2023, "n_papers": 12, "first_year_in_corpus": 2020, "file": "methods_segmentation.jsonl"}
+{"name": "Proseg", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_segmentation.jsonl"}
+{"name": "FICTURE", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_segmentation.jsonl"}
+{"name": "bin2cell", "type": "Method", "claimed_year": 2024, "n_papers": 3, "first_year_in_corpus": 2024, "file": "methods_segmentation.jsonl"}
+{"name": "Segment Anything (SAM)", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_segmentation.jsonl"}
+{"name": "CellSAM", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_segmentation.jsonl"}
+{"name": "micro-SAM", "type": "Method", "claimed_year": 2025, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_segmentation.jsonl"}
+{"name": "CellSeg", "type": "Method", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2022, "file": "methods_segmentation.jsonl"}
+{"name": "Segger", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_segmentation.jsonl"}
+{"name": "ComSeg", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_segmentation.jsonl"}
+{"name": "Hover-Net", "type": "Method", "claimed_year": 2019, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_segmentation.jsonl"}
+{"name": "Splatter", "type": "Method", "claimed_year": 2017, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_simulation.jsonl"}
+{"name": "scDesign3", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_simulation.jsonl"}
+{"name": "SRTsim", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_simulation.jsonl"}
+{"name": "scMultiSim", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_simulation.jsonl"}
+{"name": "scCube", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2024, "file": "methods_simulation.jsonl"}
+{"name": "spaSim", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_simulation.jsonl"}
+{"name": "SymSim", "type": "Method", "claimed_year": 2019, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_simulation.jsonl"}
+{"name": "Giotto Suite", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_spatial_domain.jsonl"}
+{"name": "HMRF (seqFISH-scRNA integration)", "type": "Method", "claimed_year": 2018, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_spatial_domain.jsonl"}
+{"name": "BANKSY", "type": "Method", "claimed_year": 2024, "n_papers": 4, "first_year_in_corpus": 2024, "file": "methods_spatial_domain.jsonl"}
+{"name": "CellCharter", "type": "Method", "claimed_year": 2024, "n_papers": 2, "first_year_in_corpus": 2025, "file": "methods_spatial_domain.jsonl"}
+{"name": "SiGra", "type": "Method", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_spatial_domain.jsonl"}
+{"name": "UTAG", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2022, "file": "methods_spatial_domain.jsonl"}
+{"name": "MENDER", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_spatial_domain.jsonl"}
+{"name": "Novae", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_spatial_domain.jsonl"}
+{"name": "SpatialGlue", "type": "Method", "claimed_year": 2024, "n_papers": 4, "first_year_in_corpus": 2024, "file": "methods_spatial_domain.jsonl"}
+{"name": "Spatial-MGCN", "type": "Method", "claimed_year": 2023, "n_papers": 3, "first_year_in_corpus": 2023, "file": "methods_spatial_domain.jsonl"}
+{"name": "STMGCN", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_spatial_domain.jsonl"}
+{"name": "ADEPT", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_spatial_domain.jsonl"}
+{"name": "SPACE-GM", "type": "Method", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_spatial_domain.jsonl"}
+{"name": "STAMarker", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "methods_spatial_domain.jsonl"}
+{"name": "SpaGFT", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_spatial_domain.jsonl"}
+{"name": "SpatialDE2", "type": "Method", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_svg.jsonl"}
+{"name": "Hotspot", "type": "Method", "claimed_year": 2021, "n_papers": 3, "first_year_in_corpus": 2021, "file": "methods_svg.jsonl"}
+{"name": "SMASH", "type": "Method", "claimed_year": 2023, "n_papers": 3, "first_year_in_corpus": 2023, "file": "methods_svg.jsonl"}
+{"name": "PROST", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_svg.jsonl"}
+{"name": "BOOST-GP", "type": "Method", "claimed_year": 2021, "n_papers": 1, "first_year_in_corpus": 2021, "file": "methods_svg.jsonl"}
+{"name": "SPADE (spatial pattern DE)", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_svg.jsonl"}
+{"name": "HEARTSVG", "type": "Method", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_svg.jsonl"}
+{"name": "Spanve", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2025, "file": "methods_svg.jsonl"}
+{"name": "CTSV", "type": "Method", "claimed_year": 2022, "n_papers": 4, "first_year_in_corpus": 2022, "file": "methods_svg.jsonl"}
+{"name": "velocyto", "type": "Method", "claimed_year": 2018, "n_papers": 2, "first_year_in_corpus": 2023, "file": "methods_trajectory.jsonl"}
+{"name": "scVelo", "type": "Method", "claimed_year": 2020, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_trajectory.jsonl"}
+{"name": "CellRank", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_trajectory.jsonl"}
+{"name": "CellRank 2", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_trajectory.jsonl"}
+{"name": "Waddington-OT", "type": "Method", "claimed_year": 2019, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_trajectory.jsonl"}
+{"name": "SPATA2", "type": "Method", "claimed_year": 2022, "n_papers": 1, "first_year_in_corpus": 2024, "file": "methods_trajectory.jsonl"}
+{"name": "STT (spatial transition tensor)", "type": "Method", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_trajectory.jsonl"}
+{"name": "SIRV", "type": "Method", "claimed_year": 2021, "n_papers": 2, "first_year_in_corpus": 2024, "file": "methods_trajectory.jsonl"}
+{"name": "spaTrack", "type": "Method", "claimed_year": 2025, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_trajectory.jsonl"}
+{"name": "stLearn PSTS", "type": "Method", "claimed_year": 2020, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_trajectory.jsonl"}
+{"name": "TopoVelo", "type": "Method", "claimed_year": 2024, "n_papers": 1, "first_year_in_corpus": 2026, "file": "methods_trajectory.jsonl"}
+{"name": "SpaceFlow pseudo-Spatiotemporal Map", "type": "Method", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "methods_trajectory.jsonl"}
+{"name": "CyCIF", "type": "Platform", "claimed_year": null, "n_papers": 29, "first_year_in_corpus": 2018, "file": "papers_landmark.jsonl"}
+{"name": "STARmap PLUS", "type": "Platform", "claimed_year": null, "n_papers": 3, "first_year_in_corpus": 2023, "file": "papers_landmark.jsonl"}
+{"name": "Deep Visual Proteomics", "type": "Platform", "claimed_year": null, "n_papers": 12, "first_year_in_corpus": 2022, "file": "papers_landmark.jsonl"}
+{"name": "ISS", "type": "Platform", "claimed_year": null, "n_papers": 26, "first_year_in_corpus": 2016, "file": "papers_landmark.jsonl"}
+{"name": "Curio Seeker", "type": "Platform", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2026, "file": "platforms.jsonl"}
+{"name": "Pixel-seq", "type": "Platform", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2022, "file": "platforms.jsonl"}
+{"name": "sci-Space", "type": "Platform", "claimed_year": 2021, "n_papers": 2, "first_year_in_corpus": 2021, "file": "platforms.jsonl"}
+{"name": "Slide-tags", "type": "Platform", "claimed_year": 2024, "n_papers": 4, "first_year_in_corpus": 2024, "file": "platforms.jsonl"}
+{"name": "XYZeq", "type": "Platform", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "GeoMx DSP", "type": "Platform", "claimed_year": 2019, "n_papers": 31, "first_year_in_corpus": 2019, "file": "platforms.jsonl"}
+{"name": "Tomo-seq", "type": "Platform", "claimed_year": 2014, "n_papers": 1, "first_year_in_corpus": 2016, "file": "platforms.jsonl"}
+{"name": "Geo-seq", "type": "Platform", "claimed_year": 2017, "n_papers": 4, "first_year_in_corpus": 2017, "file": "platforms.jsonl"}
+{"name": "NICHE-seq", "type": "Platform", "claimed_year": 2017, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "ZipSeq", "type": "Platform", "claimed_year": 2020, "n_papers": 1, "first_year_in_corpus": 2020, "file": "platforms.jsonl"}
+{"name": "Open-ST", "type": "Platform", "claimed_year": 2024, "n_papers": 4, "first_year_in_corpus": 2024, "file": "platforms.jsonl"}
+{"name": "SM-Omics", "type": "Platform", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2022, "file": "platforms.jsonl"}
+{"name": "Light-Seq", "type": "Platform", "claimed_year": 2022, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "Slide-seq 3D / Curio Trekker", "type": "Platform", "claimed_year": 2024, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "smFISH", "type": "Platform", "claimed_year": 2008, "n_papers": 76, "first_year_in_corpus": 2016, "file": "platforms.jsonl"}
+{"name": "RNAscope", "type": "Platform", "claimed_year": 2012, "n_papers": 126, "first_year_in_corpus": 2016, "file": "platforms.jsonl"}
+{"name": "HybISS", "type": "Platform", "claimed_year": 2020, "n_papers": 2, "first_year_in_corpus": 2020, "file": "platforms.jsonl"}
+{"name": "FISSEQ", "type": "Platform", "claimed_year": 2014, "n_papers": 3, "first_year_in_corpus": 2016, "file": "platforms.jsonl"}
+{"name": "BaristaSeq", "type": "Platform", "claimed_year": 2018, "n_papers": 2, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "RIBOmap", "type": "Platform", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2026, "file": "platforms.jsonl"}
+{"name": "ExSeq", "type": "Platform", "claimed_year": 2021, "n_papers": 3, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "SABER-FISH", "type": "Platform", "claimed_year": 2019, "n_papers": 4, "first_year_in_corpus": 2019, "file": "platforms.jsonl"}
+{"name": "split-FISH", "type": "Platform", "claimed_year": 2020, "n_papers": 1, "first_year_in_corpus": 2020, "file": "platforms.jsonl"}
+{"name": "EEL FISH", "type": "Platform", "claimed_year": 2023, "n_papers": 1, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "Molecular Cartography", "type": "Platform", "claimed_year": 2021, "n_papers": 9, "first_year_in_corpus": 2024, "file": "platforms.jsonl"}
+{"name": "DNA microscopy", "type": "Platform", "claimed_year": 2019, "n_papers": 3, "first_year_in_corpus": 2019, "file": "platforms.jsonl"}
+{"name": "Stereo-seq (single-cell, STOmics C04)", "type": "Platform", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "CARTANA", "type": "Platform", "claimed_year": 2018, "n_papers": 2, "first_year_in_corpus": 2024, "file": "platforms.jsonl"}
+{"name": "MIBI", "type": "Platform", "claimed_year": 2014, "n_papers": 62, "first_year_in_corpus": 2017, "file": "platforms.jsonl"}
+{"name": "PhenoCycler", "type": "Platform", "claimed_year": 2021, "n_papers": 40, "first_year_in_corpus": 2022, "file": "platforms.jsonl"}
+{"name": "MxIF", "type": "Platform", "claimed_year": 2013, "n_papers": 43, "first_year_in_corpus": 2017, "file": "platforms.jsonl"}
+{"name": "Cell DIVE", "type": "Platform", "claimed_year": 2019, "n_papers": 8, "first_year_in_corpus": 2020, "file": "platforms.jsonl"}
+{"name": "4i", "type": "Platform", "claimed_year": 2018, "n_papers": 10, "first_year_in_corpus": 2018, "file": "platforms.jsonl"}
+{"name": "Immuno-SABER", "type": "Platform", "claimed_year": 2019, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "IBEX", "type": "Platform", "claimed_year": 2020, "n_papers": 9, "first_year_in_corpus": 2024, "file": "platforms.jsonl"}
+{"name": "MICSSS", "type": "Platform", "claimed_year": 2017, "n_papers": 4, "first_year_in_corpus": 2020, "file": "platforms.jsonl"}
+{"name": "Opal multiplex IHC (Vectra/PhenoImager)", "type": "Platform", "claimed_year": 2014, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "COMET", "type": "Platform", "claimed_year": 2022, "n_papers": 12, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "MACSima (MICS)", "type": "Platform", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "Orion", "type": "Platform", "claimed_year": 2023, "n_papers": 4, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "MALDI-MSI", "type": "Platform", "claimed_year": 1997, "n_papers": 359, "first_year_in_corpus": 2016, "file": "platforms.jsonl"}
+{"name": "MALDI-2", "type": "Platform", "claimed_year": 2015, "n_papers": 9, "first_year_in_corpus": 2022, "file": "platforms.jsonl"}
+{"name": "DESI-MSI", "type": "Platform", "claimed_year": 2004, "n_papers": 58, "first_year_in_corpus": 2018, "file": "platforms.jsonl"}
+{"name": "SIMS imaging (NanoSIMS/ToF-SIMS)", "type": "Platform", "claimed_year": 2000, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "GeoMx DSP (protein)", "type": "Platform", "claimed_year": 2019, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "spatial-ATAC-seq", "type": "Platform", "claimed_year": 2022, "n_papers": 2, "first_year_in_corpus": 2022, "file": "platforms.jsonl"}
+{"name": "spatial-CUT&Tag", "type": "Platform", "claimed_year": 2022, "n_papers": 4, "first_year_in_corpus": 2024, "file": "platforms.jsonl"}
+{"name": "spatial ATAC-RNA-seq / spatial CUT&Tag-RNA-seq", "type": "Platform", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "Spatial ATAC (solid-phase)", "type": "Platform", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "MISAR-seq", "type": "Platform", "claimed_year": 2023, "n_papers": 3, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "spatial CITE-seq", "type": "Platform", "claimed_year": 2023, "n_papers": 5, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "SPOTS", "type": "Platform", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "DNA seqFISH+", "type": "Platform", "claimed_year": 2021, "n_papers": 3, "first_year_in_corpus": 2023, "file": "platforms.jsonl"}
+{"name": "Slide-DNA-seq", "type": "Platform", "claimed_year": 2021, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}
+{"name": "Stereo-CITE-seq", "type": "Platform", "claimed_year": 2023, "n_papers": 2, "first_year_in_corpus": 2026, "file": "platforms.jsonl"}
+{"name": "Spatial transcriptomics + MALDI (SMA)", "type": "Platform", "claimed_year": 2023, "n_papers": 0, "first_year_in_corpus": null, "file": "platforms.jsonl"}

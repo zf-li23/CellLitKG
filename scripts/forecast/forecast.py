@@ -45,10 +45,16 @@ def load(kg, sources):
     pe = pd.read_parquet(ROOT / "data" / "kg" / kg / "paper_entity.parquet")
     if sources:
         pe = pe[pe["source"].isin(sources)]
-    pe = pe[pe["pub_year"].notna()]
     pe["node"] = pe["ent_type"] + ":" + pe["ent_key"]
-    papers = pe.groupby("pmid").agg(year=("pub_year", "first"), cat=("category", "first"),
-                                    nodes=("node", lambda s: sorted(set(s)))).reset_index()
+    # 按"工作"聚合：预印本和正式版算同一项工作，年份取组内最早的日期（build_corpus.py 的 work_id）
+    corpus = pd.read_parquet(CORPUS, columns=["pmid", "work_id", "work_date"])
+    pe = pe.merge(corpus, on="pmid", how="left")
+    pe["work_id"] = pe["work_id"].fillna(pe["pmid"])
+    pe["wyear"] = pd.to_numeric(pe["work_date"].astype(str).str[:4], errors="coerce").fillna(pe["pub_year"])
+    pe = pe[pe["wyear"].notna()]
+    papers = pe.groupby("work_id").agg(year=("wyear", "min"), cat=("category", "first"),
+                                       nodes=("node", lambda s: sorted(set(s)))).reset_index()
+    papers = papers.rename(columns={"work_id": "pmid"})
     papers["year"] = papers["year"].astype(int)
     return papers
 

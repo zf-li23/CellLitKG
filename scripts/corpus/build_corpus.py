@@ -168,6 +168,29 @@ def main():
         df["pub_date_source"] = "pubmed"
         df.loc[miss, "pub_date_source"] = "tracker_year"
 
+    # 预印本和正式版合并（schema v1 §5.4）：标题归一化后相同、或 DOI 相同的记录视为同一项工作。
+    # 不删除行，只加 work_id（组内最早发表的那篇的 PMID）和 work_date（组内最早日期）；
+    # 前沿预测按 work 计"首次出现"，避免同一项工作被算两次。
+    df["title_key"] = df["title"].fillna("").str.lower().str.replace(r"[^a-z0-9]", "", regex=True)
+    parent = {p: p for p in df["pmid"]}
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    for col in ("title_key", "doi"):
+        for _, g in df[df[col].fillna("").str.len() > 20 if col == "title_key" else df[col].notna()].groupby(col):
+            ps = g["pmid"].tolist()
+            for p in ps[1:]:
+                parent[find(p)] = find(ps[0])
+    df["work_root"] = df["pmid"].map(find)
+    date_col = "pub_date" if "pub_date" in df else "pub_year"
+    first = df.sort_values(date_col).groupby("work_root").agg(work_id=("pmid", "first"), work_date=(date_col, "first"))
+    df = df.merge(first, left_on="work_root", right_index=True).drop(columns=["work_root", "title_key"])
+    print(f"预印本/正式版合并：{len(df)} 篇 → {df['work_id'].nunique()} 项工作")
+
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     df.to_parquet(OUT_DIR / "spatial_corpus.parquet", index=False)
 
