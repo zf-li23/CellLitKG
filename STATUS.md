@@ -29,3 +29,9 @@
 - Platform 的 `modality` 只能填一个值，DSP（RNA + 蛋白）、multiome 之类放不下；v2 改成列表
 - 疾病名已经隐含器官时（colitis、psoriasis）要不要标 Tissue，前后标得不一致；综述中"涵盖了某方法"暂时标成 USES_METHOD（low）
 - 银标准实际每篇约 900 输出 token（计划 600）
+- 综述里点名的方法：有的批次标为 USES_METHOD（low），有的批次不标——v2 统一（建议加 COVERS_METHOD 或一律不标）；预测中综述只作特征，影响有限
+- 模态枚举缺"非空间单细胞蛋白组"（CyTOF、流式）和 bulk 检测（CUT&Tag）
+- 只在组织层面做、组织内部不分空间的检测（多组织 LC-MS、显微切割后的 bulk RNA-seq）算不算 Platform，没有判定规则
+- 词表缺：扰动预测、差异转录本使用、非空间拟时序、批次整合（目前用 OTHER:）
+- USES_METHOD 与 DERIVED_FROM(uses_frozen / adopts_component) 的边界需要在 v2 写清
+- 配体-受体数据库（CellChatDB）、LIANA+ 等是 Method 还是 Dataset，边界未定；"与 N 种现有方法相比"不点名时 COMPARES 标不出，是 gold_priority 3 分偏多的主因

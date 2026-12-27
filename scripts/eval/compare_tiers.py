@@ -41,10 +41,29 @@ def load(path):
     return out
 
 
+ALIASES = {}
+
+
+def load_aliases(path):
+    """别名表（name, type, canonical）：匹配前先把实体名映射到规范名。"""
+    import csv
+    for row in csv.DictReader(open(path), delimiter="\t"):
+        if row.get("canonical"):
+            ALIASES[(row["type"], key(row["name"]))] = key(row["canonical"])
+
+
+def unspecified_key(typ, k):
+    """各种"未指定平台"写法（"Spatial omics (unspecified)" 等）统一成一个兜底节点。"""
+    return "unspecified" if typ == "Platform" and "unspecified" in k else k
+
+
 def items(rec):
     ents = {}
     for e in rec.get("entities", []):
-        ents[e["id"]] = (e["type"], key(e.get("norm") or e.get("mention")))
+        k = key(e.get("norm") or e.get("mention"))
+        if ALIASES:
+            k = unspecified_key(e["type"], ALIASES.get((e["type"], k), k))
+        ents[e["id"]] = (e["type"], k)
     E = set(ents.values())
     R = set()
     for r in rec.get("relations", []):
@@ -131,7 +150,10 @@ def main():
     ap.add_argument("--name", required=True)
     ap.add_argument("--loose", action="store_true")
     ap.add_argument("--group-file", help="selection JSONL（pmid, group），分组报告 purposive / random")
+    ap.add_argument("--aliases", help="别名表 data/vocab/aliases.tsv；给了就先归一再匹配")
     args = ap.parse_args()
+    if args.aliases:
+        load_aliases(args.aliases)
     ref, pred = load(args.ref), load(args.pred)
     common = sorted(set(ref) & set(pred))
     groups = {"all": common}
@@ -141,7 +163,7 @@ def main():
             groups[name] = [p for p in common if g.get(p) == name]
 
     lines = [f"# 标注对比：{args.name}", "",
-             f"- 参考：`{args.ref}`；被评测：`{args.pred}`；共同论文 {len(common)} 篇；匹配：{'宽松' if args.loose else '严格'}", ""]
+             f"- 参考：`{args.ref}`；被评测：`{args.pred}`；共同论文 {len(common)} 篇；匹配：{'宽松' if args.loose else '严格'}{'，先按别名表归一' if args.aliases else ''}", ""]
     result = {}
     for gname, pmids in groups.items():
         if not pmids:

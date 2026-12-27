@@ -30,6 +30,7 @@ XML_DIR = ROOT / "data" / "fulltext" / "xml"
 TXT_DIR = ROOT / "data" / "fulltext" / "text"
 IDCONV = "https://www.ncbi.nlm.nih.gov/pmc/utils/idconv/v1.0/"
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
+NCBI_EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
 UA = {"User-Agent": "CellLitKG-research-script/0.1"}
 KEEP_SEC = re.compile(r"method|material|data avail|code avail|availability|software|experimental procedures|"
                       r"star\s*\+?\s*methods|online methods|resource", re.I)
@@ -57,24 +58,35 @@ def pmid_to_pmcid(pmids: list[str]) -> dict[str, str]:
 
 
 def fetch_xml(pmid: str, pmcid: str) -> bytes | None:
+    """先查 NCBI PMC efetch（稳定、快），没有正文再查 Europe PMC。两个来源都没有正文时缓存为空文件。"""
     f = XML_DIR / f"{pmid}.xml"
     if f.exists():
         return f.read_bytes() or None
-    for attempt in range(4):
-        try:
-            r = requests.get(EPMC.format(pmcid=pmcid), headers=UA, timeout=60)
-            if r.status_code == 404:
-                XML_DIR.mkdir(parents=True, exist_ok=True)
-                f.write_bytes(b"")  # 记为不可获取，避免重复请求
-                return None
-            r.raise_for_status()
-            XML_DIR.mkdir(parents=True, exist_ok=True)
+    XML_DIR.mkdir(parents=True, exist_ok=True)
+    transient = False
+    try:
+        r = requests.get(NCBI_EFETCH, params={"db": "pmc", "id": pmcid.replace("PMC", ""), "retmode": "xml"},
+                         headers=UA, timeout=60)
+        r.raise_for_status()
+        time.sleep(0.4)
+        if b"<body" in r.content:
             f.write_bytes(r.content)
-            time.sleep(0.2)
             return r.content
-        except Exception as e:
-            print(f"  Europe PMC 失败（{pmcid}，第 {attempt + 1} 次）：{e}")
-            time.sleep(2 ** attempt)
+    except Exception as e:
+        print(f"  NCBI efetch 失败（{pmcid}）：{e}")
+        transient = True
+    try:
+        r = requests.get(EPMC.format(pmcid=pmcid), headers=UA, timeout=30)
+        if r.status_code == 200 and b"<body" in r.content:
+            f.write_bytes(r.content)
+            return r.content
+        if r.status_code >= 500:
+            transient = True
+    except Exception as e:
+        print(f"  Europe PMC 失败（{pmcid}）：{e}")
+        transient = True
+    if not transient:
+        f.write_bytes(b"")  # 确认没有开放获取正文
     return None
 
 
