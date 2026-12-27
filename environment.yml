@@ -1,0 +1,15 @@
+name: celllitkg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - pyarrow
+  - python-duckdb
+  - networkx
+  - scikit-learn
+  - requests
+  - rapidfuzz
+  - lxml
+  - tqdm
+  - tabulate

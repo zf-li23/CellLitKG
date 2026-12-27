@@ -1,0 +1,14 @@
+name	type	canonical	ontology_id	ontology_label	match
+kidney	Tissue	kidney	UBERON:0002113	kidney	exact
+nephrotoxicity	Disease	nephrotoxicity			none
+metastatic colorectal cancer	Disease	metastatic colorectal cancer			none
+inflorescence	Tissue	inflorescence	PO:0009049	inflorescence	exact
+retina	Tissue	retina	UBERON:0000966	retina	exact
+cancer	Disease	cancer	MONDO:0004992	cancer	exact
+breast carcinoma	Disease	breast carcinoma	MONDO:0004989	breast carcinoma	exact
+aleurone layer	Tissue	aleurone layer	PO:0005360	aleurone layer	exact
+caryopsis	Tissue	caryopsis	PO:0030104	caryopsis fruit	fuzzy
+ectoderm	Tissue	ectoderm	UBERON:0000924	ectoderm	exact
+head and neck squamous cell carcinoma	Disease	head and neck squamous cell carcinoma	MONDO:0010150	head and neck squamous cell carcinoma	exact
+neural crest	Tissue	neural crest	UBERON:0002342	neural crest	exact
+colorectum	Tissue	colorectum	UBERON:0012652	colorectum	exact

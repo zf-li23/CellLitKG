@@ -1,4 +1,4 @@
-"""Validate CellLitKG schema-v0 paper records (standard library only, no LLM calls).
+"""Validate CellLitKG schema-v0/v1 paper records (standard library only, no LLM calls).
 
     python3 scripts/validate_annotations.py annotations/pilot/pilot_v0.jsonl \
         --source annotations/pilot/pilot_v0_sample.jsonl

@@ -1,0 +1,26 @@
+{
+  "sources": [
+    "tracker",
+    "annotations/deepseek_abstract/pilot15_extract-v1.jsonl"
+  ],
+  "n_papers": 18796,
+  "n_paper_entity_edges": 68974,
+  "n_entity_relations": 3,
+  "entities_by_type": {
+    "Platform": 62,
+    "AnalysisTask": 40,
+    "Topic": 17,
+    "Tissue": 6,
+    "Disease": 5,
+    "Method": 3,
+    "Dataset": 2
+  },
+  "edges_by_rel": {
+    "PERFORMS_TASK": 42841,
+    "STUDIES": 16789,
+    "USES_PLATFORM": 9338,
+    "PROPOSES": 2,
+    "USES_METHOD": 2,
+    "PRODUCES_DATASET": 2
+  }
+}

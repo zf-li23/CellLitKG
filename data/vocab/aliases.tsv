@@ -1,0 +1,447 @@
+name	type	canonical
+ADEPT	Method	ADEPT
+ArchR	Method	ArchR
+ASHLAR	Method	ASHLAR
+Astir	Method	Astir
+Azimuth	Method	Azimuth
+BANKSY	Method	BANKSY
+BaSiC	Method	BaSiC
+BASS	Method	BASS
+BayesPrism	Method	BayesPrism
+BayesSpace	Method	BayesSpace
+Baysor	Method	Baysor
+BBKNN	Method	BBKNN
+BIDCell	Method	BIDCell
+Big-FISH	Method	Big-FISH
+bin2cell	Method	bin2cell
+BLEEP	Method	BLEEP
+BOOST-GP	Method	BOOST-GP
+C-SIDE	Method	C-SIDE
+C2S-Scale	Method	C2S-Scale
+CARD	Method	CARD
+Cardinal	Method	Cardinal
+CAST	Method	CAST
+CCST	Method	CCST
+CeLEry	Method	CeLEry
+CELESTA	Method	CELESTA
+cell2location	Method	cell2location
+Cell2Sentence	Method	Cell2Sentence
+CellAgentChat	Method	CellAgentChat
+CELLama	Method	CELLama
+CellCharter	Method	CellCharter
+CellChat	Method	CellChat
+CellChat v2	Method	CellChat v2
+CellDART	Method	CellDART
+CellFM	Method	CellFM
+CellNeighborEX	Method	CellNeighborEX
+CellOracle	Method	CellOracle
+Celloscope	Method	Celloscope
+CellPhoneDB	Method	CellPhoneDB
+CellPhoneDB v5	Method	CellPhoneDB v5
+CellPLM	Method	CellPLM
+Cellpose	Method	Cellpose
+Cellpose 2.0	Method	Cellpose 2.0
+Cellpose3	Method	Cellpose3
+CellProfiler	Method	CellProfiler
+CellRank	Method	CellRank
+CellRank 2	Method	CellRank 2
+CellSAM	Method	CellSAM
+CellSeg	Method	CellSeg
+CellSighter	Method	CellSighter
+CellTrek	Method	CellTrek
+CellTypist	Method	CellTypist
+Cellular Neighborhoods (CN)	Method	Cellular Neighborhoods (CN)
+CIBERSORTx	Method	CIBERSORTx
+ClusterMap	Method	ClusterMap
+COMMOT	Method	COMMOT
+Compass	Method	Compass
+ComSeg	Method	ComSeg
+CONCH	Method	CONCH
+Connectome	Method	Connectome
+conST	Method	conST
+COSMOS (spatial multi-omics)	Method	COSMOS (spatial multi-omics)
+CTransPath	Method	CTransPath
+CTSV	Method	CTSV
+CytoCommunity	Method	CytoCommunity
+CytoSPACE	Method	CytoSPACE
+CytoTalk	Method	CytoTalk
+DeepLinc	Method	DeepLinc
+DeepSpaCE	Method	DeepSpaCE
+DeepST	Method	DeepST
+DeST-OT	Method	DeST-OT
+DestVI	Method	DestVI
+DIALOGUE	Method	DIALOGUE
+Diffusion pseudotime (DPT)	Method	Diffusion pseudotime (DPT)
+DistMap	Method	DistMap
+DR-SC	Method	DR-SC
+DSTG	Method	DSTG
+DWLS	Method	DWLS
+Eggplant	Method	Eggplant
+EnDecon	Method	EnDecon
+ENVI	Method	ENVI
+FICTURE	Method	FICTURE
+Fiji	Method	Fiji
+FlowSig	Method	FlowSig
+FlowSOM	Method	FlowSOM
+Garnett	Method	Garnett
+GEARS	Method	GEARS
+GeneCompass	Method	GeneCompass
+Geneformer	Method	Geneformer
+GenePT	Method	GenePT
+GET (General Expression Transformer)	Method	GET (General Expression Transformer)
+GHIST	Method	GHIST
+gimVI	Method	gimVI
+Giotto	Method	Giotto
+Giotto Suite	Method	Giotto Suite
+GLUE	Method	GLUE
+GPSA	Method	GPSA
+GraphCompass	Method	GraphCompass
+GraphST	Method	GraphST
+GRNBoost2	Method	GRNBoost2
+Harmony	Method	Harmony
+hdWGCNA	Method	hdWGCNA
+HE2RNA	Method	HE2RNA
+HEARTSVG	Method	HEARTSVG
+Hist2ST	Method	Hist2ST
+histoCAT	Method	histoCAT
+HisToGene	Method	HisToGene
+HMRF (seqFISH-scRNA integration)	Method	HMRF (seqFISH-scRNA integration)
+HoloNet	Method	HoloNet
+Hotspot	Method	Hotspot
+Hover-Net	Method	Hover-Net
+ilastik	Method	ilastik
+IMC-Denoise	Method	IMC-Denoise
+imcRtools	Method	imcRtools
+IMCSegmentationPipeline	Method	IMCSegmentationPipeline
+Insitutype	Method	Insitutype
+INSTINCT	Method	INSTINCT
+iStar	Method	iStar
+iTALK	Method	iTALK
+JSTA	Method	JSTA
+KRONOS	Method	KRONOS
+LIANA+	Method	LIANA
+LIGER	Method	LIGER
+Loki / OmiCLIP	Method	Loki / OmiCLIP
+Louvain/Leiden clustering	Method	Louvain/Leiden clustering
+MAPS	Method	MAPS
+MaxFuse	Method	MaxFuse
+MCMICRO	Method	MCMICRO
+MEFISTO	Method	MEFISTO
+MENDER	Method	MENDER
+MERINGUE	Method	MERINGUE
+Mesmer (DeepCell)	Method	Mesmer (DeepCell)
+METASPACE	Method	METASPACE
+MIA	Method	MIA
+micro-SAM	Method	micro-SAM
+MISO	Method	MISO
+MISTy	Method	MISTy
+MNN (fastMNN)	Method	MNN (fastMNN)
+MOFA+	Method	MOFA+
+Monocle	Method	Monocle
+Monocle 3	Method	Monocle 3
+Moran's I	Method	Moran's I
+moscot	Method	moscot
+msiPL	Method	msiPL
+MSiReader	Method	MSiReader
+MultiNicheNet	Method	MultiNicheNet
+MultiVI	Method	MultiVI
+MUON	Method	MUON
+MuSiC	Method	MuSiC
+napari	Method	napari
+NCEM	Method	NCEM
+Niche-DE	Method	Niche-DE
+NicheCompass	Method	NicheCompass
+Nicheformer	Method	Nicheformer
+NicheNet	Method	NicheNet
+NICHES	Method	NICHES
+NMFreg	Method	NMFreg
+nnSVG	Method	nnSVG
+Novae	Method	Novae
+novoSpaRc	Method	novoSpaRc
+NSF (nonnegative spatial factorization)	Method	NSF (nonnegative spatial factorization)
+ONTraC	Method	ONTraC
+PAGA	Method	PAGA
+PASTE	Method	PASTE
+PASTE2	Method	PASTE2
+pciSeq	Method	pciSeq
+Perler	Method	Perler
+PhenoGraph	Method	PhenoGraph
+Phikon	Method	Phikon
+Pixie	Method	Pixie
+PLIP	Method	PLIP
+POLARIS	Method	POLARIS
+PRAGA	Method	PRAGA
+PRECAST	Method	PRECAST
+Proseg	Method	Proseg
+PROST	Method	PROST
+Prov-GigaPath	Method	Prov-GigaPath
+pySCENIC	Method	pySCENIC
+QuPath	Method	QuPath
+RCTD	Method	RCTD
+Redeconve	Method	Redeconve
+Ripley's K	Method	Ripley's K
+SAW (Stereo-seq Analysis Workflow)	Method	SAW (Stereo-seq Analysis Workflow)
+Scanorama	Method	Scanorama
+Scanpy	Method	Scanpy
+scANVI	Method	scANVI
+scArches	Method	scArches
+scater	Method	scater
+scBERT	Method	scBERT
+scCube	Method	scCube
+scDesign3	Method	scDesign3
+SCENIC+	Method	SCENIC
+scFEA	Method	scFEA
+scFoundation	Method	scFoundation
+scGCO	Method	scGCO
+scGPT	Method	scGPT
+scGPT-spatial	Method	scGPT-spatial
+SCiLS Lab	Method	SCiLS Lab
+scimap	Method	scimap
+scmap	Method	scmap
+scMulan	Method	scMulan
+scMultiSim	Method	scMultiSim
+scNiche	Method	scNiche
+scPRINT	Method	scPRINT
+Scriabin	Method	Scriabin
+SCS	Method	SCS
+SCTransform	Method	SCTransform
+scVelo	Method	scVelo
+scVI	Method	scVI
+scvi-tools	Method	scvi-tools
+Scyan	Method	Scyan
+SEDR	Method	SEDR
+Segger	Method	Segger
+Segment Anything (SAM)	Method	Segment Anything (SAM)
+sepal	Method	sepal
+Seurat (v1 spatial mapping)	Method	Seurat (v1 spatial mapping)
+Seurat v3	Method	Seurat v3
+Seurat v4 (WNN)	Method	Seurat v4 (WNN)
+Seurat v5	Method	Seurat v5
+Signac	Method	Signac
+SiGra	Method	SiGra
+SingleCellSignalR	Method	SingleCellSignalR
+SingleR	Method	SingleR
+SIRV	Method	SIRV
+SLAT	Method	SLAT
+Slingshot	Method	Slingshot
+SMASH	Method	SMASH
+Smoother	Method	Smoother
+SOMDE	Method	SOMDE
+SONAR	Method	SONAR
+Space Ranger	Method	Space Ranger
+SPACE-GM	Method	SPACE-GM
+SpaceFlow	Method	SpaceFlow
+SpaceFlow pseudo-Spatiotemporal Map	Method	SpaceFlow pseudo-Spatiotemporal Map
+SPACEL	Method	SPACEL
+SpaceM	Method	SpaceM
+spacemake	Method	spacemake
+SpaCeNet	Method	SpaCeNet
+SpaCET	Method	SpaCET
+SpaceX	Method	SpaceX
+spaCI	Method	spaCI
+SPADE (spatial pattern DE)	Method	SPADE (spatial pattern DE)
+SpaGCN	Method	SpaGCN
+SpaGE	Method	SpaGE
+SpaGFT	Method	SpaGFT
+SpaGRN	Method	SpaGRN
+SpaIM	Method	SpaIM
+SpaMosaic	Method	SpaMosaic
+Spanve	Method	Spanve
+SpaOTsc	Method	SpaOTsc
+SPARK	Method	SPARK
+SPARK-X	Method	SPARK-X
+spaSim	Method	spaSim
+SPATA2	Method	SPATA2
+SpaTalk	Method	SpaTalk
+Spateo	Method	Spateo
+Spatial-LDA	Method	Spatial-LDA
+Spatial-MGCN	Method	Spatial-MGCN
+SpatialData	Method	SpatialData
+SpatialDE	Method	SpatialDE
+SpatialDE2	Method	SpatialDE2
+SpatialDecon	Method	SpatialDecon
+SpatialDM	Method	SpatialDM
+SpatialDWLS	Method	SpatialDWLS
+SpatialExperiment	Method	SpatialExperiment
+SpatialGlue	Method	SpatialGlue
+spatialLIBD	Method	spatialLIBD
+SpatialPCA	Method	SpatialPCA
+SpatialScope	Method	SpatialScope
+spaTrack	Method	spaTrack
+spatstat	Method	spatstat
+SPIAT	Method	SPIAT
+SPIRAL	Method	SPIRAL
+Splatter	Method	Splatter
+SpotClean	Method	SpotClean
+Spotiflow	Method	Spotiflow
+Spotiphy	Method	Spotiphy
+SPOTlight	Method	SPOTlight
+SpotSweeper	Method	SpotSweeper
+Sprod	Method	Sprod
+Squidpy	Method	Squidpy
+SRTsim	Method	SRTsim
+SSAM	Method	SSAM
+ST Pipeline	Method	ST Pipeline
+ST-Net	Method	ST-Net
+STAGATE	Method	STAGATE
+STalign	Method	STalign
+STAligner	Method	STAligner
+STAMarker	Method	STAMarker
+StarDist	Method	StarDist
+starfish	Method	starfish
+State	Method	State
+STdeconvolve	Method	STdeconvolve
+STdGCN	Method	STdGCN
+stDiff	Method	stDiff
+steinbock	Method	steinbock
+STELLAR	Method	STELLAR
+Stem (diffusion)	Method	Stem (diffusion)
+Stereopy	Method	Stereopy
+Stereoscope	Method	Stereoscope
+stFormer	Method	stFormer
+STitch3D	Method	STitch3D
+stLearn	Method	stLearn
+stLearn PSTS	Method	stLearn PSTS
+STMGCN	Method	STMGCN
+SToFM	Method	SToFM
+stPlus	Method	stPlus
+STRIDE	Method	STRIDE
+STT (spatial transition tensor)	Method	STT (spatial transition tensor)
+STUtility	Method	STUtility
+SVCA	Method	SVCA
+SymSim	Method	SymSim
+TACCO	Method	TACCO
+Tangram	Method	Tangram
+Tensor-cell2cell	Method	Tensor-cell2cell
+TESLA	Method	TESLA
+THItoGene	Method	THItoGene
+Tissue schematics	Method	Tissue schematics
+TissUUmaps	Method	TissUUmaps
+TopoVelo	Method	TopoVelo
+totalVI	Method	totalVI
+TranscriptFormer	Method	TranscriptFormer
+trendsceek	Method	trendsceek
+U-Net	Method	U-Net
+UCE	Method	UCE
+UNI	Method	UNI
+uniPort	Method	uniPort
+UTAG	Method	UTAG
+velocyto	Method	velocyto
+Virchow	Method	Virchow
+VirTues	Method	VirTues
+Vitessce	Method	Vitessce
+Voyager	Method	Voyager
+Waddington-OT	Method	Waddington-OT
+Watershed segmentation	Method	Watershed segmentation
+WGCNA	Method	WGCNA
+Xenium Ranger	Method	Xenium Ranger
+XFuse	Method	XFuse
+4i	Platform	4i
+BaristaSeq	Platform	BaristaSeq
+CARTANA	Platform	CARTANA
+Cell DIVE	Platform	Cell DIVE
+CODEX	Platform	CODEX / PhenoCycler
+CODEX / PhenoCycler	Platform	CODEX / PhenoCycler
+PhenoCycler	Platform	CODEX / PhenoCycler
+COMET	Platform	COMET
+CosMx	Platform	CosMx
+CosMx (Protein)	Platform	CosMx (Protein)
+CosMx SMI	Platform	CosMx SMI
+Curio Seeker	Platform	Curio Seeker
+CyCIF	Platform	CyCIF
+DBiT-seq	Platform	DBiT-seq
+Deep Visual Proteomics	Platform	Deep Visual Proteomics
+DESI-MSI	Platform	DESI-MSI
+DNA microscopy	Platform	DNA microscopy
+DNA seqFISH+	Platform	DNA seqFISH+
+EEL FISH	Platform	EEL FISH
+ExSeq	Platform	ExSeq
+FISSEQ	Platform	FISSEQ
+Geo-seq	Platform	Geo-seq
+GeoMx	Platform	GeoMx
+GeoMx (Protein)	Platform	GeoMx (Protein)
+GeoMx DSP	Platform	GeoMx DSP
+GeoMx DSP (protein)	Platform	GeoMx DSP (protein)
+HDST	Platform	HDST
+HybISS	Platform	HybISS
+IBEX	Platform	IBEX
+Hyperion	Platform	IMC / Hyperion
+IMC	Platform	IMC / Hyperion
+IMC / Hyperion	Platform	IMC / Hyperion
+Immuno-SABER	Platform	Immuno-SABER
+ISS	Platform	ISS
+LCM	Platform	LCM / Microdissection
+LCM / Microdissection	Platform	LCM / Microdissection
+Microdissection	Platform	LCM / Microdissection
+LCM-MS	Platform	LCM-MS
+Light-Seq	Platform	Light-Seq
+MACSima	Platform	MACSima
+MACSima (MICS)	Platform	MACSima (MICS)
+MALDI-2	Platform	MALDI-2
+MALDI-MSI	Platform	MALDI-MSI
+MERFISH	Platform	MERFISH
+MERSCOPE	Platform	MERSCOPE
+MIBI	Platform	MIBI
+MIBI-TOF	Platform	MIBI-TOF
+MICSSS	Platform	MICSSS
+MISAR-seq	Platform	MISAR-seq
+Molecular Cartography	Platform	Molecular Cartography
+Multiplex IHC	Platform	Multiplex IHC
+Multiplexed imaging (unspecified)	Platform	Multiplexed imaging (unspecified)
+MxIF	Platform	MxIF
+NICHE-seq	Platform	NICHE-seq
+Opal multiplex IHC (Vectra/PhenoImager)	Platform	Opal multiplex IHC (Vectra/PhenoImager)
+Open-ST	Platform	Open-ST
+Orion	Platform	Orion
+osmFISH	Platform	osmFISH
+Other Multiplexed Imaging	Platform	Other Multiplexed Imaging
+Pixel-seq	Platform	Pixel-seq
+Raman	Platform	Raman / Vibrational Imaging
+Raman / Vibrational Imaging	Platform	Raman / Vibrational Imaging
+Vibrational Imaging	Platform	Raman / Vibrational Imaging
+RIBOmap	Platform	RIBOmap
+RNAscope	Platform	RNAscope
+SABER-FISH	Platform	SABER-FISH
+sci-Space	Platform	sci-Space
+Seq-Scope	Platform	Seq-Scope
+seqFISH	Platform	seqFISH
+NanoSIMS	Platform	SIMS / NanoSIMS
+SIMS	Platform	SIMS / NanoSIMS
+SIMS / NanoSIMS	Platform	SIMS / NanoSIMS
+SIMS imaging (NanoSIMS/ToF-SIMS)	Platform	SIMS imaging (NanoSIMS/ToF-SIMS)
+Slide-DNA-seq	Platform	Slide-DNA-seq
+Slide-seq	Platform	Slide-seq
+Slide-seq 3D / Curio Trekker	Platform	Slide-seq 3D / Curio Trekker
+Slide-seqV2	Platform	Slide-seqV2
+Slide-tags	Platform	Slide-tags
+SM-Omics	Platform	SM-Omics
+smFISH	Platform	smFISH
+snmC-seq	Platform	snmC-seq
+Spatial ATAC (solid-phase)	Platform	Spatial ATAC (solid-phase)
+Spatial ATAC-RNA-seq	Platform	Spatial ATAC-RNA-seq
+spatial ATAC-RNA-seq / spatial CUT&Tag-RNA-seq	Platform	spatial ATAC-RNA-seq / spatial CUT&Tag-RNA-seq
+Spatial ATAC-seq	Platform	Spatial ATAC-seq
+DBiT (Protein)	Platform	Spatial CITE-seq / DBiT (Protein)
+Spatial CITE-seq	Platform	Spatial CITE-seq / DBiT (Protein)
+Spatial CITE-seq / DBiT (Protein)	Platform	Spatial CITE-seq / DBiT (Protein)
+Spatial CUT&Tag	Platform	Spatial CUT&Tag
+Spatial Transcriptomics	Platform	Spatial Transcriptomics
+Spatial Transcriptomics (ST)	Platform	Spatial Transcriptomics (ST)
+Spatial transcriptomics + MALDI (SMA)	Platform	Spatial transcriptomics + MALDI (SMA)
+split-FISH	Platform	split-FISH
+SPOTS	Platform	SPOTS
+STARmap	Platform	STARmap
+STARmap PLUS	Platform	STARmap PLUS
+Stereo-CITE-seq	Platform	Stereo-CITE-seq
+Stereo-seq	Platform	Stereo-seq
+Stereo-seq (single-cell, STOmics C04)	Platform	Stereo-seq (single-cell, STOmics C04)
+Tomo-seq	Platform	Tomo-seq
+Opal mIF	Platform	Vectra / Opal mIF
+Vectra	Platform	Vectra / Opal mIF
+Vectra / Opal mIF	Platform	Vectra / Opal mIF
+Visium	Platform	Visium
+Visium (with protein)	Platform	Visium (with protein)
+Visium HD	Platform	Visium HD
+Xenium	Platform	Xenium
+XYZeq	Platform	XYZeq
+ZipSeq	Platform	ZipSeq

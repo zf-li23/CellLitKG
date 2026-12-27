@@ -13,3 +13,6 @@ data/fulltext/
 __pycache__/
 .venv/
 .ipynb_checkpoints/
+data/cache/
+data/corpus/
+logs/
