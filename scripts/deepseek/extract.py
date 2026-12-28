@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
-from common.llm import DEFAULT_MODEL, chat_json, cost_usd, usage_summary  # noqa: E402
+from common.llm import DEFAULT_MODEL, chat_json, cost_cny, usage_summary  # noqa: E402
 from validate_annotations import check  # noqa: E402
 
 PROMPT_VERSION = "extract-v1"
@@ -32,19 +32,25 @@ SCHEMA_FILE = ROOT / "schema" / "schema_v1.md"
 MAX_FULLTEXT_CHARS = 60000  # 约 15k token；fetch_pmc.py 已经只保留相关章节
 
 
+SCHEMA_VER = "v1"  # --schema v2 用于扩展领域（schema/schema_v2.md，prompt_version 带 -v2 后缀）
+
+
 def build_prompts():
     p = PROMPT_FILE.read_text()
+    schema_file = ROOT / "schema" / f"schema_{SCHEMA_VER}.md"
     system = p.split("## SYSTEM", 1)[1].split("## USER", 1)[0].strip()
-    system = system.replace("（此处拼接 schema/schema_v1.md 全文）", "\n\n" + SCHEMA_FILE.read_text())
+    system = system.replace("（此处拼接 schema/schema_v1.md 全文）", "\n\n" + schema_file.read_text())
+    if SCHEMA_VER != "v1":
+        system = system.replace("CellLitKG schema v1", f"CellLitKG schema {SCHEMA_VER}（§10 的修订优先）")
     user = p.split("## USER", 1)[1].strip()
     return system, user
 
 
-def fill_fields(rec: dict, item: dict, level: str, model: str) -> dict:
+def fill_fields(rec: dict, item: dict, level: str, model: str, prompt_version: str = PROMPT_VERSION) -> dict:
     rec = dict(rec)
     rec.update({
-        "record_type": "paper", "schema_version": "v1", "evidence_level": level,
-        "annotator": {"model": model, "prompt_version": PROMPT_VERSION, "date": time.strftime("%Y-%m-%d")},
+        "record_type": "paper", "schema_version": SCHEMA_VER, "evidence_level": level,
+        "annotator": {"model": model, "prompt_version": prompt_version, "date": time.strftime("%Y-%m-%d")},
         "pmid": item["pmid"], "doi": item.get("doi"), "title": item["title"],
         "pub_year": item.get("pub_year"), "pub_date": item.get("pub_date"),
         "category_tracker": item.get("category_tracker"),
@@ -57,7 +63,7 @@ def fill_fields(rec: dict, item: dict, level: str, model: str) -> dict:
     return rec
 
 
-def run_one(item, level, system, user_tpl, model):
+def run_one(item, level, system, user_tpl, model, effort=None):
     if level == "abstract":
         text, kind = item["abstract"], "摘要"
     else:
@@ -66,11 +72,15 @@ def run_one(item, level, system, user_tpl, model):
     user = user_tpl.format(evidence_level=level, pmid=item["pmid"], pub_year=item.get("pub_year"),
                            title=item["title"], text_kind=kind, text=text)
     # 全文输入长、推理长：推理 token 也计入 max_tokens，8192 会截断 JSON（2026-12-28 实测 121/139 次截断）
-    res = chat_json(system, user, item_id=f"{level}:{item['pmid']}", prompt_version=PROMPT_VERSION, model=model,
-                    max_tokens=32768 if level == "fulltext" else 8192, max_retries=3 if level == "fulltext" else 5)
+    # 推理强度：默认 high（不传参数）；其他档位的结果和缓存分开存，prompt_version 带上后缀
+    pv = PROMPT_VERSION + ("" if SCHEMA_VER == "v1" else f"-{SCHEMA_VER}")
+    pv = pv if effort in (None, "high") else f"{pv}-effort-{effort}"
+    res = chat_json(system, user, item_id=f"{level}:{item['pmid']}", prompt_version=pv, model=model,
+                    max_tokens=32768 if level == "fulltext" else 8192, max_retries=3 if level == "fulltext" else 5,
+                    reasoning_effort=None if effort in (None, "high") else effort)
     if res["parsed"] is None:
         return None, ["JSON 解析失败"], res
-    rec = fill_fields(res["parsed"], item, level, res.get("model", model))
+    rec = fill_fields(res["parsed"], item, level, res.get("model", model), pv)
     src = {"pmid": item["pmid"], "title": item["title"], "abstract": text}
     errs = check(rec, src)
     return rec, errs, res
@@ -83,9 +93,14 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--model", default=DEFAULT_MODEL)
     ap.add_argument("--limit", type=int, default=None)
-    ap.add_argument("--budget", type=float, default=5.0, help="本次运行的费用上限（美元），超过即停")
+    ap.add_argument("--budget", type=float, default=5.0, help="本次运行的费用上限（人民币元），超过即停")
+    ap.add_argument("--effort", choices=["none", "low", "high", "max"], default="high",
+                    help="DeepSeek 推理强度；none 关闭思考。输出 token（含推理）是主要开销")
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--schema", choices=["v1", "v2"], default="v1")
     args = ap.parse_args()
+    global SCHEMA_VER
+    SCHEMA_VER = args.schema
 
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -97,12 +112,12 @@ def main():
     if args.level == "fulltext":
         items = [x for x in items if x.get("fulltext_path") and Path(x["fulltext_path"]).exists()]
     todo = [x for x in items if x["pmid"] not in done][: args.limit]
-    print(f"输入 {len(items)}，已完成 {len(done)}，本次 {len(todo)}；费用上限 ${args.budget}")
+    print(f"输入 {len(items)}，已完成 {len(done)}，本次 {len(todo)}；费用上限 ¥{args.budget}；推理强度 {args.effort}")
 
     system, user_tpl = build_prompts()
     spent, n_ok, n_err = 0.0, 0, 0
     with ThreadPoolExecutor(args.workers) as ex, open(out, "a") as fo, open(err_path, "a") as fe:
-        futs = {ex.submit(run_one, x, args.level, system, user_tpl, args.model): x for x in todo}
+        futs = {ex.submit(run_one, x, args.level, system, user_tpl, args.model, args.effort): x for x in todo}
         for fut in as_completed(futs):
             x = futs[fut]
             try:
@@ -112,7 +127,7 @@ def main():
                 n_err += 1
                 continue
             if not res.get("cached"):
-                spent += cost_usd(res.get("usage", {}))
+                spent += cost_cny(res.get("usage", {}))
             if rec is None:
                 fe.write(json.dumps({"pmid": x["pmid"], "errors": errs + [str(res.get("finish_reason"))]},
                                     ensure_ascii=False) + "\n")
@@ -128,13 +143,13 @@ def main():
                 fo.write(json.dumps(rec, ensure_ascii=False) + "\n")
                 fo.flush()
             if spent > args.budget:
-                print(f"达到费用上限 ${spent:.3f}，停止提交新任务")
+                print(f"达到费用上限 ¥{spent:.3f}，停止提交新任务")
                 for f in futs:
                     f.cancel()
                 break
             if (n_ok + n_err) % 20 == 0:
-                print(f"  完成 {n_ok + n_err}/{len(todo)}，校验通过 {n_ok}，本次费用 ${spent:.3f}")
-    print(f"结束：通过 {n_ok}，有问题 {n_err}，本次费用 ${spent:.3f}；累计 {usage_summary(PROMPT_VERSION)}")
+                print(f"  完成 {n_ok + n_err}/{len(todo)}，校验通过 {n_ok}，本次费用 ¥{spent:.3f}", flush=True)
+    print(f"结束：通过 {n_ok}，有问题 {n_err}，本次费用 ¥{spent:.3f}")
 
 
 if __name__ == "__main__":

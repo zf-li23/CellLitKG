@@ -1,14 +1,325 @@
 name	type	canonical	ontology_id	ontology_label	match
-kidney	Tissue	kidney	UBERON:0002113	kidney	exact
-nephrotoxicity	Disease	nephrotoxicity			none
-metastatic colorectal cancer	Disease	metastatic colorectal cancer			none
-inflorescence	Tissue	inflorescence	PO:0009049	inflorescence	exact
-retina	Tissue	retina	UBERON:0000966	retina	exact
+brain	Tissue	brain	UBERON:0000955	brain	exact
 cancer	Disease	cancer	MONDO:0004992	cancer	exact
-breast carcinoma	Disease	breast carcinoma	MONDO:0004989	breast carcinoma	exact
-aleurone layer	Tissue	aleurone layer	PO:0005360	aleurone layer	exact
-caryopsis	Tissue	caryopsis	PO:0030104	caryopsis fruit	fuzzy
-ectoderm	Tissue	ectoderm	UBERON:0000924	ectoderm	exact
+liver	Tissue	liver	UBERON:0002107	liver	exact
+breast cancer	Disease	breast cancer	MONDO:0007254	breast cancer	exact
+skin	Tissue	skin	UBERON:0003530	pedal digit skin	fuzzy
+heart	Tissue	heart	UBERON:0000948	heart	exact
+kidney	Tissue	kidney	UBERON:0002113	kidney	exact
+embryo	Tissue	embryo	UBERON:0000922	embryo	exact
+colorectal cancer	Disease	colorectal cancer	MONDO:0005575	colorectal cancer	exact
+lung	Tissue	lung	UBERON:0002048	lung	exact
+lymph node	Tissue	lymph node	UBERON:0000029	lymph node	exact
+colon	Tissue	colon	UBERON:0001155	colon	exact
+dorsolateral prefrontal cortex	Tissue	dorsolateral prefrontal cortex	UBERON:0009834	dorsolateral prefrontal cortex	exact
+intestine	Tissue	intestine	UBERON:0000160	intestine	exact
+COVID-19	Disease	COVID-19	MONDO:0100320	post-COVID-19 disorder	fuzzy
+melanoma	Disease	melanoma	MONDO:0005105	melanoma	exact
+tonsil	Tissue	tonsil	UBERON:0002372	tonsil	exact
+hippocampus	Tissue	hippocampus	UBERON:0003881	CA1 field of hippocampus	fuzzy
+pancreatic ductal adenocarcinoma	Disease	pancreatic ductal adenocarcinoma	MONDO:0005184	pancreatic ductal adenocarcinoma	exact
+triple-negative breast cancer	Disease	triple-negative breast carcinoma	MONDO:0005494	triple-negative breast carcinoma	exact
 head and neck squamous cell carcinoma	Disease	head and neck squamous cell carcinoma	MONDO:0010150	head and neck squamous cell carcinoma	exact
-neural crest	Tissue	neural crest	UBERON:0002342	neural crest	exact
-colorectum	Tissue	colorectum	UBERON:0012652	colorectum	exact
+pancreas	Tissue	pancreas	UBERON:0001264	pancreas	exact
+colitis	Disease	colitis	MONDO:0005292	colitis	exact
+prostate cancer	Disease	prostate cancer	MONDO:0008315	prostate cancer	exact
+skeletal muscle	Tissue	skeletal muscle	UBERON:0004857	skeletal muscle connective tissue	fuzzy
+Alzheimer disease	Disease	Alzheimer disease	MONDO:0004975	Alzheimer disease	exact
+olfactory bulb	Tissue	olfactory bulb	UBERON:0002264	olfactory bulb	exact
+retina	Tissue	retina	UBERON:0000966	retina	exact
+cerebellum	Tissue	cerebellum	UBERON:0002037	cerebellum	exact
+ulcerative colitis	Disease	ulcerative colitis	MONDO:0005101	ulcerative colitis	exact
+hepatocellular carcinoma	Disease	hepatocellular carcinoma	MONDO:0007256	hepatocellular carcinoma	exact
+stem	Tissue	stem	PO:0009047	stem	exact
+type 2 diabetes mellitus	Disease	type 2 diabetes mellitus	MONDO:0005148	type 2 diabetes mellitus	exact
+small intestine	Tissue	small intestine	UBERON:0002108	small intestine	exact
+placenta	Tissue	placenta	UBERON:0001987	placenta	exact
+cerebral cortex	Tissue	cerebral cortex	UBERON:0000956	cerebral cortex	exact
+liver cancer	Disease	liver cancer	MONDO:0002691	liver cancer	exact
+glioblastoma	Disease	glioblastoma	MONDO:0018177	glioblastoma	exact
+HIV infection	Disease	HIV infectious disease	MONDO:0005109	HIV infectious disease	exact
+subventricular zone	Tissue	postnatal subventricular zone	UBERON:0004922	postnatal subventricular zone	exact
+obesity	Disease	Obesity	HP:0001513	Obesity	exact
+lung adenocarcinoma	Disease	lung adenocarcinoma	MONDO:0005061	lung adenocarcinoma	exact
+bladder cancer	Disease	urinary bladder carcinoma	MONDO:0004986	urinary bladder carcinoma	exact
+glioma	Disease	glioma	MONDO:0021042	glioma	exact
+decidua	Tissue	decidua	UBERON:0002450	decidua	exact
+lung cancer	Disease	lung cancer	MONDO:0008903	lung cancer	exact
+clear cell renal cell carcinoma	Disease	clear cell renal carcinoma	MONDO:0005005	clear cell renal carcinoma	exact
+hypothalamus	Tissue	hypothalamus	UBERON:0001898	hypothalamus	exact
+ileum	Tissue	ileum	UBERON:0002116	ileum	exact
+rheumatoid arthritis	Disease	rheumatoid arthritis	MONDO:0008383	rheumatoid arthritis	exact
+Alzheimer's disease	Disease	Alzheimer's disease	MONDO:0011913	Alzheimer disease 3	fuzzy
+gastric cancer	Disease	gastric cancer	MONDO:0001056	gastric cancer	exact
+brain metastasis	Disease	brain metastasis			none
+systemic sclerosis	Disease	systemic sclerosis	MONDO:0005100	systemic sclerosis	exact
+seed	Tissue	seed	PO:0009010	seed	exact
+insulin resistance	Disease	Insulin resistance	HP:0000855	Insulin resistance	exact
+soleus muscle	Tissue	soleus muscle	UBERON:0001389	soleus muscle	exact
+diabetes mellitus	Disease	diabetes mellitus	MONDO:0005015	diabetes mellitus	exact
+cardiovascular disease	Disease	cardiovascular disorder	MONDO:0004995	cardiovascular disorder	exact
+multiple myeloma	Disease	plasma cell myeloma	MONDO:0009693	plasma cell myeloma	exact
+islet of Langerhans	Tissue	islet of Langerhans	UBERON:0000006	islet of Langerhans	exact
+metabolic dysfunction-associated steatotic liver disease	Disease	metabolic dysfunction-associated steatotic liver disease	MONDO:0013209	metabolic dysfunction-associated steatotic liver disease	exact
+diabetic kidney disease	Disease	diabetic kidney disease	MONDO:0005016	diabetic kidney disease	exact
+testis	Tissue	testis	UBERON:0000473	testis	exact
+inflammatory bowel disease	Disease	inflammatory bowel disease	MONDO:0005265	inflammatory bowel disease	exact
+pulmonary fibrosis	Disease	pulmonary fibrosis	MONDO:0002771	pulmonary fibrosis	exact
+asthma	Disease	asthma	MONDO:0004979	asthma	exact
+cutaneous squamous cell carcinoma	Disease	skin squamous cell carcinoma	MONDO:0002529	skin squamous cell carcinoma	exact
+diffuse large B-cell lymphoma	Disease	diffuse large B-cell lymphoma	MONDO:0018905	diffuse large B-cell lymphoma	exact
+colorectal adenocarcinoma	Disease	colorectal adenocarcinoma	MONDO:0005008	colorectal adenocarcinoma	exact
+basal cell carcinoma	Disease	basal cell carcinoma	MONDO:0020804	basal cell carcinoma	exact
+conjunctiva	Tissue	conjunctiva	UBERON:0001811	conjunctiva	exact
+dementia	Disease	dementia	MONDO:0001627	dementia	exact
+white adipose tissue	Tissue	white adipose tissue	UBERON:0001347	white adipose tissue	exact
+bone marrow	Tissue	bone marrow	UBERON:0002371	bone marrow	exact
+pancreatic cancer	Disease	pancreatic cancer	MONDO:0013235	pancreatic cancer, susceptibility to, 2	fuzzy
+spleen	Tissue	spleen	UBERON:0002106	spleen	exact
+liver cirrhosis	Disease	liver cirrhosis	MONDO:0006644	alcoholic liver cirrhosis	fuzzy
+chronic hepatitis B	Disease	chronic hepatitis B virus infection	MONDO:0005366	chronic hepatitis B virus infection	exact
+corpus callosum	Tissue	corpus callosum	UBERON:0002336	corpus callosum	exact
+neuroinflammation	Disease	Neuroinflammation	HP:0033429	Neuroinflammation	exact
+lung cancer brain metastasis	Disease	lung cancer brain metastasis			none
+thrombocytopenia	Disease	thrombocytopenia	MONDO:0002049	thrombocytopenia	exact
+lipodystrophy	Disease	lipodystrophy	MONDO:0006573	lipodystrophy	exact
+amyotrophic lateral sclerosis	Disease	amyotrophic lateral sclerosis	MONDO:0004976	amyotrophic lateral sclerosis	exact
+esophageal adenocarcinoma	Disease	esophageal adenocarcinoma	MONDO:0005028	esophageal adenocarcinoma	exact
+lung squamous cell carcinoma	Disease	squamous cell lung carcinoma	MONDO:0005097	squamous cell lung carcinoma	exact
+locus coeruleus	Tissue	locus ceruleus	UBERON:0002148	locus ceruleus	exact
+combined hepatocellular-cholangiocarcinoma	Disease	combined hepatocellular-cholangiocarcinoma	MONDO:0044791	combined hepatocellular carcinoma and cholangiocarcinoma	fuzzy
+hepatic echinococcosis	Disease	echinococcosis	MONDO:0005738	echinococcosis	exact
+choroid	Tissue	choroid	UBERON:0002443	choroidal blood vessel	fuzzy
+age-related macular degeneration	Disease	age-related macular degeneration	MONDO:0005150	age-related macular degeneration	exact
+cutaneous lupus erythematosus	Disease	cutaneous lupus erythematosus	MONDO:0005282	cutaneous lupus erythematosus	exact
+monkeypox	Disease	monkeypox	MONDO:0002594	monkeypox	exact
+skeletal muscle tissue	Tissue	skeletal muscle tissue	UBERON:0001134	skeletal muscle tissue	exact
+adrenal gland	Tissue	adrenal gland	UBERON:0002369	adrenal gland	exact
+osteosarcoma	Disease	osteosarcoma	MONDO:0009807	osteosarcoma	exact
+head and neck cancer	Disease	head and neck cancer	MONDO:0005627	head and neck cancer	exact
+cardiac allograft rejection	Disease	cardiac allograft rejection			none
+uterine spiral artery	Tissue	uterine spiral artery	UBERON:0015171	uterine spiral artery	exact
+Parkinson disease	Disease	Parkinson disease	MONDO:0005180	Parkinson disease	exact
+substantia nigra	Tissue	substantia nigra	UBERON:0002038	substantia nigra	exact
+psoriasis	Disease	psoriasis	MONDO:0005083	psoriasis	exact
+root	Tissue	root	NCBITaxon:1	root	exact
+inflorescence	Tissue	inflorescence	PO:0009049	inflorescence	exact
+antler	Tissue	antler	UBERON:0006971	antler	exact
+abdominal aortic aneurysm	Disease	abdominal aortic aneurysm	MONDO:0005350	abdominal aortic aneurysm	exact
+rice blast	Disease	rice blast			none
+chronic kidney disease	Disease	chronic kidney disease	MONDO:0005300	chronic kidney disease	exact
+ciliary body	Tissue	ciliary body	UBERON:0001775	ciliary body	exact
+retinal artery occlusion	Disease	retinal artery occlusion	MONDO:0006948	retinal artery occlusion	exact
+intraductal papillary mucinous neoplasm	Disease	pancreatic intraductal papillary-mucinous neoplasm	MONDO:0004286	pancreatic intraductal papillary-mucinous neoplasm	exact
+large intestine	Tissue	large intestine	UBERON:0000059	large intestine	exact
+atopic dermatitis	Disease	atopic eczema	MONDO:0004980	atopic eczema	exact
+allergic asthma	Disease	allergic asthma	MONDO:0004784	allergic asthma	exact
+nodose ganglion	Tissue	inferior vagus X ganglion	UBERON:0005363	inferior vagus X ganglion	exact
+sepal	Tissue	sepal	PO:0009031	sepal	exact
+renal tubulointerstitium	Tissue	renal tubulointerstitium			none
+late-onset preeclampsia	Disease	late-onset preeclampsia			none
+obliterative bronchiolitis	Disease	obliterative bronchiolitis	MONDO:0015265	bronchiolitis obliterans syndrome	fuzzy
+chronic lung allograft dysfunction	Disease	chronic lung allograft dysfunction			none
+lupus nephritis	Disease	lupus nephritis	MONDO:0005556	lupus nephritis	exact
+low-grade serous ovarian carcinoma	Disease	low-grade serous ovarian carcinoma	MONDO:1060257	low-grade serous ovarian carcinoma	exact
+thymus	Tissue	thymus	UBERON:0002370	thymus	exact
+psychiatric disorder	Disease	psychiatric disorder	MONDO:0002025	psychiatric disorder	exact
+dorsal root ganglion	Tissue	dorsal root ganglion	UBERON:0000044	dorsal root ganglion	exact
+dermatomyositis	Disease	dermatomyositis	MONDO:0016367	dermatomyositis	exact
+inflammatory myopathy	Disease	inflammatory myopathy	MONDO:0020122	acquired idiopathic inflammatory myopathy	fuzzy
+retinal pigment epithelium	Tissue	pigmented layer of retina	UBERON:0001782	pigmented layer of retina	exact
+ocular mesenchyme	Tissue	ocular mesenchyme			none
+central nervous system	Tissue	central nervous system	UBERON:0001017	central nervous system	exact
+jejunum	Tissue	jejunum	UBERON:0002115	jejunum	exact
+radiation injury	Disease	radiation injury	MONDO:0043458	radiation injury	exact
+ovarian cancer	Disease	ovarian cancer	MONDO:0008170	ovarian cancer	exact
+ischemia-reperfusion injury	Disease	ischemia reperfusion injury	MONDO:0005203	ischemia reperfusion injury	exact
+oral squamous cell carcinoma	Disease	oral cavity squamous cell carcinoma	MONDO:0004958	oral cavity squamous cell carcinoma	exact
+pituitary gland	Tissue	pituitary gland	UBERON:0000007	pituitary gland	exact
+xylem	Tissue	xylem	PO:0005352	xylem	exact
+idiopathic pulmonary fibrosis	Disease	idiopathic pulmonary fibrosis	MONDO:0800504	idiopathic pulmonary fibrosis	exact
+periodontitis	Disease	periodontitis	MONDO:0005076	periodontitis	exact
+periodontal ligament	Tissue	periodontal ligament	UBERON:0008266	periodontal ligament	exact
+gastrointestinal system	Tissue	alimentary part of gastrointestinal system	UBERON:0005409	alimentary part of gastrointestinal system	exact
+tibia	Tissue	tibia	UBERON:0000979	tibia	exact
+ovary	Tissue	ovary	UBERON:0000992	ovary	exact
+hepatitis D	Disease	hepatitis D virus infection	MONDO:0005789	hepatitis D virus infection	exact
+diabetic eye disease	Disease	diabetic eye disease			none
+renal cell carcinoma	Disease	renal cell carcinoma	MONDO:0005086	renal cell carcinoma	exact
+pancreatic adenocarcinoma	Disease	pancreatic adenocarcinoma	MONDO:0006047	pancreatic adenocarcinoma	exact
+mucosal melanoma	Disease	mucosal melanoma	MONDO:0000544	mucosal melanoma	exact
+oropharyngeal squamous cell carcinoma	Disease	oropharynx squamous cell carcinoma	MONDO:0044704	oropharynx squamous cell carcinoma	exact
+type 1 diabetes mellitus	Disease	type 1 diabetes mellitus	MONDO:0005147	type 1 diabetes mellitus	exact
+exocrine pancreas	Tissue	exocrine pancreas	UBERON:0000017	exocrine pancreas	exact
+decidua compacta	Tissue	decidua compacta			none
+tonsil cancer	Disease	tonsil cancer	MONDO:0006998	tonsil cancer	exact
+salivary gland	Tissue	salivary gland	UBERON:0004809	salivary gland epithelium	fuzzy
+myocardial infarction	Disease	myocardial infarction	MONDO:0005068	myocardial infarction	exact
+nasal polyp	Disease	nasal cavity polyp	MONDO:0006314	nasal cavity polyp	exact
+calcarine cortex	Tissue	primary visual cortex	UBERON:0002436	primary visual cortex	exact
+cerebral amyloid angiopathy	Disease	cerebral amyloid angiopathy	MONDO:0005620	cerebral amyloid angiopathy	exact
+primary visual cortex	Tissue	primary visual cortex	UBERON:0002436	primary visual cortex	exact
+membranous nephropathy	Disease	membranous glomerulonephritis	MONDO:0005376	membranous glomerulonephritis	exact
+glomerulus	Tissue	renal glomerulus	UBERON:0000074	renal glomerulus	exact
+influenza-associated pulmonary aspergillosis	Disease	influenza-associated pulmonary aspergillosis			none
+COVID-19-associated pulmonary aspergillosis	Disease	COVID-19-associated pulmonary aspergillosis			none
+endosperm	Tissue	endosperm	PO:0009089	endosperm	exact
+antibody-mediated rejection	Disease	antibody-mediated rejection			none
+T cell-mediated rejection	Disease	T cell-mediated rejection			none
+BK nephropathy	Disease	BK nephropathy	MONDO:0022529	BK-virus nephropathy	fuzzy
+chronic pyelonephritis	Disease	chronic pyelonephritis	MONDO:0001110	chronic pyelonephritis	exact
+dentate gyrus	Tissue	dentate gyrus of hippocampal formation	UBERON:0001885	dentate gyrus of hippocampal formation	exact
+atherothrombosis	Disease	atherothrombosis			none
+fracture nonunion	Disease	fracture nonunion			none
+neural tube	Tissue	neural tube	UBERON:0001049	neural tube	exact
+nephrotoxicity	Disease	nephrotoxicity			none
+osteoporosis	Disease	osteoporosis	MONDO:0005298	osteoporosis	exact
+sarcoidosis	Disease	sarcoidosis	MONDO:0019338	sarcoidosis	exact
+MALT lymphoma	Disease	MALT lymphoma	MONDO:0007650	MALT lymphoma	exact
+visual cortex	Tissue	visual cortex	UBERON:0000411	visual cortex	exact
+synovium	Tissue	synovial membrane of synovial joint	UBERON:0002018	synovial membrane of synovial joint	exact
+osteoarthritis	Disease	osteoarthritis	MONDO:0005178	osteoarthritis	exact
+hypertrophic scar	Disease	hypertrophic scar			none
+dry eye disease	Disease	dry eye disease			none
+toxic epidermal necrolysis	Disease	toxic epidermal necrolysis	MONDO:0019810	toxic epidermal necrolysis	exact
+duodenum	Tissue	duodenum	UBERON:0002114	duodenum	exact
+celiac disease	Disease	celiac disease	MONDO:0005130	celiac disease	exact
+diabetic nephropathy	Disease	diabetic kidney disease	MONDO:0005016	diabetic kidney disease	exact
+maternal-fetal interface	Tissue	maternal-fetal interface			none
+temporal cortex	Tissue	temporal cortex	UBERON:0016538	temporal cortex	exact
+white matter	Tissue	white matter	UBERON:0002316	white matter	exact
+cortex	Tissue	cortex	UBERON:0001851	cortex	exact
+eye	Tissue	eye	UBERON:0000970	eye	exact
+Parkinson's disease	Disease	Parkinson's disease	MONDO:0010820	autosomal recessive juvenile Parkinson disease 2	fuzzy
+denervation	Disease	denervation			none
+diabetes	Disease	diabetes	MONDO:0005148	type 2 diabetes mellitus	fuzzy
+bone	Tissue	bone	UBERON:0004251	hindlimb zeugopod bone	fuzzy
+spinal cord	Tissue	spinal cord	UBERON:0002240	spinal cord	exact
+medullary thyroid carcinoma	Disease	medullary thyroid gland carcinoma	MONDO:0015277	medullary thyroid gland carcinoma	exact
+metastatic cutaneous melanoma	Disease	metastatic cutaneous melanoma			none
+lumbar spinal cord	Tissue	lumbar spinal cord	UBERON:0002792	lumbar spinal cord	exact
+triple-negative breast carcinoma	Disease	triple-negative breast carcinoma	MONDO:0005494	triple-negative breast carcinoma	exact
+renal cortex	Tissue	renal cortex	UBERON:0005268	renal cortex artery	fuzzy
+endocrine gland neoplasm	Disease	endocrine gland neoplasm	MONDO:0002082	endocrine gland neoplasm	exact
+subcortex	Tissue	cerebral subcortex	UBERON:0000454	cerebral subcortex	exact
+hippocampal formation	Tissue	hippocampal formation	UBERON:0002421	hippocampal formation	exact
+hepatic lobule	Tissue	liver lobule	UBERON:0004647	liver lobule	exact
+ischemic stroke	Disease	ischemic stroke	MONDO:1060198	ischemic stroke	exact
+root nodule	Tissue	root nodule	PO:0003023	root nodule	exact
+chronic hepatitis B virus infection	Disease	chronic hepatitis B virus infection	MONDO:0005366	chronic hepatitis B virus infection	exact
+intestinal villus	Tissue	intestinal villus	UBERON:0001213	intestinal villus	exact
+neuromuscular junction	Tissue	neuromuscular junction	GO:0031594	neuromuscular junction	exact
+blastema	Tissue	blastema	UBERON:0005306	blastema	exact
+non-alcoholic fatty liver disease	Disease	metabolic dysfunction-associated steatotic liver disease	MONDO:0013209	metabolic dysfunction-associated steatotic liver disease	exact
+group 4 medulloblastoma	Disease	group 4 medulloblastoma	MONDO:0956967	medulloblastoma non-WNT/non-SHH group 4	fuzzy
+extramedullary plasmacytoma	Disease	extramedullary plasmacytoma	MONDO:0002754	extramedullary plasmacytoma	exact
+serous borderline ovarian tumor	Disease	serous borderline ovarian tumor	MONDO:0020662	borderline ovarian serous tumor	fuzzy
+liver fibrosis	Disease	liver fibrosis	MONDO:1012756	congenital liver fibrosis, PKHD1-related, horse	fuzzy
+pleural malignant mesothelioma	Disease	malignant pleural mesothelioma	MONDO:0005112	malignant pleural mesothelioma	exact
+combined hepatocellular carcinoma and cholangiocarcinoma	Disease	combined hepatocellular carcinoma and cholangiocarcinoma	MONDO:0044791	combined hepatocellular carcinoma and cholangiocarcinoma	exact
+outer limiting membrane	Tissue	outer limiting layer of retina	UBERON:0001788	outer limiting layer of retina	exact
+colonic crypt	Tissue	crypt of Lieberkuhn of colon	UBERON:0013485	crypt of Lieberkuhn of colon	exact
+breast ductal carcinoma in situ	Disease	ductal breast carcinoma in situ	MONDO:0005023	ductal breast carcinoma in situ	exact
+invasive breast carcinoma	Disease	invasive breast carcinoma	MONDO:0006256	invasive breast carcinoma	exact
+acute kidney injury	Disease	acute kidney injury	MONDO:0002492	acute kidney injury	exact
+proximal tubule	Tissue	proximal tubule	UBERON:0004134	proximal tubule	exact
+HIV infectious disease	Disease	HIV infectious disease	MONDO:0005109	HIV infectious disease	exact
+IDH-mutant glioma	Disease	IDH-mutant glioma			none
+iliac crest	Tissue	iliac crest	UBERON:0014437	iliac crest	exact
+proteinopathy	Disease	proteostasis deficiencies	MONDO:0021179	proteostasis deficiencies	exact
+lens suture	Tissue	lens suture			none
+hepatic steatosis	Disease	Hepatic steatosis	HP:0001397	Hepatic steatosis	exact
+muscle denervation	Disease	muscle denervation			none
+endocrine pancreas	Tissue	endocrine pancreas	UBERON:0000016	endocrine pancreas	exact
+cornu ammonis	Tissue	Ammon's horn	UBERON:0001954	Ammon's horn	exact
+cephalic ganglion	Tissue	cephalic ganglion			none
+liver failure	Disease	liver failure	MONDO:0100192	liver failure	exact
+neck of femur	Tissue	neck of femur	UBERON:0007119	neck of femur	exact
+metabolic dysfunction-associated steatohepatitis	Disease	metabolic dysfunction-associated steatohepatitis	MONDO:0007027	metabolic dysfunction-associated steatohepatitis	exact
+ocular surface region	Tissue	ocular surface region	UBERON:0010409	ocular surface region	exact
+non-small cell lung carcinoma	Disease	non-small cell lung carcinoma	MONDO:0005233	non-small cell lung carcinoma	exact
+midbrain	Tissue	midbrain	UBERON:0001891	midbrain	exact
+thalamus	Tissue	thalamus	UBERON:0002945	ventral posteromedial nucleus of thalamus	fuzzy
+striatum	Tissue	striatum	UBERON:0002435	striatum	exact
+interface dermatitis	Disease	interface dermatitis	MONDO:1011750	follicular dysplasia and interface dermatitis, non-human animal	fuzzy
+eye disease	Disease	eye disorder	MONDO:0005328	eye disorder	exact
+stroke	Disease	Stroke	HP:0001297	Stroke	exact
+nodule	Tissue	cerebellum vermis lobule X	UBERON:0004083	cerebellum vermis lobule X	exact
+blood	Tissue	blood	UBERON:0000178	blood	exact
+subcutaneous adipose tissue	Tissue	subcutaneous adipose tissue	UBERON:0002190	subcutaneous adipose tissue	exact
+omental adipose tissue	Tissue	omental adipose tissue			none
+perivascular adipose tissue	Tissue	perivascular adipose tissue			none
+dyslipidemia	Disease	inherited lipid metabolism disorder	MONDO:0002525	inherited lipid metabolism disorder	exact
+medullary thyroid cancer	Disease	medullary thyroid gland carcinoma	MONDO:0015277	medullary thyroid gland carcinoma	exact
+deep vein thrombosis	Disease	deep vein thrombosis			none
+ankylosing spondylitis	Disease	ankylosing spondylitis	MONDO:0005306	ankylosing spondylitis	exact
+primary sclerosing cholangitis	Disease	primary sclerosing cholangitis	MONDO:0013433	primary sclerosing cholangitis	exact
+pyoderma gangrenosum	Disease	pyoderma gangrenosum	MONDO:0018824	pyoderma gangrenosum	exact
+interstitial lung disease	Disease	interstitial lung disease	MONDO:0015925	interstitial lung disease	exact
+erythema nodosum	Disease	erythema nodosum	MONDO:0850231	erythema nodosum	exact
+prostate	Tissue	prostate	UBERON:0004243	prostate gland smooth muscle	fuzzy
+castration-resistant prostate cancer	Disease	castration-resistant prostate cancer			none
+airway	Tissue	respiratory airway	UBERON:0001005	respiratory airway	exact
+nonalcoholic fatty liver disease	Disease	metabolic dysfunction-associated steatotic liver disease	MONDO:0013209	metabolic dysfunction-associated steatotic liver disease	exact
+medulloblastoma	Disease	medulloblastoma	MONDO:0007959	medulloblastoma	exact
+extramedullary disease	Disease	extramedullary disease			none
+bronchiolitis obliterans syndrome	Disease	bronchiolitis obliterans syndrome	MONDO:0015265	bronchiolitis obliterans syndrome	exact
+serous borderline tumor	Disease	serous borderline tumor	MONDO:0020662	borderline ovarian serous tumor	fuzzy
+kidney cortex	Tissue	cortex of kidney	UBERON:0001225	cortex of kidney	exact
+muscle injury	Disease	muscle injury	MONDO:1015560	muscle injury, non-human animal	fuzzy
+fibrosis	Disease	fibrosis	MONDO:0009062	cystic fibrosis-gastritis-megaloblastic anemia syndrome	fuzzy
+malignant pleural mesothelioma	Disease	malignant pleural mesothelioma	MONDO:0005112	malignant pleural mesothelioma	exact
+hepatocellular carcinoma-cholangiocarcinoma	Disease	hepatocellular carcinoma-cholangiocarcinoma	MONDO:0044791	combined hepatocellular carcinoma and cholangiocarcinoma	fuzzy
+cutaneous melanoma	Disease	cutaneous melanoma	MONDO:0005012	cutaneous melanoma	exact
+adipose tissue	Tissue	adipose tissue	UBERON:0001013	adipose tissue	exact
+Crohn's disease	Disease	Crohn disease	MONDO:0005011	Crohn disease	exact
+early stage lung cancer	Disease	early stage lung cancer			none
+locally relapsed breast cancer	Disease	locally relapsed breast cancer			none
+ductal carcinoma in situ	Disease	ductal breast carcinoma in situ	MONDO:0005023	ductal breast carcinoma in situ	exact
+invasive breast cancer	Disease	invasive breast carcinoma	MONDO:0006256	invasive breast carcinoma	exact
+breast	Tissue	breast	UBERON:0000310	breast	exact
+colon crypt	Tissue	colon crypt	UBERON:0013485	crypt of Lieberkuhn of colon	fuzzy
+kidney injury	Disease	kidney injury	MONDO:1013530	acute kidney injury, non-human animal	fuzzy
+diffuse IDH-mutated glioma	Disease	diffuse IDH-mutated glioma			none
+brain tumor	Disease	brain tumor	MONDO:0002914	childhood brain stem neoplasm	fuzzy
+allograft rejection	Disease	allograft rejection			none
+toxic proteinopathy	Disease	toxic proteinopathy			none
+lens	Tissue	lens of camera-type eye	UBERON:0000965	lens of camera-type eye	exact
+steatosis	Disease	steatosis	MONDO:0009220	visceral steatosis, congenital	fuzzy
+choroid plexus	Tissue	choroid plexus	UBERON:0001886	choroid plexus	exact
+spiral artery	Tissue	uterine spiral artery	UBERON:0015171	uterine spiral artery	exact
+gastrointestinal tract	Tissue	alimentary part of gastrointestinal system	UBERON:0005409	alimentary part of gastrointestinal system	exact
+frailty	Disease	frailty			none
+muscle atrophy	Disease	muscle atrophy	MONDO:0010401	X-linked myopathy with postural muscle atrophy	fuzzy
+drug-induced pulmonary fibrosis	Disease	drug-induced pulmonary fibrosis			none
+tauopathy	Disease	tauopathy	MONDO:0005574	tauopathy	exact
+follicular lymphoma	Disease	follicular lymphoma	MONDO:0018906	follicular lymphoma	exact
+influenza	Disease	influenza	MONDO:0005812	influenza	exact
+bronchus	Tissue	bronchus	UBERON:0002185	bronchus	exact
+cornu Ammonis	Tissue	Ammon's horn	UBERON:0001954	Ammon's horn	exact
+cephalic ganglia	Tissue	cephalic ganglia			none
+carotid artery	Tissue	carotid artery segment	UBERON:0005396	carotid artery segment	exact
+renal tubule	Tissue	renal tubule	UBERON:0009773	renal tubule	exact
+bone tissue	Tissue	bone tissue	UBERON:0002481	bone tissue	exact
+early-onset liver failure	Disease	early-onset liver failure			none
+MASH	Disease	metabolic dysfunction-associated steatohepatitis	MONDO:0007027	metabolic dysfunction-associated steatohepatitis	exact
+COVID-19 induced lung fibrosis	Disease	COVID-19 induced lung fibrosis			none
+endocrine tumor	Disease	endocrine gland neoplasm	MONDO:0002082	endocrine gland neoplasm	exact
+synovial membrane	Tissue	synovial membrane of synovial joint	UBERON:0002018	synovial membrane of synovial joint	exact
+delayed graft function	Disease	delayed graft function			none
+non-small cell lung cancer	Disease	non-small cell lung carcinoma	MONDO:0005233	non-small cell lung carcinoma	exact
+cornea	Tissue	cornea	UBERON:0000964	cornea	exact
+corneal graft rejection	Disease	corneal graft rejection			none
+mammary gland	Tissue	mammary gland	UBERON:0001911	mammary gland	exact
+small cell carcinoma of the ovary, hypercalcemic type	Disease	small cell carcinoma of the ovary, hypercalcemic type	MONDO:0004319	hypercalcemic type ovarian small cell carcinoma	fuzzy
+somatosensory cortex	Tissue	somatosensory cortex	UBERON:0008930	somatosensory cortex	exact
+HER2+ breast cancer	Disease	HER2+ breast cancer	MONDO:0000618	Her2-receptor negative breast cancer	fuzzy
+stomach	Tissue	stomach	UBERON:0000945	stomach	exact
+telencephalon	Tissue	telencephalon	UBERON:0001893	telencephalon	exact
+renal ischemia-reperfusion injury	Disease	renal ischemia-reperfusion injury			none
+high-grade serous ovarian carcinoma	Disease	high-grade serous ovarian carcinoma			none
+colon adenocarcinoma	Disease	colon adenocarcinoma	MONDO:0002271	colon adenocarcinoma	exact
+liver metastasis	Disease	metastatic malignant neoplasm in the liver	MONDO:1060297	metastatic malignant neoplasm in the liver	exact
+skin squamous cell carcinoma	Disease	skin squamous cell carcinoma	MONDO:0002529	skin squamous cell carcinoma	exact
+medial preoptic area	Tissue	medial preoptic region	UBERON:0007769	medial preoptic region	exact
+leprosy	Disease	leprosy	MONDO:0005124	leprosy	exact

@@ -14,3 +14,15 @@
 {"batch": "batch_14", "status": "done", "n": 25, "n_done": 25, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-28"}}
 {"batch": "batch_15", "status": "done", "n": 25, "n_done": 25, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-28"}}
 {"batch": "batch_16", "status": "done", "n": 25, "n_done": 25, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-28"}}
+{"batch": "batch_17", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_18", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_19", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_20", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_21", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_22", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_23", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_24", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_25", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_26", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_27", "status": "done", "n": 24, "n_done": 24, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}
+{"batch": "batch_28", "status": "done", "n": 20, "n_done": 20, "n_invalid": 0, "annotator": {"model": "claude-opus-5-5", "prompt_version": "extract-v1", "date": "2026-12-29"}}

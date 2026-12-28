@@ -1,0 +1,3 @@
+{"pmid": "37349126", "errors": ["e4: mention not in text: tumor immune microenvironment"]}
+{"pmid": "33768318", "errors": ["e2: bad Platform.modality", "STUDIES: evidence not an exact substring: we collected a series of lymphomas, including 85 DLBCLs, 45 "]}
+{"pmid": "42989135", "errors": ["duplicate relation ('PERFORMS_TASK', 'P', 'e7')"]}

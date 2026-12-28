@@ -5,15 +5,20 @@
 > DeepSeek key 从环境变量 `DEEPSEEK_API_KEY` 读取；没有设置时依次读 `BioLitKG/.env`、`pubmed-spatial-tracker/.env`。
 > 所有 LLM 调用都有缓存（`data/cache/llm/`），中断后重跑同一条命令即可续跑；费用记录在 `logs/llm_usage.jsonl`。
 
-## 0. 价格核实（第一次跑大任务之前）
+## 0. 价格与推理强度
 
-`scripts/common/llm.py` 里的价格是占位值 `[待核实]`。到 DeepSeek 官网价格页核实后，用环境变量覆盖：
+`scripts/common/llm.py` 按人民币计价（DeepSeek 官网，2026-12-28 核实，deepseek-flash / V4.1-Flash）：
+每百万 token 缓存命中 ¥0.02、未命中 ¥1、输出 ¥4（含推理 token）；北京时间工作日 9:00–12:00、14:00–18:00 为高峰，价格 ×2，`is_peak()` 自动处理。尽量在夜间跑大任务。
 
-```bash
-export DEEPSEEK_PRICE_IN=...  DEEPSEEK_PRICE_IN_CACHED=...  DEEPSEEK_PRICE_OUT=...   # 美元 / 百万 token
-```
+推理强度 `--effort`（none / low / high，100 篇银标准对照，宽松匹配 + 别名，关系 F1）：
 
-实测（2026-12-28，占位价格；请求的模型是 deepseek-v4-flash，接口返回的模型名是 deepseek-flash，建图时按后者过滤来源）：读摘要每篇约 $0.0043，其中 system prompt 的约 8k token 大部分命中缓存。
+| effort | 关系 F1（vs Claude 银） | 随机组 | 每篇 | 19.4k 篇估算 |
+|---|---|---|---|---|
+| high（默认） | 0.755 | 0.732 | ¥0.0138 | ¥267 |
+| low | 0.736 | 0.683 | ¥0.009 | ¥176 |
+| none | 0.683 | 0.633 | ¥0.0037 | ¥70 |
+
+空间组学全量抽取采用 none（2026-12-29 决定，见 decisions.md）；实测约 ¥0.002/篇、32 并发约 400 篇/分钟。
 
 ## 1. 语料
 
@@ -36,11 +41,11 @@ with open("data/corpus/spatial_extract_input.jsonl", "w") as f:
                             "pub_date": r.pub_date, "doi": r.doi, "category_tracker": r.category}, ensure_ascii=False) + "\n")
 EOF
 python scripts/deepseek/extract.py --input data/corpus/spatial_extract_input.jsonl --level abstract \
-    --out annotations/deepseek_abstract/spatial_all_extract-v1.jsonl --budget 100 --workers 8
+    --out annotations/deepseek_abstract/spatial_all_extract-v1-none.jsonl --effort none --budget 110 --workers 32
 ```
 
-- 预计约 1.94 万篇 × $0.0043 ≈ $85（按占位价格），建议先用 `--limit 2000` 跑一段，看 `logs/llm_usage.jsonl` 里的实际费用再继续。
-- 跑完复核质量：`python scripts/eval/compare_tiers.py --ref annotations/silver/silver_v1.jsonl --pred annotations/deepseek_abstract/spatial_all_extract-v1.jsonl --name E3_full --group-file annotations/silver/selection_v1.jsonl`
+- 实测 none 档约 ¥0.002/篇，全量约 ¥40；中断后重跑同一命令续跑（失败的篇会自动重试）。
+- 跑完复核质量：`python scripts/eval/compare_tiers.py --ref annotations/silver/silver_v1.jsonl --pred annotations/deepseek_abstract/spatial_all_extract-v1-none.jsonl --name E3_full --group-file annotations/silver/selection_v1.jsonl`
 
 ## 3. 金标准（DeepSeek 读全文，按 gold_priority 从高到低）
 
@@ -60,7 +65,7 @@ python scripts/deepseek/extract.py --input annotations/gold/fulltext_input_ranke
 
 ```bash
 python scripts/kg/normalize.py --annotations "annotations/deepseek_abstract/*.jsonl" "annotations/silver/silver_v1.jsonl"
-python scripts/kg/build_kg.py --source tracker annotations/deepseek_abstract/spatial_all_extract-v1.jsonl --name kg_spatial_v1
+python scripts/kg/build_kg.py --source tracker annotations/deepseek_abstract/spatial_all_extract-v1-none.jsonl --name kg_spatial_v1
 ```
 
 ## 5. 实验
@@ -68,9 +73,9 @@ python scripts/kg/build_kg.py --source tracker annotations/deepseek_abstract/spa
 ```bash
 # E4 主实验 / E5 质量传导：不同来源建的图分别跑一遍
 python scripts/forecast/forecast.py --kg kg_spatial_v1 --source tracker --name E4_tracker
-python scripts/forecast/forecast.py --kg kg_spatial_v1 --source "deepseek-flash|extract-v1" --name E4_deepseek
+python scripts/forecast/forecast.py --kg kg_spatial_v1 --source "deepseek-flash|extract-v1-effort-none" --name E4_deepseek
 # E7 LLM 直接预测基线
-python scripts/forecast/llm_baseline.py --kg kg_spatial_v1 --source "deepseek-flash|extract-v1" --T 2025 --mode triple --name E7
+python scripts/forecast/llm_baseline.py --kg kg_spatial_v1 --source "deepseek-flash|extract-v1-effort-none" --T 2025 --mode triple --name E7
 # E2 泄漏探针
 python scripts/eval/leakage.py --title annotations/bronze/title_probe/title_part1.jsonl annotations/bronze/title_probe/title_part2.jsonl \
     --silver annotations/silver/silver_v1.jsonl

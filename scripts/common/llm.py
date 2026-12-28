@@ -21,10 +21,12 @@ USAGE_LOG = ROOT / "logs" / "llm_usage.jsonl"
 ENV_FILES = [ROOT / ".env", Path("/home/zf-li23/pubmed-spatial-tracker/.env")]
 BASE_URL = "https://api.deepseek.com"
 DEFAULT_MODEL = "deepseek-v4-flash"
-# 价格（美元 / 百万 token）[待核实]：以 DeepSeek 官网价格页为准，用命令行参数或环境变量覆盖
-PRICE_IN = float(os.environ.get("DEEPSEEK_PRICE_IN", "0.27"))
-PRICE_IN_CACHED = float(os.environ.get("DEEPSEEK_PRICE_IN_CACHED", "0.07"))
-PRICE_OUT = float(os.environ.get("DEEPSEEK_PRICE_OUT", "1.10"))
+# 价格（人民币元 / 百万 token），2026-12-29 核实自 https://api-docs.deepseek.com/zh-cn/quick_start/pricing ：
+# deepseek-flash 空闲时段 缓存命中 0.02、未命中 1、输出 4；高峰时段（北京时间工作日 9:00-12:00、14:00-18:00）翻倍。
+# 推理 token 计入 completion_tokens，按输出计费。可用环境变量覆盖。
+PRICE_IN_CACHED = float(os.environ.get("DEEPSEEK_PRICE_IN_CACHED", "0.02"))
+PRICE_IN = float(os.environ.get("DEEPSEEK_PRICE_IN", "1.0"))
+PRICE_OUT = float(os.environ.get("DEEPSEEK_PRICE_OUT", "4.0"))
 
 
 def _api_key() -> str:
@@ -45,7 +47,20 @@ def cache_path(model: str, prompt_version: str, item_id: str) -> Path:
     return CACHE / model / prompt_version / f"{item_id[:40].replace('/', '_')}_{safe}.json"
 
 
+def is_peak(t=None) -> bool:
+    """北京时间工作日 9:00-12:00、14:00-18:00 为高峰（法定节假日不算，这里不处理节假日）。"""
+    import datetime as dt
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))) if t is None else t
+    return now.weekday() < 5 and (9 <= now.hour < 12 or 14 <= now.hour < 18)
+
+
+def cost_cny(usage: dict) -> float:
+    """按调用当时的时段计价（元）。"""
+    return cost_usd(usage) * (2 if is_peak() else 1)
+
+
 def cost_usd(usage: dict) -> float:
+    """历史名称：实际是按空闲时段人民币价格计算的费用（元）。"""
     hit = usage.get("prompt_cache_hit_tokens", 0)
     miss = usage.get("prompt_cache_miss_tokens", usage.get("prompt_tokens", 0) - hit)
     out = usage.get("completion_tokens", 0)
@@ -54,7 +69,7 @@ def cost_usd(usage: dict) -> float:
 
 def chat_json(system: str, user: str, *, item_id: str, prompt_version: str, model: str = DEFAULT_MODEL,
               temperature: float = 0.0, max_tokens: int = 8192, timeout: int = 180, max_retries: int = 5,
-              use_cache: bool = True) -> dict:
+              use_cache: bool = True, reasoning_effort: str | None = None) -> dict:
     """调用 DeepSeek，要求返回 JSON 对象。返回 {"parsed": dict|None, "raw": str, "usage": dict, "cached": bool}。"""
     cp = cache_path(model, prompt_version, item_id)
     if use_cache and cp.exists():
@@ -68,6 +83,8 @@ def chat_json(system: str, user: str, *, item_id: str, prompt_version: str, mode
         "max_tokens": max_tokens,  # v4-flash 先推理，推理 token 也计入这个上限
         "response_format": {"type": "json_object"},
     }
+    if reasoning_effort:  # none 关闭思考；low / high / max 开启（默认 high）
+        payload["reasoning_effort"] = reasoning_effort
     headers = {"Authorization": f"Bearer {_api_key()}", "Content-Type": "application/json"}
     last_err = None
     for attempt in range(1, max_retries + 1):
@@ -88,7 +105,8 @@ def chat_json(system: str, user: str, *, item_id: str, prompt_version: str, mode
             USAGE_LOG.parent.mkdir(parents=True, exist_ok=True)
             with open(USAGE_LOG, "a") as f:
                 f.write(json.dumps({"item_id": item_id, "prompt_version": prompt_version, "model": out["model"],
-                                    "usage": usage, "cost_usd": round(cost_usd(usage), 6),
+                                    "usage": usage, "cost_cny": round(cost_cny(usage), 6),
+                                    "reasoning_effort": reasoning_effort,
                                     "seconds": out["seconds"], "ts": time.strftime("%Y-%m-%dT%H:%M:%S")}) + "\n")
             if parsed is None:
                 last_err = f"JSON 解析失败（finish_reason={out['finish_reason']}，completion_tokens={usage.get('completion_tokens')}）"
@@ -108,10 +126,10 @@ def chat_json(system: str, user: str, *, item_id: str, prompt_version: str, mode
 
 def usage_summary(prompt_version: str | None = None) -> dict:
     if not USAGE_LOG.exists():
-        return {"calls": 0, "cost_usd": 0.0}
+        return {"calls": 0, "cost_cny": 0.0}
     rows = [json.loads(l) for l in open(USAGE_LOG) if l.strip()]
     if prompt_version:
         rows = [r for r in rows if r["prompt_version"] == prompt_version]
     tot = lambda k: sum(r["usage"].get(k, 0) for r in rows)
     return {"calls": len(rows), "prompt_tokens": tot("prompt_tokens"), "completion_tokens": tot("completion_tokens"),
-            "cache_hit_tokens": tot("prompt_cache_hit_tokens"), "cost_usd": round(sum(r["cost_usd"] for r in rows), 4)}
+            "cache_hit_tokens": tot("prompt_cache_hit_tokens"), "cost_cny": round(sum(r.get("cost_cny", r.get("cost_usd", 0)) for r in rows), 4)}

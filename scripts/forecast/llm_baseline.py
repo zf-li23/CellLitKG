@@ -24,7 +24,7 @@ from sklearn.metrics import average_precision_score, roc_auc_score
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts" / "forecast"))
-from common.llm import chat_json, cost_usd  # noqa: E402
+from common.llm import chat_json, cost_cny as cost_usd  # noqa: E402
 from forecast import CORPUS, Snapshot, labels, load  # noqa: E402
 
 PROMPT_VERSION = "forecast-llm-v1"

@@ -1,0 +1,5 @@
+{"pmid": "33768318", "errors": ["STUDIES: evidence not an exact substring: we collected a series of lymphomas, including 85 DLBCLs, 45 ", "STUDIES: evidence not an exact substring: we collected a series of lymphomas, including 85 DLBCLs, 45 "]}
+{"pmid": "42523976", "errors": ["e4: mention not in text: hepatic alveolar Echinococcosis", "e5: mention not in text: hepatic cystic Echinococcosis"]}
+{"pmid": "36270275", "errors": ["STUDIES: evidence not an exact substring: CAFs are integral to the solid tumor microenvironment"]}
+{"pmid": "36515467", "errors": ["duplicate relation ('COMPARES', 'e2', 'e3')", "duplicate relation ('COMPARES', 'e4', 'e3')"]}
+{"pmid": "43002971", "errors": ["e9: mention not in text: single-cell analysis", "USES_METHOD: evidence not an exact substring: PTGDS was consistently prioritized by random forest, XGBoost", "USES_METHOD: evidence not an exact substring: PTGDS was consistently prioritized by random forest, XGBoost", "USES_METHOD: evidence not an exact substring: PTGDS was consistently prioritized by random forest, XGBoost"]}

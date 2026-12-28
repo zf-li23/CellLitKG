@@ -123,9 +123,17 @@ def main():
     for i in range(0, len(ids), 200):
         f = cache / f"batch_{i // 200:05d}.xml"
         if not f.exists():
-            r = requests.post(f"{EUTILS}/efetch.fcgi", data={"db": "pubmed", "id": ",".join(ids[i:i + 200]),
-                                                              "retmode": "xml"}, headers=UA, timeout=120)
-            r.raise_for_status()
+            for k in range(6):  # NCBI 偶发 SSL EOF，重试（2026-12-29）
+                try:
+                    r = requests.post(f"{EUTILS}/efetch.fcgi", data={"db": "pubmed", "id": ",".join(ids[i:i + 200]),
+                                                                      "retmode": "xml"}, headers=UA, timeout=120)
+                    r.raise_for_status()
+                    break
+                except Exception as e:
+                    print(f"  efetch 失败（第 {k + 1} 次）：{str(e)[:120]}")
+                    time.sleep(2 ** k)
+            else:
+                raise RuntimeError(f"efetch batch {i // 200}")
             f.write_bytes(r.content)
             time.sleep(0.4)
         rows += parse(f.read_bytes())

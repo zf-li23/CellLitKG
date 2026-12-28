@@ -33,6 +33,10 @@ TASKS = {"Spatial Domain Identification", "Spatially Variable Genes", "Cell-Type
          "3D Reconstruction", "Metabolic Mapping", "Biomarker & Prognosis", "Clinical Response Prediction",
          "Antibody Panel Design & Validation", "Preprocessing & QC", "Data Simulation",
          "Differential Expression & Pathway Analysis"}
+# schema v2 新增（只对 schema_version = "v2" 的记录生效，v1 记录照旧校验）
+TASKS_V2 = {"Batch Integration", "Perturbation Prediction", "Trajectory Inference", "Copy Number & Clonal Inference",
+             "Spatial Mapping of Single Cells"}
+MODALITIES_V2 = {"scProteomics", "scEpigenomics"}
 # relation -> (allowed head types, allowed tail types); "P" = the paper
 RELS = {
     "PROPOSES": ({"P"}, {"Method", "Platform"}),
@@ -45,6 +49,7 @@ RELS = {
     "COMPARES": ({"Method", "Platform"}, {"Method", "Platform"}),
     "DERIVED_FROM": ({"Method", "Platform"}, {"Method", "Platform"}),
 }
+RELS_V2 = {"COVERS": ({"P"}, {"Method", "Platform", "AnalysisTask"})}
 OUTCOMES = {"head_better", "tail_better", "comparable", "mixed", "unclear"}
 SUBTYPES = {"extends", "continual_pretrain", "adopts_component", "reimplements", "uses_frozen"}
 EXPECTED = {"tool_list", "dataset_accessions", "comparison_results", "platform_details", "method_lineage"}
@@ -73,6 +78,10 @@ def check(rec, src):
         errs.append(f"bad in_scope {rec['in_scope']}")
     if rec["familiarity"] not in (0, 1, 2, None) or (lvl in ("title", "abstract") and rec["familiarity"] is None):
         errs.append("bad familiarity")
+    v2 = rec.get("schema_version") == "v2"
+    tasks = TASKS | TASKS_V2 if v2 else TASKS
+    mods = MODALITIES | MODALITIES_V2 if v2 else MODALITIES
+    rels = {**RELS, **RELS_V2} if v2 else RELS
     text = None
     if src is not None:
         text = _ws((src.get("title") or "") + "\n" + (src.get("abstract") or ""))
@@ -83,16 +92,21 @@ def check(rec, src):
         if e.get("id") in ents or e.get("id") == "P":
             errs.append(f"duplicate/illegal entity id {e.get('id')}")
         ents[e.get("id")] = e
-        a = e.get("attrs", {})
-        if e.get("type") == "AnalysisTask" and e.get("norm") not in TASKS and not str(e.get("norm")).startswith("OTHER:"):
+        a = e.get("attrs", {}) or {}
+        if e.get("type") == "AnalysisTask" and e.get("norm") not in tasks and not str(e.get("norm")).startswith("OTHER:"):
             errs.append(f"{e['id']}: task not in vocabulary: {e.get('norm')}")
         if e.get("type") == "Method":
             if a.get("kind") not in METHOD_KIND:
                 errs.append(f"{e['id']}: bad Method.kind")
-            if not set(a.get("modalities", [])) <= MODALITIES:
+            if not set(a.get("modalities", [])) <= mods:
                 errs.append(f"{e['id']}: bad modalities")
-        if e.get("type") == "Platform" and a.get("modality") not in MODALITIES:
-            errs.append(f"{e['id']}: bad Platform.modality")
+        if e.get("type") == "Platform":
+            pm = a.get("modalities") if v2 else None  # v2：Platform 也用 modalities 列表
+            if pm is not None:
+                if not pm or not set(pm) <= mods:
+                    errs.append(f"{e['id']}: bad Platform.modalities")
+            elif a.get("modality") not in mods:
+                errs.append(f"{e['id']}: bad Platform.modality")
         if lvl in ("abstract", "fulltext") and text is not None and e.get("mention") and _ws(e["mention"]) not in text:
             errs.append(f"{e['id']}: mention not in text: {e['mention'][:60]}")
     if rec["in_scope"] == "peripheral" and rec["relations"]:
@@ -100,14 +114,14 @@ def check(rec, src):
     seen = set()
     for r in rec["relations"]:
         t = r.get("type")
-        if t not in RELS:
+        if t not in rels:
             errs.append(f"bad relation type {t}")
             continue
         key = (t, r.get("head"), r.get("tail"))
         if key in seen:
             errs.append(f"duplicate relation {key}")
         seen.add(key)
-        hs, ts = RELS[t]
+        hs, ts = rels[t]
         htype = "P" if r.get("head") == "P" else ents.get(r.get("head"), {}).get("type")
         ttype = ents.get(r.get("tail"), {}).get("type")
         if htype not in hs or ttype not in ts:
