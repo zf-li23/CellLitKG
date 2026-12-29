@@ -29,6 +29,7 @@ import requests
 ROOT = Path(__file__).resolve().parents[2]
 VOCAB = ROOT / "data" / "vocab"
 CACHE = ROOT / "data" / "cache" / "ols"
+MIN_COUNT = 1
 CORPUS = ROOT / "data" / "corpus" / "spatial_corpus.parquet"
 OLS = "https://www.ebi.ac.uk/ols4/api/search"
 UA = {"User-Agent": "CellLitKG-research-script/0.1"}
@@ -124,8 +125,12 @@ def map_ontology(paths):
                     if e.get("type") in TARGET:
                         want[(e["type"], (e.get("norm") or e.get("mention") or "").strip())] += 1
     rows = []
-    for (typ, name), _ in want.most_common():
+    for (typ, name), cnt in want.most_common():
         if not name:
+            continue
+        if cnt < MIN_COUNT:  # 长尾名称不查 OLS（全量 4k+ 个名称、OLS 约 40 次/分钟），保留原名
+            rows.append({"name": name, "type": typ, "canonical": name, "ontology_id": None, "ontology_label": None,
+                         "match": "skipped_rare"})
             continue
         hit = None
         for ont in TARGET[typ]:
@@ -156,7 +161,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--annotations", nargs="*", default=[])
     ap.add_argument("--skip-ols", action="store_true")
+    ap.add_argument("--min-count", type=int, default=3, help="出现次数低于此值的组织/疾病名不查 OLS")
     a = ap.parse_args()
+    global MIN_COUNT
+    MIN_COUNT = a.min_count
     build_aliases()
     if not a.skip_ols and a.annotations:
         map_ontology(a.annotations)

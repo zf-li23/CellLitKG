@@ -1,0 +1,970 @@
+{"pmid": "26391011", "errors": ["e3: mention not in text: MALDI imaging mass spectrometry"]}
+{"pmid": "26990122", "errors": ["e8: mention not in text: top-down proteomics identification"]}
+{"pmid": "27003939", "errors": ["e3: mention not in text: Spatial Domain Identification", "e5: mention not in text: Gene Regulation & Co-Expression"]}
+{"pmid": "27028392", "errors": ["STUDIES: evidence not an exact substring: to investigate the diagnostic sensitivity of ribonucleic aci"]}
+{"pmid": "27145236", "errors": ["e1: mention not in text: MALDI mass spectrometry imaging"]}
+{"pmid": "27174013", "errors": ["duplicate relation ('PERFORMS_TASK', 'P', 'e6')"]}
+{"pmid": "27348074", "errors": ["DERIVED_FROM: bad subtype"]}
+{"pmid": "27443187", "errors": ["STUDIES: evidence not an exact substring: HER2-targeted agents are an effective approach to treating H"]}
+{"pmid": "27250205", "errors": ["e4: mention not in text: spinal cord"]}
+{"pmid": "27702788", "errors": ["e2: mention not in text: in situ hybridization"]}
+{"pmid": "28004771", "errors": ["COMPARES: illegal head/tail P(P)->e2(Method)"]}
+{"pmid": "27925668", "errors": ["e3: mention not in text: single-cell imaging"]}
+{"pmid": "28005393", "errors": ["gold_priority 1 != 2"]}
+{"pmid": "28147344", "errors": ["e3: mention not in text: enteroviral infection"]}
+{"pmid": "28190810", "errors": ["PERFORMS_TASK: evidence not an exact substring: 3D-FISH enables the visualization of the intranuclear spatia"]}
+{"pmid": "28523497", "errors": ["PERFORMS_TASK: evidence not an exact substring: MALDI mass spectrometry (MS) is now a well-established techn"]}
+{"pmid": "27975312", "errors": ["STUDIES: evidence not an exact substring: detection of HBV RNA in liver tissue samples"]}
+{"pmid": "27993577", "errors": ["e3: mention not in text: ERα status evaluation", "STUDIES: illegal head/tail P(P)->e4(None)"]}
+{"pmid": "27983799", "errors": ["STUDIES: evidence not an exact substring: we were able to identify a new breakpoint cluster region-abe"]}
+{"pmid": "28377615", "errors": ["USES_PLATFORM: evidence not an exact substring: region-specific microproteomics (0.8 mm2 regions isolated us"]}
+{"pmid": "28667017", "errors": ["e3: mention not in text: in situ hybridization"]}
+{"pmid": "28698276", "errors": ["e1: mention not in text: single-cell RNA fluorescence in situ hybridization-flow cyto", "PROPOSES: evidence not an exact substring: Here, we used a novel single-cell RNA fluorescence in situ h", "PERFORMS_TASK: evidence not an exact substring: to characterize the specific cell subpopulations that transc"]}
+{"pmid": "28553535", "errors": ["e4: mention not in text: localization of metabolites"]}
+{"pmid": "29058228", "errors": ["e1: mention not in text: MALDI imaging mass spectrometry (IMS)"]}
+{"pmid": "29104083", "errors": ["e9: mention not in text: fusion gene detection"]}
+{"pmid": "29198959", "errors": ["e2: mention not in text: HER2-positive (HER2+) breast cancers", "USES_PLATFORM: evidence not an exact substring: A multi-color immunohistochemical multiplex assay simultaneo", "STUDIES: evidence not an exact substring: performed on biopsy whole sections from 123 HER2-positive (H", "PERFORMS_TASK: evidence not an exact substring: examination of intratumoral CD8+ cells together with PD-L1 e"]}
+{"pmid": "29130195", "errors": ["PERFORMS_TASK: evidence not an exact substring: an automated image analysis pipeline for cell segmentation a", "PERFORMS_TASK: evidence not an exact substring: an automated image analysis pipeline for cell segmentation a"]}
+{"pmid": "30003117", "errors": ["e1: mention not in text: in situ mass spectrometry imaging"]}
+{"pmid": "30064494", "errors": ["STUDIES: evidence not an exact substring: hiPSC-derived cortical neurons"]}
+{"pmid": "30176002", "errors": ["USES_PLATFORM: illegal head/tail P(P)->e2(Method)"]}
+{"pmid": "30118597", "errors": ["e5: mention not in text: spatially resolved proteome analysis"]}
+{"pmid": "30270040", "errors": ["e1: mention not in text: laser capture microdissection"]}
+{"pmid": "30293968", "errors": ["e1: mention not in text: MALDI mass spectrometry imaging (MSI)"]}
+{"pmid": "30364692", "errors": ["e4: mention not in text: N-glycan mass spectrometry imaging (MSI) annotations", "USES_PLATFORM: evidence not an exact substring: N-glycan mass spectrometry imaging (MSI) annotations in thin", "PERFORMS_TASK: evidence not an exact substring: the annotated raw data for N-glycan mass spectrometry imagin"]}
+{"pmid": "30387319", "errors": ["e4: mention not in text: lattice dystrophy"]}
+{"pmid": "30481170", "errors": ["COMPARES: illegal head/tail P(P)->e2(Method)"]}
+{"pmid": "30216696", "errors": ["e4: mention not in text: proteomic mapping"]}
+{"pmid": "30576704", "errors": ["PERFORMS_TASK: evidence not an exact substring: SNP arrays, which detect genomic copy number alterations (CN"]}
+{"pmid": "30768908", "errors": ["USES_PLATFORM: evidence not an exact substring: identifying 1500 proteins from 60 000 μm2 of 10 μm thick cer", "STUDIES: evidence not an exact substring: identifying 1500 proteins from 60 000 μm2 of 10 μm thick cer"]}
+{"pmid": "30839199", "errors": ["e1: mention not in text: MALDI mass spectrometry imaging (MSI)"]}
+{"pmid": "31064269", "errors": ["PERFORMS_TASK: evidence not an exact substring: statistically significant peptide signals (n = 88) within th"]}
+{"pmid": "31081819", "errors": ["e3: mention not in text: quantify and Localize mRNAs"]}
+{"pmid": "30580496", "errors": ["e7: mention not in text: patient stratification"]}
+{"pmid": "30995076", "errors": ["PROPOSES: illegal head/tail P(P)->e1(Dataset)"]}
+{"pmid": "31281311", "errors": ["e3: mention not in text: axillary lymph nodes"]}
+{"pmid": "31307118", "errors": ["e1: mention not in text: matrix-assisted laser desorption/ionization (MALDI) mass spe"]}
+{"pmid": "31364262", "errors": ["e3: mention not in text: serous ovarian cancer"]}
+{"pmid": "31721442", "errors": ["e4: mention not in text: biomarker discovery"]}
+{"pmid": "31722974", "errors": ["e4: mention not in text: shoot apical meristems", "e5: mention not in text: developing flowers"]}
+{"pmid": "31624491", "errors": ["STUDIES: evidence not an exact substring: we further assess the spatial transcriptome response of <i>A"]}
+{"pmid": "31762460", "errors": ["e2: mention not in text: gastrointestinal tract"]}
+{"pmid": "31932494", "errors": ["e5: mention not in text: Clinical Response Prediction"]}
+{"pmid": "31628408", "errors": ["e2: mention not in text: prostate cancer"]}
+{"pmid": "32187837", "errors": ["e3: mention not in text: in situ mRNA analysis"]}
+{"pmid": "32235905", "errors": ["USES_PLATFORM: evidence not an exact substring: PD-1+ CD8+ T cells and type I macrophages infiltrating the t"]}
+{"pmid": "32245392", "errors": ["e5: mention not in text: imaging mass spectrometry"]}
+{"pmid": "32208602", "errors": ["e2: mention not in text: 167Er-A10-3.2"]}
+{"pmid": "32371566", "errors": ["STUDIES: evidence not an exact substring: evaluate the spatial distribution of phosphoinositides and q"]}
+{"pmid": "32383753", "errors": ["PERFORMS_TASK: evidence not an exact substring: we lastly apply machine learning to predict cell types"]}
+{"pmid": "32394380", "errors": ["e4: mention not in text: in situ hybridization"]}
+{"pmid": "32394381", "errors": ["e1: mention not in text: in situ HCR v3.0", "e4: mention not in text: in situ hybridization"]}
+{"pmid": "32558233", "errors": ["PERFORMS_TASK: illegal head/tail P(P)->e1(Platform)"]}
+{"pmid": "32441096", "errors": ["e3: mention not in text: peptide-N-glycosidase F (PNGaseF)", "USES_METHOD: evidence not an exact substring: using recombinant endoglycosidase F3 (Endo F3), an enzyme wi", "COMPARES: evidence not an exact substring: this results in a mass shift of 349.137 a.m.u. for core-fuco"]}
+{"pmid": "32642414", "errors": ["e2: mention not in text: in situ metabolomics"]}
+{"pmid": "32628155", "errors": ["e2: mention not in text: in situ hybridization"]}
+{"pmid": "32707805", "errors": ["e3: mention not in text: ROC analysis"]}
+{"pmid": "32736533", "errors": ["e3: mention not in text: t-SNE analysis"]}
+{"pmid": "32793500", "errors": ["e6: mention not in text: in situ detection of transcripts"]}
+{"pmid": "32792863", "errors": ["e5: mention not in text: in situ hybridization", "e6: mention not in text: barcode in situ targeting"]}
+{"pmid": "32316975", "errors": ["e1: mention not in text: multiplex immunohistochemistry"]}
+{"pmid": "32800117", "errors": ["STUDIES: evidence not an exact substring: More than 3500 proteins were identified from only 0.2 mm2 an"]}
+{"pmid": "32808523", "errors": ["PERFORMS_TASK: evidence not an exact substring: in situ separation and imaging of lipid isomers with distinc"]}
+{"pmid": "32897623", "errors": ["e3: mention not in text: imaging mass cytometry (IMC™)"]}
+{"pmid": "32897704", "errors": ["e4: mention not in text: acute myocardial infarction"]}
+{"pmid": "32973205", "errors": ["USES_PLATFORM: evidence not an exact substring: we integrate multimodal analysis using a modified multiplex "]}
+{"pmid": "32970731", "errors": ["e2: mention not in text: multiplex in situ hybridization"]}
+{"pmid": "32988971", "errors": ["e4: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "33096269", "errors": ["PERFORMS_TASK: evidence not an exact substring: Gene expression profiling supported memory function of CD8+ "]}
+{"pmid": "33130104", "errors": ["USES_PLATFORM: evidence >300 chars", "USES_PLATFORM: evidence >300 chars"]}
+{"pmid": "33217246", "errors": ["e4: mention not in text: in situ viral S (spike) protein detection", "PERFORMS_TASK: evidence not an exact substring: with cellular resolution achieved by in situ viral S (spike)"]}
+{"pmid": "33298893", "errors": ["PERFORMS_TASK: evidence not an exact substring: distinct transcriptomic signatures, cytotoxic phenotypes, an"]}
+{"pmid": "33355449", "errors": ["STUDIES: evidence not an exact substring: smFISH studies in <i>Caenorhabditis elegans</i> embryogenesi"]}
+{"pmid": "33352665", "errors": ["e3: mention not in text: <i>ALK</i> rearrangement-positive lung cancer"]}
+{"pmid": "33498676", "errors": ["e2: mention not in text: osteosarcoma"]}
+{"pmid": "33558279", "errors": ["e2: mention not in text: ROS1-rearranged non-small cell lung cancer"]}
+{"pmid": "33585449", "errors": ["e4: mention not in text: Partitioning these neurons into varied cell clusters"]}
+{"pmid": "33674617", "errors": ["e4: mention not in text: axillary lymph node metastasis"]}
+{"pmid": "33633728", "errors": ["e7: mention not in text: in situ characterization"]}
+{"pmid": "33768318", "errors": ["STUDIES: evidence not an exact substring: we collected a series of lymphomas, including 85 DLBCLs, 45 ", "STUDIES: evidence not an exact substring: we collected a series of lymphomas, including 85 DLBCLs, 45 "]}
+{"pmid": "33704768", "errors": ["USES_PLATFORM: evidence not an exact substring: we next characterized the spatial distribution of a subset o", "PERFORMS_TASK: evidence not an exact substring: we next characterized the spatial distribution of a subset o"]}
+{"pmid": "33719400", "errors": ["e2: mention not in text: multiplexed in situ miRNA profiling", "PROPOSES: evidence not an exact substring: Here, we describe a platform for multiplexed in situ miRNA p", "PERFORMS_TASK: evidence not an exact substring: we describe a platform for multiplexed in situ miRNA profili"]}
+{"pmid": "33806030", "errors": ["PERFORMS_TASK: evidence not an exact substring: we elucidated a MALDI-derived proteomic signature (135 pepti"]}
+{"pmid": "33806963", "errors": ["e4: mention not in text: Clinical Response Prediction"]}
+{"pmid": "33875866", "errors": ["e5: mention not in text: integrating large single-cell gene expression, chromatin acc"]}
+{"pmid": "33606520", "errors": ["PERFORMS_TASK: illegal head/tail P(P)->e1(Platform)"]}
+{"pmid": "33994165", "errors": ["e5: mention not in text: clear cell renal cell carcinoma"]}
+{"pmid": "34027489", "errors": ["e2: task not in vocabulary: Spatial Transcriptomics", "e3: task not in vocabulary: Spatial Proteomics"]}
+{"pmid": "34035311", "errors": ["PERFORMS_TASK: evidence not an exact substring: mIF analyses demonstrated significant increases in total T c"]}
+{"pmid": "34021261", "errors": ["e3: mention not in text: colorectal adenocarcinomas (CRC)"]}
+{"pmid": "33931472", "errors": ["PERFORMS_TASK: evidence >300 chars"]}
+{"pmid": "34097397", "errors": ["e1: mention not in text: mass2adduct", "e4: mention not in text: annotation of m/z values", "PROPOSES: evidence not an exact substring: We developed a software package, mass2adduct, for the commun", "USES_PLATFORM: evidence not an exact substring: in case of matrix-assisted laser desorption ionization (MALD", "PERFORMS_TASK: evidence not an exact substring: One major challenge in MSI is the annotation of m/z values"]}
+{"pmid": "34152727", "errors": ["STUDIES: evidence not an exact substring: in the kidney and liver sections of obese ob/ob and diabetic", "STUDIES: evidence not an exact substring: in the kidney and liver sections of obese ob/ob and diabetic", "STUDIES: evidence not an exact substring: in the kidney and liver sections of obese ob/ob and diabetic", "STUDIES: evidence not an exact substring: in the kidney and liver sections of obese ob/ob and diabetic"]}
+{"pmid": "34106685", "errors": ["e2: mention not in text: single-cell immunoblotting (scIB)"]}
+{"pmid": "34232078", "errors": ["e1: mention not in text: in situ hybridization chain reaction (HCR)", "PROPOSES: evidence >300 chars"]}
+{"pmid": "34183665", "errors": ["STUDIES: evidence not an exact substring: we investigate the spatial organization and transcriptional "]}
+{"pmid": "34215285", "errors": ["e7: mention not in text: Biomarker"]}
+{"pmid": "34326417", "errors": ["e3: mention not in text: T-cell-mediated rejection"]}
+{"pmid": "34337530", "errors": ["e4: mention not in text: pelvic nodal metastasis"]}
+{"pmid": "34358288", "errors": ["USES_PLATFORM: evidence not an exact substring: we use HTA to analyze heterogeneity in two cancer spatial tr"]}
+{"pmid": "34401777", "errors": ["e3: mention not in text: in situ mRNA detection"]}
+{"pmid": "34420043", "errors": ["STUDIES: evidence not an exact substring: we analyzed biopsies of the small intestine from SARS-2 infe"]}
+{"pmid": "34406120", "errors": ["PERFORMS_TASK: evidence not an exact substring: Metabolic tracing with 13C6-Glc/13C5,15N2-Gln"]}
+{"pmid": "34414122", "errors": ["e4: mention not in text: predict better progression-free and overall survival"]}
+{"pmid": "34417225", "errors": ["e4: mention not in text: colorectal cancer liver metastasis"]}
+{"pmid": "34413515", "errors": ["USES_PLATFORM: evidence not an exact substring: we also attribute key sub-states of inflammation-induced rea", "PERFORMS_TASK: evidence not an exact substring: we also attribute key sub-states of inflammation-induced rea"]}
+{"pmid": "34428120", "errors": ["e2: mention not in text: fluorescence in situ hybridization (FISH)"]}
+{"pmid": "34458868", "errors": ["e1: mention not in text: DNA fluorescence in situ hybridization", "USES_PLATFORM: evidence not an exact substring: visualize genomic loci in cells at high throughput using DNA", "USES_PLATFORM: evidence not an exact substring: DNA fluorescence in situ hybridization, automated microscopy"]}
+{"pmid": "34489899", "errors": ["e4: mention not in text: multi-omics analyses"]}
+{"pmid": "34485971", "errors": ["PERFORMS_TASK: evidence not an exact substring: GPU-accelerated tools for intensity normalization, phenotypi", "PERFORMS_TASK: evidence not an exact substring: GPU-accelerated tools for intensity normalization, phenotypi"]}
+{"pmid": "34568334", "errors": ["USES_PLATFORM: evidence not an exact substring: The signature was validated via multiplex immunofluorescence"]}
+{"pmid": "34529988", "errors": ["PERFORMS_TASK: evidence not an exact substring: The neighborhood analysis determined enrichment of regulator"]}
+{"pmid": "34681132", "errors": ["e1: mention not in text: MALDI mass spectrometry imaging (MSI)", "e5: mention not in text: prognostic markers"]}
+{"pmid": "34711804", "errors": ["e3: mention not in text: pancreas"]}
+{"pmid": "34733790", "errors": ["PERFORMS_TASK: evidence not an exact substring: PLA2G2D expression was significantly correlated with the inf"]}
+{"pmid": "34804034", "errors": ["e5: mention not in text: profiling the tumor immune microenvironment"]}
+{"pmid": "34767352", "errors": ["e4: mention not in text: Salmonella Typhimurium infection"]}
+{"pmid": "34830150", "errors": ["STUDIES: evidence not an exact substring: the triple transgenic mouse model (3xTg-AD), harboring βAPP<"]}
+{"pmid": "34849574", "errors": ["duplicate relation ('COMPARES', 'e1', 'e2')"]}
+{"pmid": "34969984", "errors": ["e3: mention not in text: single-cell transcriptomics"]}
+{"pmid": "35001220", "errors": ["e2: mention not in text: spatially resolved transcriptomics"]}
+{"pmid": "35005896", "errors": ["e4: mention not in text: pancreatic ductal adenocarcinoma"]}
+{"pmid": "35013299", "errors": ["e7: mention not in text: single cell transcriptomic landscape"]}
+{"pmid": "35021063", "errors": ["PERFORMS_TASK: evidence not an exact substring: we uncover the respective spatially resolved cellular niches"]}
+{"pmid": "34937729", "errors": ["STUDIES: evidence not an exact substring: we evaluated immune cell densities and spatial configuration"]}
+{"pmid": "35045258", "errors": ["STUDIES: evidence not an exact substring: Staphylococcus aureus-induced infective endocarditis (IE) is"]}
+{"pmid": "35046958", "errors": ["e4: mention not in text: immune cell densities"]}
+{"pmid": "34992092", "errors": ["e4: mention not in text: sentinel lymph nodes"]}
+{"pmid": "35140113", "errors": ["e5: mention not in text: single-cell transcriptome analysis"]}
+{"pmid": "35154244", "errors": ["e2: mention not in text: in situ sequencing", "e3: mention not in text: in situ hybridization"]}
+{"pmid": "35197973", "errors": ["DERIVED_FROM: bad subtype"]}
+{"pmid": "35210624", "errors": ["e1: mention not in text: single-cell transcriptomics"]}
+{"pmid": "35233546", "errors": ["USES_PLATFORM: evidence not an exact substring: we then match these data with spatial protein and expression"]}
+{"pmid": "35355018", "errors": ["STUDIES: evidence not an exact substring: Our findings revise human lung cell maps and lineage traject", "PERFORMS_TASK: evidence not an exact substring: Connectome maps and organoid-based co-cultures reveal that L", "PERFORMS_TASK: evidence not an exact substring: Our findings revise human lung cell maps and lineage traject"]}
+{"pmid": "35432320", "errors": ["e8: mention not in text: liver transplant rejection"]}
+{"pmid": "35484689", "errors": ["e4: mention not in text: pSTAT3 detection"]}
+{"pmid": "35491652", "errors": ["STUDIES: evidence not an exact substring: IPMN are bona fide precursors to pancreatic ductal adenocarc"]}
+{"pmid": "35522154", "errors": ["gold_priority 1 != 2"]}
+{"pmid": "35530312", "errors": ["STUDIES: evidence not an exact substring: EGFR mutations are prevalent in non-small cell lung cancer ("]}
+{"pmid": "35536009", "errors": ["e7: mention not in text: single-cell profiling"]}
+{"pmid": "35338007", "errors": ["STUDIES: evidence not an exact substring: RCDII is a rare indolent lymphoma in the small intestine"]}
+{"pmid": "35609532", "errors": ["e6: mention not in text: immune profiling"]}
+{"pmid": "35646075", "errors": ["e1: mention not in text: single-cell RNA-seq"]}
+{"pmid": "35663950", "errors": ["e1: mention not in text: in situ sequencing (ISS)"]}
+{"pmid": "35586988", "errors": ["e3: mention not in text: in situ molecular signal amplification"]}
+{"pmid": "35711316", "errors": ["e3: mention not in text: mapping glucose metabolism in different lens regions"]}
+{"pmid": "35708671", "errors": ["e5: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "35725622", "errors": ["COMPARES: evidence >300 chars", "COMPARES: evidence >300 chars", "COMPARES: evidence >300 chars", "COMPARES: evidence >300 chars", "COMPARES: evidence >300 chars", "COMPARES: evidence >300 chars"]}
+{"pmid": "35682679", "errors": ["STUDIES: evidence not an exact substring: We characterized pulmonary temporospatial outcomes of intran"]}
+{"pmid": "35789544", "errors": ["e2: mention not in text: The Cancer Cancer Genome Atlas (TCGA)"]}
+{"pmid": "35855654", "errors": ["e9: mention not in text: predict worse survival"]}
+{"pmid": "35875162", "errors": ["e2: mention not in text: epithelial ovarian cancer"]}
+{"pmid": "35915289", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "35911750", "errors": ["e3: mention not in text: immune checkpoint inhibitor-related pneumonitis"]}
+{"pmid": "35982052", "errors": ["PERFORMS_TASK: evidence not an exact substring: the spatial organisation of CD8+PD-1+LAG3- T cells"]}
+{"pmid": "36052235", "errors": ["STUDIES: evidence not an exact substring: MMP14 expression is implicated in progression of colorectal "]}
+{"pmid": "36029799", "errors": ["e10: mention not in text: influenza-associated pulmonary aspergillosis"]}
+{"pmid": "36039299", "errors": ["e4: mention not in text: Klebsiella pneumoniae infection"]}
+{"pmid": "36040519", "errors": ["e6: mention not in text: TCR repertoires"]}
+{"pmid": "36106324", "errors": ["USES_PLATFORM: evidence not an exact substring: Knee-synovium was acquired from end-stage OA (N = 8) and tra"]}
+{"pmid": "36170179", "errors": ["e4: mention not in text: colon cancer", "STUDIES: evidence not an exact substring: the enhanced growth of colon cancer cell spheroids treated w"]}
+{"pmid": "36208576", "errors": ["COMPARES: evidence not an exact substring: An overall high concordance was found between VA, HSI, and D"]}
+{"pmid": "36220068", "errors": ["e1: mention not in text: single-cell spatial transcriptomics"]}
+{"pmid": "36270275", "errors": ["STUDIES: evidence not an exact substring: CAFs are integral to the solid tumor microenvironment"]}
+{"pmid": "35937994", "errors": ["e5: mention not in text: de novo transcriptome"]}
+{"pmid": "36293421", "errors": ["e4: mention not in text: Aeromonas sobria and A. salmonicida subsp. salmonicida infec"]}
+{"pmid": "36230778", "errors": ["e5: mention not in text: correlated with 700 image topological features", "STUDIES: evidence not an exact substring: we identify topology-associated genes (TAGs) that correlate ", "STUDIES: evidence not an exact substring: we identify topology-associated genes (TAGs) that correlate "]}
+{"pmid": "36306792", "errors": ["USES_PLATFORM: evidence not an exact substring: Bulk and single-cell RNA sequencing found that nivolumab alt", "PERFORMS_TASK: evidence not an exact substring: Bulk and single-cell RNA sequencing found that nivolumab alt"]}
+{"pmid": "36352232", "errors": ["e6: mention not in text: cell type and spatial prioritization", "USES_PLATFORM: evidence not an exact substring: We applied single-nucleus RNA sequencing6-9 and spatial tran", "USES_PLATFORM: evidence not an exact substring: We applied single-nucleus RNA sequencing6-9 and spatial tran", "STUDIES: evidence not an exact substring: spatiotemporal epidural electrical stimulation (EES) of the ", "PERFORMS_TASK: evidence not an exact substring: We then employed cell type12,13 and spatial prioritization t"]}
+{"pmid": "36362023", "errors": ["e2: mention not in text: triple-negative breast cancer"]}
+{"pmid": "36374321", "errors": ["e3: mention not in text: multiplex immunohistochemistry/multiplex immunofluorescence "]}
+{"pmid": "36385528", "errors": ["USES_PLATFORM: evidence not an exact substring: Using GeoMx digital spatial profiling, we show that bacteria", "USES_PLATFORM: evidence not an exact substring: by applying in situ spatial-profiling technologies and singl"]}
+{"pmid": "36261431", "errors": ["STUDIES: evidence not an exact substring: spatial transcriptome profiling of normal human liver"]}
+{"pmid": "36265465", "errors": ["e4: mention not in text: identify tissue layers"]}
+{"pmid": "36505794", "errors": ["e2: mention not in text: lung lymph nodes"]}
+{"pmid": "36515467", "errors": ["duplicate relation ('COMPARES', 'e2', 'e3')", "duplicate relation ('COMPARES', 'e4', 'e3')"]}
+{"pmid": "36507469", "errors": ["e3: mention not in text: Drosophila embryos"]}
+{"pmid": "36430335", "errors": ["e5: mention not in text: heart"]}
+{"pmid": "36514779", "errors": ["e4: mention not in text: Pseudomonas aeruginosa infection"]}
+{"pmid": "36538414", "errors": ["e2: mention not in text: spatial lipidomics"]}
+{"pmid": "36543251", "errors": ["STUDIES: evidence not an exact substring: PDGFC and D expression were significantly associated with a "]}
+{"pmid": "36589060", "errors": ["USES_PLATFORM: evidence not an exact substring: we constructed a robust MALDI-MSI method to enhance the dete"]}
+{"pmid": "36598975", "errors": ["e2: mention not in text: scRNA-seq"]}
+{"pmid": "36641515", "errors": ["PERFORMS_TASK: evidence not an exact substring: the correlation between SIRPα expression and clinicopatholog"]}
+{"pmid": "36638683", "errors": ["e2: mention not in text: olfactory tract"]}
+{"pmid": "36562826", "errors": ["USES_PLATFORM: evidence not an exact substring: A multiplex immunofluorescence analysis revealed a significa"]}
+{"pmid": "36709495", "errors": ["e5: mention not in text: lymph node metastasis"]}
+{"pmid": "36711919", "errors": ["e3: mention not in text: in silico predictions"]}
+{"pmid": "36725934", "errors": ["PERFORMS_TASK: evidence not an exact substring: we can predict with high accuracy those patients who will pr"]}
+{"pmid": "36741401", "errors": ["e3: mention not in text: thymus", "PERFORMS_TASK: evidence not an exact substring: Thymocytes expressing markers of strong TCR signalling diver"]}
+{"pmid": "36690742", "errors": ["e3: mention not in text: spatial transcriptomic technologies"]}
+{"pmid": "36697134", "errors": ["USES_PLATFORM: evidence not an exact substring: in vivo arterial SST2 expression was assessed by positron em"]}
+{"pmid": "36781556", "errors": ["STUDIES: evidence not an exact substring: We evaluated the relevance of PD-1+CD8+ T-cells in gastric c"]}
+{"pmid": "36787106", "errors": ["e7: mention not in text: advanced high-grade serous ovarian cancer (HGSC)"]}
+{"pmid": "36747853", "errors": ["e3: mention not in text: liver"]}
+{"pmid": "36747878", "errors": ["e6: mention not in text: in silico transcription factor perturbation", "PERFORMS_TASK: evidence not an exact substring: This concept was validated through in silico transcription f"]}
+{"pmid": "36877707", "errors": ["e4: mention not in text: sparse representation learning"]}
+{"pmid": "36879284", "errors": ["e1: mention not in text: multiplex immunohistochemistry (mIHC)"]}
+{"pmid": "36891290", "errors": ["USES_PLATFORM: evidence not an exact substring: we performed a meta-analysis of RNA-seq data, immunohistoche", "USES_PLATFORM: evidence not an exact substring: we performed a meta-analysis of RNA-seq data, immunohistoche", "USES_PLATFORM: evidence not an exact substring: we performed a meta-analysis of RNA-seq data, immunohistoche"]}
+{"pmid": "36905365", "errors": ["STUDIES: evidence not an exact substring: MALDI-MSI has been successfully introduced to study AD patho"]}
+{"pmid": "36945491", "errors": ["STUDIES: evidence not an exact substring: signifinder has been used to characterize tumor samples and ", "PERFORMS_TASK: evidence not an exact substring: signifinder has been used to characterize tumor samples"]}
+{"pmid": "36974664", "errors": ["e3: mention not in text: Edwardsiella piscicida infection"]}
+{"pmid": "36980192", "errors": ["e2: mention not in text: intrahepatic cholangiocarcinoma"]}
+{"pmid": "36934108", "errors": ["e2: mention not in text: spatially resolved transcriptomics"]}
+{"pmid": "36840366", "errors": ["USES_PLATFORM: evidence not an exact substring: we then successfully applied the HiPlex RNAscope fluorescenc"]}
+{"pmid": "37006239", "errors": ["e8: mention not in text: ICIs therapy prediction analysis"]}
+{"pmid": "37035329", "errors": ["e3: mention not in text: quantitatively examine CD3+ and CD8+ immune infiltrates", "PERFORMS_TASK: evidence not an exact substring: we used a spatial digital pathology method to quantitatively", "PERFORMS_TASK: evidence not an exact substring: high CD3+ and CD8+ densities in intra-tumoral and close subr"]}
+{"pmid": "37063842", "errors": ["e2: task not in vocabulary: Spatial Proteomics Profiling"]}
+{"pmid": "37095395", "errors": ["e4: mention not in text: Integrated analysis"]}
+{"pmid": "37122356", "errors": ["STUDIES: evidence not an exact substring: sepsis-induced acute liver dysfunction often occurs early in"]}
+{"pmid": "37218922", "errors": ["STUDIES: evidence not an exact substring: Spatial proteomics for the Molecular Characterization of Bre"]}
+{"pmid": "37166424", "errors": ["STUDIES: evidence not an exact substring: the prognostic role and predictive ability of solute carrier", "STUDIES: evidence not an exact substring: SLC10A3 mRNA was up-regulated in LGGs compared with normal b", "PERFORMS_TASK: evidence not an exact substring: We analyzed the prognostic value of SLC10A3 from multiple da"]}
+{"pmid": "37253698", "errors": ["e2: mention not in text: spatially resolved transcriptomics (SRT)"]}
+{"pmid": "37207197", "errors": ["e4: mention not in text: anterior cruciate ligament (ACL) injury"]}
+{"pmid": "37292772", "errors": ["e3: mention not in text: in situ highly multiplex targeted single-cell spatial profil"]}
+{"pmid": "37303949", "errors": ["PROPOSES: evidence not an exact substring: we develop a novel ensemble model, AE-GCN (autoencoder-assis"]}
+{"pmid": "37323566", "errors": ["e2: mention not in text: fluorescence in situ hybridization (FISH)"]}
+{"pmid": "37211686", "errors": ["e4: mention not in text: meningeal lymphatic vessels"]}
+{"pmid": "37358923", "errors": ["e3: mention not in text: spatial metabolomic analysis"]}
+{"pmid": "37371571", "errors": ["e2: mention not in text: ALK-rearranged non-small cell lung cancer"]}
+{"pmid": "37343324", "errors": ["PERFORMS_TASK: evidence not an exact substring: we eventually selected the indicators and built a comprehens"]}
+{"pmid": "37426750", "errors": ["e3: mention not in text: in situ spatial transcriptomics"]}
+{"pmid": "37438528", "errors": ["STUDIES: evidence not an exact substring: In the epicardium, we show enrichment of both IgG+ and IgA+ "]}
+{"pmid": "37471463", "errors": ["e7: mention not in text: Biomarker"]}
+{"pmid": "37546843", "errors": ["STUDIES: evidence not an exact substring: from a single brain Section"]}
+{"pmid": "37533147", "errors": ["e6: mention not in text: chronic kidney disease"]}
+{"pmid": "37601684", "errors": ["USES_DATASET: evidence not an exact substring: we applied the scRNA-seq data to decompose the cell types in", "PERFORMS_TASK: evidence not an exact substring: we applied the scRNA-seq data to decompose the cell types in"]}
+{"pmid": "37607464", "errors": ["PERFORMS_TASK: evidence not an exact substring: a polygenic nomogram model was constructed for predicting m6"]}
+{"pmid": "37553263", "errors": ["e4: mention not in text: partial alignment", "e6: mention not in text: Drosophila embryo"]}
+{"pmid": "37645324", "errors": ["e3: mention not in text: multiplexed sequential and combinatorial imaging"]}
+{"pmid": "37645765", "errors": ["e4: mention not in text: imputation"]}
+{"pmid": "37648263", "errors": ["USES_PLATFORM: evidence not an exact substring: analysis of a single cell RNA sequencing dataset shows that ", "PERFORMS_TASK: evidence not an exact substring: single-cell RNA-Seq data was analyzed to investigate the fun"]}
+{"pmid": "37662287", "errors": ["PERFORMS_TASK: evidence not an exact substring: we identify major subtypes of glutamatergic neuron subtypes "]}
+{"pmid": "37664243", "errors": ["e2: mention not in text: single cell RNAseq"]}
+{"pmid": "37691948", "errors": ["STUDIES: evidence not an exact substring: The m6A modification plays a critical role in cancer develop", "PERFORMS_TASK: evidence not an exact substring: The m6A signature had a prominent capacity to evaluate OS an"]}
+{"pmid": "37698995", "errors": ["e4: mention not in text: imaging-based spatial transcriptomics (ST) technologies"]}
+{"pmid": "37605313", "errors": ["e3: mention not in text: acute lung injury"]}
+{"pmid": "37732493", "errors": ["e2: mention not in text: EBV-associated gastric lymphoepithelioma-like carcinoma (EBV"]}
+{"pmid": "37734628", "errors": ["e5: task not in vocabulary: Spatial Proteomics"]}
+{"pmid": "37751737", "errors": ["gold_priority 1 != 2"]}
+{"pmid": "37754086", "errors": ["e5: mention not in text: detection of protein markers"]}
+{"pmid": "37680691", "errors": ["e5: mention not in text: NF2-related schwannomatosis"]}
+{"pmid": "37758326", "errors": ["e5: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "37772937", "errors": ["e8: mention not in text: Integrating the results of scRNA-seq with spatial transcript"]}
+{"pmid": "37780758", "errors": ["USES_PLATFORM: evidence not an exact substring: in situ high-resolution matrix-assisted laser desorption/ion"]}
+{"pmid": "37786704", "errors": ["e3: mention not in text: single-molecule multiplex fluorescence in situ hybridization"]}
+{"pmid": "37790472", "errors": ["PERFORMS_TASK: evidence not an exact substring: using cis-pQTL Mendelian randomization (MR) and colocalizati"]}
+{"pmid": "37812476", "errors": ["e7: mention not in text: immune profiling"]}
+{"pmid": "37818364", "errors": ["e3: mention not in text: poor graft function"]}
+{"pmid": "37840454", "errors": ["STUDIES: evidence not an exact substring: the emergence of definitive human haematopoietic stem cells "]}
+{"pmid": "37811885", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "37919427", "errors": ["e5: mention not in text: Metabolic Mapping"]}
+{"pmid": "37936700", "errors": ["USES_PLATFORM: evidence not an exact substring: we survey commonly used image analysis programs and highly-m"]}
+{"pmid": "37945567", "errors": ["PERFORMS_TASK: evidence not an exact substring: TAMs are the central cell types in the regulation of microen"]}
+{"pmid": "37961340", "errors": ["PERFORMS_TASK: evidence not an exact substring: RNA sequencing database analysis revealed an association of "]}
+{"pmid": "38011568", "errors": ["e1: mention not in text: hyperpolarized 13C MRI"]}
+{"pmid": "37961650", "errors": ["e6: mention not in text: long bone"]}
+{"pmid": "38023213", "errors": ["e5: mention not in text: genomic profiling"]}
+{"pmid": "38018128", "errors": ["COMPARES: evidence not an exact substring: the matrix-related ion signals produced from DHT were reduce", "COMPARES: evidence not an exact substring: the matrix-related ion signals produced from DHT were reduce", "PERFORMS_TASK: evidence not an exact substring: 20 protein AAs and taurine were successfully detected and im"]}
+{"pmid": "38040818", "errors": ["USES_PLATFORM: evidence >300 chars"]}
+{"pmid": "38045252", "errors": ["USES_METHOD: illegal head/tail e1(Method)->e2(Method)"]}
+{"pmid": "38065082", "errors": ["e5: mention not in text: Spatial Trajectory Inference", "e6: mention not in text: Multi-Omics Integration", "e7: mention not in text: Niche & Microenvironment", "e8: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "37963892", "errors": ["e2: mention not in text: spatially resolved transcriptomics"]}
+{"pmid": "38076922", "errors": ["e3: mention not in text: spatially resolved transcriptomics"]}
+{"pmid": "38085642", "errors": ["PERFORMS_TASK: evidence not an exact substring: Multicellular neighborhood analysis reveals dynamic immune c"]}
+{"pmid": "38101218", "errors": ["USES_PLATFORM: evidence not an exact substring: Using multiplex immunohistochemistry, we visualized various ", "PERFORMS_TASK: evidence not an exact substring: we visualized various PD-1+CD8+ T cell subsets and explore b", "PERFORMS_TASK: evidence not an exact substring: a high infiltration of HPK1+PD-1+TIM-3+CD8+ T cells correlat"]}
+{"pmid": "38092913", "errors": ["USES_PLATFORM: evidence not an exact substring: alternative gene isoform expression observed in a whole-brai"]}
+{"pmid": "38103870", "errors": ["PERFORMS_TASK: evidence not an exact substring: the proportion of CD39+CD8+ T cells in human TNBC tumors cor", "PERFORMS_TASK: evidence not an exact substring: increased CD39 expression on CD8+ T cells was also found to "]}
+{"pmid": "38111199", "errors": ["STUDIES: evidence not an exact substring: the interplay between DNA replication stress and immune micr"]}
+{"pmid": "38117802", "errors": ["STUDIES: evidence not an exact substring: the etiology and pathogenesis of pemphigus vulgaris (PV) ent"]}
+{"pmid": "38037084", "errors": ["e3: mention not in text: FFPE Visium", "USES_PLATFORM: evidence not an exact substring: formal-fixed paraffin-embedded (FFPE) Visium data"]}
+{"pmid": "38127459", "errors": ["e1: mention not in text: MALDI mass spectrometry imaging (MSI)"]}
+{"pmid": "38152487", "errors": ["e4: mention not in text: TME composition"]}
+{"pmid": "38154106", "errors": ["e3: mention not in text: in situ rolling circle amplification (ISRCA)", "e4: mention not in text: fluorescent in situ hybridization (FISH)", "DERIVED_FROM: bad subtype", "DERIVED_FROM: bad subtype"]}
+{"pmid": "38167908", "errors": ["e4: mention not in text: Antibody Panel Design & Validation"]}
+{"pmid": "38164148", "errors": ["COMPARES: evidence >300 chars", "COMPARES: evidence >300 chars", "COMPARES: evidence >300 chars"]}
+{"pmid": "38234835", "errors": ["e6: mention not in text: multi-omic spatial analysis"]}
+{"pmid": "38226847", "errors": ["e1: mention not in text: MALDI mass spectrometry/imaging"]}
+{"pmid": "38116005", "errors": ["e6: mention not in text: HBV-associated hepatocellular carcinoma (HCC)"]}
+{"pmid": "38274797", "errors": ["e1: mention not in text: In situ spatial transcriptomic"]}
+{"pmid": "38315789", "errors": ["PERFORMS_TASK: evidence not an exact substring: AI-powered approaches are becoming increasingly used as hist"]}
+{"pmid": "38328710", "errors": ["USES_PLATFORM: evidence >300 chars"]}
+{"pmid": "38328252", "errors": ["e7: mention not in text: mild traumatic brain injury"]}
+{"pmid": "38368637", "errors": ["e2: mention not in text: single-cell technologies"]}
+{"pmid": "38361033", "errors": ["e3: mention not in text: spatial metabolomic"]}
+{"pmid": "38372586", "errors": ["e1: mention not in text: mass spectrometry imaging"]}
+{"pmid": "38373959", "errors": ["e9: mention not in text: Multi-omics analysis"]}
+{"pmid": "38377762", "errors": ["PERFORMS_TASK: evidence not an exact substring: the exclusion of immune cells from the TME of PRF tumors cor"]}
+{"pmid": "38383565", "errors": ["e6: mention not in text: cortex"]}
+{"pmid": "38385142", "errors": ["e1: mention not in text: in situ sequencing (ISS)", "e7: mention not in text: immune mapping"]}
+{"pmid": "38396288", "errors": ["STUDIES: evidence not an exact substring: CD200+ fibroblasts form a pro-resolving mesenchymal network ", "PERFORMS_TASK: evidence not an exact substring: Spatial transcriptomics of human joints indicates that pro-r"]}
+{"pmid": "38352551", "errors": ["e3: mention not in text: Single-molecule RNA fluorescence in situ hybridization (RNA "]}
+{"pmid": "38431724", "errors": ["e2: mention not in text: single-cell and spatial transcriptome sequencing"]}
+{"pmid": "38433843", "errors": ["PERFORMS_TASK: evidence not an exact substring: inflammation-related SAA1 was identified as a common spatial"]}
+{"pmid": "38439574", "errors": ["e7: mention not in text: neuropathological disease"]}
+{"pmid": "38459052", "errors": ["USES_PLATFORM: evidence not an exact substring: we interrogate these MacroSigs in macrophage and DLBCL singl"]}
+{"pmid": "38487801", "errors": ["e3: mention not in text: in situ annotation and labeling of cells"]}
+{"pmid": "38492056", "errors": ["e5: task not in vocabulary: Spatial Proteomics Mapping"]}
+{"pmid": "38496660", "errors": ["e3: mention not in text: Alignment of this spatiotemporal transcriptomics data", "PROPOSES: evidence not an exact substring: We introduce DeST-OT (Developmental SpatioTemporal Optimal T", "PERFORMS_TASK: evidence not an exact substring: Alignment of this spatiotemporal transcriptomics data can pr"]}
+{"pmid": "38525373", "errors": ["USES_METHOD: evidence not an exact substring: TME features between PT and metastases were analyzed by immu", "USES_METHOD: evidence not an exact substring: TME features between PT and metastases were analyzed by immu", "PERFORMS_TASK: evidence not an exact substring: TME features between PT and metastases were analyzed by immu"]}
+{"pmid": "38534368", "errors": ["e2: mention not in text: femoral fracture callus"]}
+{"pmid": "38513891", "errors": ["PERFORMS_TASK: evidence not an exact substring: we profile proteomes of spatially-defined B-cell, T-cell, an"]}
+{"pmid": "38562750", "errors": ["e6: mention not in text: cell-type identification"]}
+{"pmid": "38562769", "errors": ["e6: mention not in text: Niche"]}
+{"pmid": "38562886", "errors": ["e5: mention not in text: spatial gradient analysis"]}
+{"pmid": "38585819", "errors": ["e3: mention not in text: modeling temporal and spatial gene expression patterns"]}
+{"pmid": "38570678", "errors": ["e4: mention not in text: intestine"]}
+{"pmid": "38570491", "errors": ["e6: mention not in text: Niche & Microenvironment"]}
+{"pmid": "38655164", "errors": ["e3: mention not in text: patellar tendinopathy"]}
+{"pmid": "38678387", "errors": ["e6: mention not in text: identifying HVGs"]}
+{"pmid": "38686196", "errors": ["e6: mention not in text: predict prognosis"]}
+{"pmid": "38682485", "errors": ["e9: mention not in text: single-cell analyses"]}
+{"pmid": "38698468", "errors": ["e7: mention not in text: Clinical Response Prediction"]}
+{"pmid": "38712065", "errors": ["e1: mention not in text: single-cell spatial transcriptomics"]}
+{"pmid": "38707923", "errors": ["e13: mention not in text: liver"]}
+{"pmid": "38720474", "errors": ["e3: mention not in text: occult lymph node metastasis (OLNM)"]}
+{"pmid": "38729966", "errors": ["e6: mention not in text: Transferring the cellular annotations obtained by scRNA-seq "]}
+{"pmid": "38744246", "errors": ["STUDIES: evidence not an exact substring: CPI-induced colitis is hallmarked by expansion of resident m"]}
+{"pmid": "38521420", "errors": ["STUDIES: evidence not an exact substring: mtDNA deletions which clonally expand in skeletal muscle of "]}
+{"pmid": "38763341", "errors": ["e4: mention not in text: gestational diabetes mellitus"]}
+{"pmid": "38766192", "errors": ["e2: mention not in text: Ductal carcinoma in situ (DCIS)"]}
+{"pmid": "38787620", "errors": ["e6: mention not in text: Biomarker"]}
+{"pmid": "38798592", "errors": ["e5: mention not in text: Niche & Microenvironment"]}
+{"pmid": "38796691", "errors": ["STUDIES: evidence not an exact substring: the heterogeneity and complexity of cell composition in the "]}
+{"pmid": "38798691", "errors": ["e5: mention not in text: Biomarker"]}
+{"pmid": "38826410", "errors": ["STUDIES: evidence not an exact substring: we leverage unique attributes of the C. elegans nervous syst"]}
+{"pmid": "38824904", "errors": ["PERFORMS_TASK: evidence not an exact substring: HEV ssGSEA analysis was conducted using BEST."]}
+{"pmid": "38803925", "errors": ["STUDIES: evidence not an exact substring: to decipher the interactions between various components of t"]}
+{"pmid": "38848213", "errors": ["e2: mention not in text: spleen", "STUDIES: evidence not an exact substring: we observe that splenic polyclonal CD4+ T cells differentiat", "STUDIES: evidence not an exact substring: Naive CD4+ T cells must differentiate in order to orchestrat"]}
+{"pmid": "38862482", "errors": ["e5: mention not in text: single-cell sequencing"]}
+{"pmid": "38891812", "errors": ["duplicate relation ('USES_PLATFORM', 'P', 'e1')"]}
+{"pmid": "38886186", "errors": ["e3: mention not in text: single-cell RNA-seq", "DERIVED_FROM: illegal head/tail e1(Dataset)->e2(Dataset)", "DERIVED_FROM: bad subtype"]}
+{"pmid": "38975895", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "38986626", "errors": ["e4: task not in vocabulary: Spatial Transcriptomics (unspecified)"]}
+{"pmid": "39007645", "errors": ["e3: mention not in text: MALDI mass spectrometry imaging (MSI)", "STUDIES: evidence not an exact substring: cellobiose-mediated induction for the pathogenicity of Strep"]}
+{"pmid": "39043605", "errors": ["STUDIES: evidence >300 chars"]}
+{"pmid": "39045638", "errors": ["STUDIES: evidence not an exact substring: the mechanism of relentless muscle damage (a classic manifes"]}
+{"pmid": "39048134", "errors": ["PERFORMS_TASK: evidence not an exact substring: to recognize biological differences within the TME that may "]}
+{"pmid": "39044829", "errors": ["e12: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "38979183", "errors": ["PERFORMS_TASK: evidence not an exact substring: we analyzed spatial single cell neighborhood profiles to del"]}
+{"pmid": "39072289", "errors": ["PERFORMS_TASK: evidence not an exact substring: In silico data were further validated by formalin-fixed para"]}
+{"pmid": "39083586", "errors": ["STUDIES: evidence not an exact substring: A murine model of radiation-induced dysphagia further confir"]}
+{"pmid": "39062523", "errors": ["e2: mention not in text: cerebral cortex"]}
+{"pmid": "39105173", "errors": ["e2: mention not in text: in situ sequencing (ISS)", "e3: mention not in text: in situ hybridization (ISH)"]}
+{"pmid": "39098628", "errors": ["STUDIES: evidence not an exact substring: the extracellular bone matrix and immune microenvironment in"]}
+{"pmid": "39113729", "errors": ["e2: mention not in text: multiplex immunohistochemistry (mIHC)"]}
+{"pmid": "39026528", "errors": ["PERFORMS_TASK: evidence not an exact substring: Survival analysis revealed that stromal CD56 (HR = 0.384, P "]}
+{"pmid": "39136017", "errors": ["e3: mention not in text: Clinical Response Prediction"]}
+{"pmid": "39155294", "errors": ["duplicate relation ('USES_PLATFORM', 'P', 'e1')"]}
+{"pmid": "39198675", "errors": ["PROPOSES: illegal head/tail P(P)->e1(Dataset)"]}
+{"pmid": "39230711", "errors": ["e4: mention not in text: reconstruct the human heart developmental processes"]}
+{"pmid": "39231979", "errors": ["e4: mention not in text: single-cell transcriptome analyses"]}
+{"pmid": "39266749", "errors": ["e3: mention not in text: sequencing-based ST"]}
+{"pmid": "39267995", "errors": ["e4: mention not in text: in situ hybridization (ISH)"]}
+{"pmid": "39304772", "errors": ["e6: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "39321499", "errors": ["e7: mention not in text: communication between IL1B macrophages and CD8+ Trm via CXCL", "STUDIES: evidence not an exact substring: Lepromatous leprosy (L-LEP) granulomas with high bacterial b", "STUDIES: evidence not an exact substring: tuberculoid leprosy (T-LEP) granulomas with low bacterial bu", "PERFORMS_TASK: evidence not an exact substring: This enrichment was potentially attributable to the communic"]}
+{"pmid": "39334561", "errors": ["USES_PLATFORM: evidence not an exact substring: the combination of multiplex immunofluorescence imaging and "]}
+{"pmid": "39341452", "errors": ["e7: mention not in text: infiltration of GFAP +astrocytes", "PERFORMS_TASK: evidence not an exact substring: In BM-S1 tumors, we observed significant infiltration of GFA"]}
+{"pmid": "39299754", "errors": ["STUDIES: evidence not an exact substring: MHC-I loss is frequent in non-small cell lung cancer (NSCLC)"]}
+{"pmid": "39346916", "errors": ["e1: mention not in text: single-cell sequencing"]}
+{"pmid": "39386756", "errors": ["e3: mention not in text: bladder Ewing sarcoma/primitive neuroectodermal tumor (bladd"]}
+{"pmid": "39387817", "errors": ["e5: mention not in text: solid tumors"]}
+{"pmid": "39407016", "errors": ["e7: mention not in text: Spatial Domain Identification", "e8: mention not in text: Spatial Trajectory Inference"]}
+{"pmid": "39414795", "errors": ["e1: mention not in text: spatial transcriptomics"]}
+{"pmid": "39393357", "errors": ["STUDIES: evidence not an exact substring: TLSs within ovarian tumors are less developed compared with "]}
+{"pmid": "39424359", "errors": ["PERFORMS_TASK: evidence not an exact substring: high-IFI16 levels in melanoma cells were associated with a g"]}
+{"pmid": "39429466", "errors": ["e6: mention not in text: Clinical Response Prediction"]}
+{"pmid": "39447324", "errors": ["PERFORMS_TASK: evidence not an exact substring: MALDI mass spectrometry imaging (MSI) started with spatial m"]}
+{"pmid": "39463952", "errors": ["STUDIES: evidence not an exact substring: Onchocerca volvulus is the agent of onchocerciasis (river bl"]}
+{"pmid": "39464237", "errors": ["USES_DATASET: illegal head/tail P(P)->e5(Tissue)"]}
+{"pmid": "39471809", "errors": ["e3: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "39475792", "errors": ["e3: mention not in text: meninges"]}
+{"pmid": "39493764", "errors": ["USES_PLATFORM: evidence not an exact substring: NSG2 expression was evaluated through bioinformatics and mul"]}
+{"pmid": "39122969", "errors": ["DeepSeek 调用失败（abstract:39122969）：HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violati"]}
+{"pmid": "39125737", "errors": ["DeepSeek 调用失败（abstract:39125737）：HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violati"]}
+{"pmid": "39126198", "errors": ["DeepSeek 调用失败（abstract:39126198）：HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violati"]}
+{"pmid": "39516673", "errors": ["COMPARES: illegal head/tail P(P)->e2(Method)"]}
+{"pmid": "39521942", "errors": ["e2: mention not in text: ER +/HER2- ILCs", "USES_PLATFORM: evidence not an exact substring: from RNA-seq and multiplex immunohistochemistry from 21 ER +", "STUDIES: evidence not an exact substring: 21 ER +/HER2- ILCs"]}
+{"pmid": "39518088", "errors": ["e3: mention not in text: CyCIF analyses"]}
+{"pmid": "39527920", "errors": ["gold_priority 3 != 2"]}
+{"pmid": "39541189", "errors": ["e2: mention not in text: spatial transcriptomics technologies"]}
+{"pmid": "39540841", "errors": ["USES_PLATFORM: evidence not an exact substring: we confirmed transcriptomic findings at the protein level an"]}
+{"pmid": "39548284", "errors": ["e1: mention not in text: single cell-spatial transcriptomics"]}
+{"pmid": "39548559", "errors": ["STUDIES: evidence not an exact substring: somatotroph PitNETs are common intracranial tumours that are"]}
+{"pmid": "39554015", "errors": ["STUDIES: evidence not an exact substring: markers of cHR were detected in NL and LGD regions from spec"]}
+{"pmid": "39553977", "errors": ["PERFORMS_TASK: evidence not an exact substring: We identified differential DNA methylation at Kras-downstrea"]}
+{"pmid": "39554007", "errors": ["USES_PLATFORM: evidence not an exact substring: we then applied VAPOR to a developmental human brain scRNA-s"]}
+{"pmid": "39603011", "errors": ["e5: mention not in text: spatial-resolved metabolome imaging"]}
+{"pmid": "39606364", "errors": ["USES_METHOD: evidence not an exact substring: we utilized the recently developed deep learning tool CelEry", "USES_PLATFORM: evidence not an exact substring: Spatial transcriptomics ( ST ) data provide spatially-inform", "USES_PLATFORM: evidence not an exact substring: single-nucleus RNA sequencing ( snRNA-seq ) data offer large", "USES_DATASET: evidence not an exact substring: 436 postmortem brains in the ROS/MAP cohorts", "STUDIES: evidence not an exact substring: profiled from dorsolateral prefrontal cortex ( DLPFC ) tissu", "STUDIES: evidence not an exact substring: for studying complex diseases such as Alzheimer's disease ( ", "PERFORMS_TASK: evidence not an exact substring: we conducted cortical-layer specific ( CLS ) and CTS DGE ana"]}
+{"pmid": "39614076", "errors": ["STUDIES: evidence not an exact substring: In chronic rhinosinusitis with nasal polyps (CRSwNP), the up", "STUDIES: evidence not an exact substring: we identify an increased presence of granzyme K+(GZMK+) CD8+", "PERFORMS_TASK: evidence not an exact substring: we identify an increased presence of granzyme K+(GZMK+) CD8+", "PERFORMS_TASK: evidence not an exact substring: GZMK+CD8+ T cells are found to express CXCR4 and interact wi"]}
+{"pmid": "39619201", "errors": ["e4: mention not in text: in situ hybridization"]}
+{"pmid": "39665230", "errors": ["e7: mention not in text: LPS-stimulated"]}
+{"pmid": "39679382", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "39696540", "errors": ["e6: mention not in text: Biomarkers"]}
+{"pmid": "39697983", "errors": ["e3: mention not in text: in situ multiplex immunofluorescence", "USES_PLATFORM: evidence not an exact substring: in situ multiplex immunofluorescence"]}
+{"pmid": "39704522", "errors": ["STUDIES: evidence not an exact substring: HGSOC originates from fallopian tube (FT) precursors"]}
+{"pmid": "39724530", "errors": ["e6: mention not in text: endometriosis tissue"]}
+{"pmid": "39736395", "errors": ["e8: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "39745637", "errors": ["e2: mention not in text: single-cell transcriptomics"]}
+{"pmid": "39754060", "errors": ["e7: mention not in text: Combining single nucleus and spatial transcriptome"]}
+{"pmid": "39755578", "errors": ["e3: mention not in text: clear cell renal cell carcinoma", "PERFORMS_TASK: evidence not an exact substring: They were colocalized with MRC1 + FOLR2 + tumor-associated m"]}
+{"pmid": "39775699", "errors": ["e2: mention not in text: single-cell transcriptomic data", "e10: mention not in text: eyelid"]}
+{"pmid": "39792551", "errors": ["e4: task not in vocabulary: Spatial Transcriptomics (unspecified)"]}
+{"pmid": "39801515", "errors": ["e3: mention not in text: Salmonella infection"]}
+{"pmid": "39800382", "errors": ["e2: mention not in text: BRAF<sup>V600E</sup>-mutant microsatellite stable (MSS) colo", "STUDIES: evidence not an exact substring: BRAF<sup>V600E</sup>-mutant microsatellite stable (MSS) colo"]}
+{"pmid": "39841133", "errors": ["STUDIES: evidence not an exact substring: cDC1 supported the positioning of intestinal CD8+ T cells du"]}
+{"pmid": "39838423", "errors": ["e7: mention not in text: TME heterogeneity"]}
+{"pmid": "39845105", "errors": ["e5: task not in vocabulary: Spatial Transcriptomics Analysis"]}
+{"pmid": "39813329", "errors": ["e5: mention not in text: single-cell analysis"]}
+{"pmid": "39847624", "errors": ["STUDIES: evidence not an exact substring: charted the adaptation of a gut commensal Bacteroides thetai"]}
+{"pmid": "39877090", "errors": ["e4: mention not in text: Cellular Community (CC) motifs"]}
+{"pmid": "39896464", "errors": ["e4: mention not in text: spatial proteomics"]}
+{"pmid": "39903528", "errors": ["STUDIES: evidence not an exact substring: we also verified tuberous sclerosis complex 2-deficient rena"]}
+{"pmid": "39870633", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "39946208", "errors": ["e1: mention not in text: spatial metabolomics"]}
+{"pmid": "39972258", "errors": ["e2: mention not in text: TCGA-BLCA cohort"]}
+{"pmid": "39975093", "errors": ["e4: mention not in text: MI modeling"]}
+{"pmid": "39974918", "errors": ["e2: mention not in text: colon"]}
+{"pmid": "39990460", "errors": ["STUDIES: evidence not an exact substring: we compare neuronal populations from cortex and substantia n", "STUDIES: evidence not an exact substring: we compare neuronal populations from cortex and substantia n"]}
+{"pmid": "40003866", "errors": ["e3: mention not in text: mouse heart"]}
+{"pmid": "40021619", "errors": ["USES_PLATFORM: evidence not an exact substring: leverageing state-of-the-art molecular imaging technologies"]}
+{"pmid": "40027691", "errors": ["e8: mention not in text: SVG detection"]}
+{"pmid": "40056466", "errors": ["PERFORMS_TASK: evidence not an exact substring: circulating TNC+ EVs may have potential as clinical biomarke"]}
+{"pmid": "40060659", "errors": ["e2: task not in vocabulary: Spatial Transcriptomics Analysis"]}
+{"pmid": "40076915", "errors": ["e6: task not in vocabulary: Spatial Proteomics Profiling"]}
+{"pmid": "40081944", "errors": ["STUDIES: evidence not an exact substring: BTLA promoter hypomethylation serves as a significant biomar"]}
+{"pmid": "40072251", "errors": ["USES_PLATFORM: evidence not an exact substring: Imaging mass cytometry reveals that SUL125 + ERL5 × 2 increa", "PERFORMS_TASK: evidence not an exact substring: Imaging mass cytometry reveals that SUL125 + ERL5 × 2 increa"]}
+{"pmid": "40087771", "errors": ["STUDIES: evidence not an exact substring: NLRP4 could trigger a distinct anti-tumor ecosystem organize"]}
+{"pmid": "40092488", "errors": ["STUDIES: evidence not an exact substring: SPP1+ macrophages have been identified as key players in the", "PERFORMS_TASK: evidence not an exact substring: potentially mediating cellular crosstalk via the SPP1-CD44, ", "PERFORMS_TASK: evidence not an exact substring: Patients with a high proportion of SPP1+ macrophages could b"]}
+{"pmid": "40091050", "errors": ["e5: mention not in text: single-cell RNA-seq"]}
+{"pmid": "40118698", "errors": ["e3: mention not in text: extracranial arteriovenous malformations (eAVMs)"]}
+{"pmid": "40123572", "errors": ["e1: mention not in text: single-cell transcriptomics", "e4: mention not in text: Magnaporthe oryzae infection"]}
+{"pmid": "40108460", "errors": ["e3: mention not in text: spatially resolved mapping of cells"]}
+{"pmid": "40140675", "errors": ["e4: mention not in text: spatial mapping"]}
+{"pmid": "40149859", "errors": ["PERFORMS_TASK: evidence not an exact substring: VPS25 emerged as a potential biomarker for predicting immuno"]}
+{"pmid": "40163697", "errors": ["PROPOSES: illegal head/tail P(P)->e1(Dataset)"]}
+{"pmid": "40166232", "errors": ["e1: mention not in text: spatial transcriptomics"]}
+{"pmid": "40169243", "errors": ["PERFORMS_TASK: evidence not an exact substring: We performed functional analysis of identified changes in a "]}
+{"pmid": "40166305", "errors": ["STUDIES: evidence not an exact substring: IPMNs are pancreatic cysts"]}
+{"pmid": "40017714", "errors": ["e5: mention not in text: quantitative assessment of fibrosis"]}
+{"pmid": "40196558", "errors": ["USES_PLATFORM: evidence not an exact substring: In vivo spatial transcriptomic analysis revealed differentia", "PERFORMS_TASK: evidence not an exact substring: In vivo spatial transcriptomic analysis revealed differentia"]}
+{"pmid": "40196544", "errors": ["e3: mention not in text: in situ hybridization (ISH)"]}
+{"pmid": "40196633", "errors": ["USES_PLATFORM: evidence not an exact substring: we then designed a multiplexed MERFISH panel to assess our m"]}
+{"pmid": "40204232", "errors": ["e3: mention not in text: cervical transformation zone"]}
+{"pmid": "40212045", "errors": ["e4: mention not in text: scRNA-seq analysis"]}
+{"pmid": "40210529", "errors": ["e3: mention not in text: kidney disease"]}
+{"pmid": "40230843", "errors": ["PERFORMS_TASK: evidence not an exact substring: SPP1+ TAMs and CXCL9+ TAMs were identified as the dominant s", "PERFORMS_TASK: evidence not an exact substring: SPP1+ TAMs, located in the tumor core, co-localized with can"]}
+{"pmid": "40244854", "errors": ["e3: mention not in text: intestine"]}
+{"pmid": "40248717", "errors": ["e5: mention not in text: ROC curve"]}
+{"pmid": "40249782", "errors": ["e2: mention not in text: spatial epigenomics"]}
+{"pmid": "40236065", "errors": ["STUDIES: evidence not an exact substring: the essential role of connective-tissue cells during axolotl"]}
+{"pmid": "40272982", "errors": ["PERFORMS_TASK: evidence not an exact substring: Specific nitric oxide synthase 2 (NOS2)high neutrophils with"]}
+{"pmid": "40283301", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "40293707", "errors": ["STUDIES: evidence not an exact substring: L-DOPA is effective at alleviating motor impairments in Park"]}
+{"pmid": "40236200", "errors": ["USES_DATASET: illegal head/tail P(P)->e5(Disease)"]}
+{"pmid": "40302343", "errors": ["e16: mention not in text: predict Prognosis"]}
+{"pmid": "40315846", "errors": ["e3: mention not in text: pediatric high-grade gliomas"]}
+{"pmid": "40309339", "errors": ["e1: mention not in text: in situ sequencing"]}
+{"pmid": "40310723", "errors": ["e3: mention not in text: neocortex"]}
+{"pmid": "40362298", "errors": ["e2: mention not in text: gastric premalignant lesions"]}
+{"pmid": "40379615", "errors": ["USES_PLATFORM: evidence not an exact substring: sc-RNA-seq analysis based on the GSE272409 dataset confirmed", "PERFORMS_TASK: evidence not an exact substring: Trajectory analysis confirmed an enhanced frequency of CD8+ "]}
+{"pmid": "40399382", "errors": ["USES_PLATFORM: evidence not an exact substring: Spatial transcriptomic and multiplex-immunofluorescence dete", "USES_PLATFORM: evidence not an exact substring: Spatial transcriptomic and multiplex-immunofluorescence dete", "PERFORMS_TASK: evidence not an exact substring: Spatial transcriptomic and multiplex-immunofluorescence dete"]}
+{"pmid": "40410274", "errors": ["STUDIES: evidence not an exact substring: PBMCs from Head and Neck Squamous Cell Carcinoma (HNSCC) pat"]}
+{"pmid": "40413226", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "40424767", "errors": ["e5: mention not in text: mutational and expressional analysis"]}
+{"pmid": "40426261", "errors": ["e5: mention not in text: hybridization oven-based stripping at 98 °C (HO-AR-98)"]}
+{"pmid": "40386382", "errors": ["e3: mention not in text: Spatial Trajectory Inference", "e4: mention not in text: Spatial Domain Identification"]}
+{"pmid": "40441165", "errors": ["e6: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "40446805", "errors": ["e7: mention not in text: statistical modeling"]}
+{"pmid": "40454408", "errors": ["e8: mention not in text: patients with a PBL signature subpopulation and low CD3+ cel", "PERFORMS_TASK: evidence not an exact substring: patients with a PBL signature subpopulation and low CD3+ cel"]}
+{"pmid": "40457349", "errors": ["e4: mention not in text: immunohistochemistry (IHC)"]}
+{"pmid": "40456823", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "40463280", "errors": ["STUDIES: evidence not an exact substring: IDH-wildtype glioblastoma (GBM) is an aggressive brain tumor"]}
+{"pmid": "40464412", "errors": ["e6: mention not in text: immune microenvironment"]}
+{"pmid": "40473310", "errors": ["PERFORMS_TASK: evidence not an exact substring: Spatial analyses revealed an immunosuppressive virus microen"]}
+{"pmid": "40475468", "errors": ["e2: mention not in text: HER2+ metastatic breast cancer"]}
+{"pmid": "40482645", "errors": ["e4: mention not in text: HER2-positive cancers"]}
+{"pmid": "40479626", "errors": ["STUDIES: evidence not an exact substring: Neurodegeneration, particularly involving MAPK9-positive neu"]}
+{"pmid": "40493888", "errors": ["e7: mention not in text: TF regulatory landscapes"]}
+{"pmid": "40501674", "errors": ["e2: mention not in text: MALDI-MSI"]}
+{"pmid": "40525246", "errors": ["STUDIES: evidence not an exact substring: TRPC6 channel inhibition mitigates tubular injury and renal "]}
+{"pmid": "40522253", "errors": ["e4: mention not in text: spatial proteomics"]}
+{"pmid": "40542354", "errors": ["e5: mention not in text: erectile dysfunction"]}
+{"pmid": "40547958", "errors": ["e1: mention not in text: spatial transcriptome analysis"]}
+{"pmid": "40551145", "errors": ["e8: mention not in text: Niche & Microenvironment"]}
+{"pmid": "40562703", "errors": ["e7: mention not in text: Niche & Microenvironment"]}
+{"pmid": "40538300", "errors": ["e5: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "40563643", "errors": ["e3: mention not in text: immune-related cutaneous adverse events", "STUDIES: evidence not an exact substring: ircAEs are common complications of cancer immunotherapy"]}
+{"pmid": "40538442", "errors": ["e8: mention not in text: Metabolic Mapping"]}
+{"pmid": "40569674", "errors": ["e3: mention not in text: pancreatic ductal adenocarcinoma (PDAC)"]}
+{"pmid": "40581668", "errors": ["PERFORMS_TASK: evidence not an exact substring: MERFISH single-cell spatial transcriptomics was applied to a"]}
+{"pmid": "40585256", "errors": ["e2: mention not in text: MALDI-MSI"]}
+{"pmid": "40565255", "errors": ["e4: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "40588233", "errors": ["e3: mention not in text: pediatric low-grade gliomas"]}
+{"pmid": "40601269", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "40603296", "errors": ["e8: mention not in text: spleen", "PROPOSES: evidence not an exact substring: we introduce DSEP gene prioritization as a new analytical ta"]}
+{"pmid": "40639874", "errors": ["e2: mention not in text: single-cell RNA-sequencing"]}
+{"pmid": "40643428", "errors": ["e5: mention not in text: fluorescence-based in situ hybridization (FISH)", "PROPOSES: evidence not an exact substring: We report the development of novel photocleavable mass-tagge", "USES_PLATFORM: evidence not an exact substring: MALDI mass spectrometric imaging-based in situ hybridization", "USES_PLATFORM: evidence not an exact substring: Many fluorescence-based in situ hybridization (FISH) methods"]}
+{"pmid": "40654937", "errors": ["e4: mention not in text: pancreatic cancer", "e5: mention not in text: intraductal papillary mucinous neoplasms (IPMNs)"]}
+{"pmid": "40672262", "errors": ["e4: task not in vocabulary: Cell-Type Annotation & Phenotyping"]}
+{"pmid": "40601026", "errors": ["PERFORMS_TASK: evidence not an exact substring: T cells and CD68+CD163+ macrophages were associated with met"]}
+{"pmid": "40667258", "errors": ["e3: mention not in text: in situ multiplex RNA analysis"]}
+{"pmid": "40677355", "errors": ["e7: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "40678065", "errors": ["STUDIES: evidence not an exact substring: Spatial transcriptomic analysis of 4NQO-induced tongue cance"]}
+{"pmid": "40717268", "errors": ["e7: mention not in text: protein mass spectrometry imaging"]}
+{"pmid": "40729078", "errors": ["STUDIES: evidence not an exact substring: to evaluate matrix metalloproteinase 1 (MMP1) expression in "]}
+{"pmid": "40750673", "errors": ["USES_PLATFORM: evidence not an exact substring: we investigated the feasibility of imaging the uptake (deliv"]}
+{"pmid": "40763304", "errors": ["PROPOSES: evidence not an exact substring: we then introduce COEXIST, a novel algorithm that synergisti"]}
+{"pmid": "40769983", "errors": ["STUDIES: evidence not an exact substring: compare the transcriptome of bleomycin (BLM)-induced fibroti", "STUDIES: evidence not an exact substring: compare the transcriptome of bleomycin (BLM)-induced fibroti"]}
+{"pmid": "40786198", "errors": ["e6: mention not in text: spatial transcriptomics"]}
+{"pmid": "40788933", "errors": ["STUDIES: evidence not an exact substring: CAFs are a critical component of the glioma microenvi-ronmen"]}
+{"pmid": "40776410", "errors": ["e3: mention not in text: TCR clonal analysis"]}
+{"pmid": "40805225", "errors": ["e5: task not in vocabulary: Spatial Proteomics Profiling"]}
+{"pmid": "40813272", "errors": ["e2: task not in vocabulary: Spatial Proteomics Analysis"]}
+{"pmid": "40816286", "errors": ["e3: mention not in text: pancreatic cancer"]}
+{"pmid": "40832253", "errors": ["e5: mention not in text: predict colorectal cancer (CRC) patient outcome"]}
+{"pmid": "40831537", "errors": ["PERFORMS_TASK: evidence not an exact substring: GTSE1 overexpression serves as a potential biomarker for met"]}
+{"pmid": "40841647", "errors": ["e4: mention not in text: single-cell analysis"]}
+{"pmid": "40827204", "errors": ["duplicate relation ('COMPARES', 'e1', 'e6')", "duplicate relation ('COMPARES', 'e1', 'e4')", "PERFORMS_TASK: evidence not an exact substring: enabled the identification of potential intercellular commun"]}
+{"pmid": "40855949", "errors": ["e1: mention not in text: MALDI mass spectrometry imaging (MSI)"]}
+{"pmid": "40779623", "errors": ["USES_METHOD: evidence not an exact substring: we design a surrogate model-based reinforcement learning met"]}
+{"pmid": "40848967", "errors": ["e6: mention not in text: Integrative multi-omics strategy"]}
+{"pmid": "40849425", "errors": ["e3: mention not in text: central nervous system (CNS) solitary fibrous tumors"]}
+{"pmid": "40879644", "errors": ["e2: mention not in text: attenuated familial adenomatous polyposis"]}
+{"pmid": "40885036", "errors": ["PROPOSES: evidence not an exact substring: we further propose SpaCKLE, a state-of-the-art transformer-b"]}
+{"pmid": "40865922", "errors": ["e4: mention not in text: MiTF family-altered renal cell carcinoma (MiTF RCC)"]}
+{"pmid": "40894544", "errors": ["STUDIES: evidence not an exact substring: IFN-I-amplified skin pathology"]}
+{"pmid": "40894684", "errors": ["e2: mention not in text: single cell sequencing"]}
+{"pmid": "40902467", "errors": ["e4: mention not in text: Data Simulation"]}
+{"pmid": "40906048", "errors": ["e5: task not in vocabulary: Spatial Proteomics Profiling"]}
+{"pmid": "40906645", "errors": ["e5: mention not in text: spatial colocalization"]}
+{"pmid": "40909538", "errors": ["e1: mention not in text: Probe-based in situ hybridization spatial transcriptomics", "USES_PLATFORM: evidence not an exact substring: Probe-based in situ hybridization spatial transcriptomics ha"]}
+{"pmid": "40909878", "errors": ["e3: mention not in text: data completion"]}
+{"pmid": "40867324", "errors": ["PERFORMS_TASK: evidence not an exact substring: Key regulators such as IGF2BP3, CFI, and ELF3 showed cancer-", "PERFORMS_TASK: evidence not an exact substring: Validation via single-cell/spatial transcriptomics and immun"]}
+{"pmid": "40923321", "errors": ["e4: mention not in text: steroid-refractory gut acute graft-versus-host disease"]}
+{"pmid": "40941025", "errors": ["e7: mention not in text: Niche & Microenvironment"]}
+{"pmid": "40946801", "errors": ["STUDIES: evidence not an exact substring: the mechanisms underlying the occurrence and colonization of"]}
+{"pmid": "40954250", "errors": ["e4: mention not in text: Spatially characterized"]}
+{"pmid": "40964396", "errors": ["PERFORMS_TASK: evidence not an exact substring: in silico rescue experiments via imputation provided only li"]}
+{"pmid": "40964272", "errors": ["e6: mention not in text: acute Haemophilus ducreyi skin infection"]}
+{"pmid": "40974031", "errors": ["e1: mention not in text: single-cell RNA sequencing"]}
+{"pmid": "40981193", "errors": ["e2: mention not in text: monoplex immunohistochemical staining"]}
+{"pmid": "40960488", "errors": ["e6: mention not in text: spatial cross-talk modeling"]}
+{"pmid": "40939590", "errors": ["e2: mention not in text: The Cancer Cancer Genome Atlas (TCGA)"]}
+{"pmid": "41008793", "errors": ["e5: mention not in text: lymph node metastasis"]}
+{"pmid": "41009656", "errors": ["e2: mention not in text: head and neck squamous cell carcinoma (HNSCC)", "e5: mention not in text: predict treatment response"]}
+{"pmid": "41044418", "errors": ["e7: task not in vocabulary: Spatial Proteomics Analysis"]}
+{"pmid": "41044669", "errors": ["PERFORMS_TASK: evidence >300 chars"]}
+{"pmid": "41052916", "errors": ["e5: mention not in text: single-cell analysis"]}
+{"pmid": "41085811", "errors": ["e4: mention not in text: scRNA-seq analysis"]}
+{"pmid": "41083996", "errors": ["e10: mention not in text: acinic cell carcinomas"]}
+{"pmid": "41068477", "errors": ["e5: task not in vocabulary: Spatial Proteomics Analysis"]}
+{"pmid": "41088355", "errors": ["e4: mention not in text: HPV-associated oropharyngeal cancer (OPC)"]}
+{"pmid": "41093848", "errors": ["USES_PLATFORM: evidence not an exact substring: the spatial analysis of lipid and metabolic profiles by matr"]}
+{"pmid": "41093139", "errors": ["e7: mention not in text: pulmonary lymphoepithelial carcinoma"]}
+{"pmid": "41101314", "errors": ["e1: mention not in text: H&E staining"]}
+{"pmid": "41097692", "errors": ["e8: mention not in text: Niche & Microenvironment"]}
+{"pmid": "41105767", "errors": ["PERFORMS_TASK: evidence not an exact substring: we categorized a large panel of patient-derived PDAC cell li"]}
+{"pmid": "41126352", "errors": ["e1: mention not in text: TSPO-PET", "e4: mention not in text: cerebral peduncle"]}
+{"pmid": "41125076", "errors": ["e4: mention not in text: spatial immune profiling"]}
+{"pmid": "41129372", "errors": ["e2: mention not in text: HPV-associated tonsillar squamous cell carcinoma (TSCC)"]}
+{"pmid": "41137173", "errors": ["e4: mention not in text: chromosome 9p deletion syndrome"]}
+{"pmid": "41132344", "errors": ["e6: mention not in text: single-cell RNA-sequencing (scRNA-seq)"]}
+{"pmid": "41158225", "errors": ["e11: mention not in text: KEGG enrichment"]}
+{"pmid": "41168438", "errors": ["e4: mention not in text: spatial profiling"]}
+{"pmid": "41168822", "errors": ["gold_priority 3 != 2"]}
+{"pmid": "41193183", "errors": ["e4: mention not in text: single-cell RNA sequencing analysis"]}
+{"pmid": "41188893", "errors": ["e8: mention not in text: single-cell multi-omics analysis"]}
+{"pmid": "41208840", "errors": ["e5: mention not in text: Biomarker"]}
+{"pmid": "41208981", "errors": ["STUDIES: evidence not an exact substring: CAFs play a critical role in hepatocellular carcinoma (HCC) "]}
+{"pmid": "41193846", "errors": ["e9: mention not in text: spatial map multiple layers of omics information"]}
+{"pmid": "41224995", "errors": ["USES_PLATFORM: evidence not an exact substring: integrates isotropic tissue magnification with matrix-assist"]}
+{"pmid": "41234880", "errors": ["e4: mention not in text: single-cell RNA sequencing (scRNA-seq)"]}
+{"pmid": "41237668", "errors": ["STUDIES: evidence not an exact substring: we identified transitional cell populations in lung cancer"]}
+{"pmid": "41241818", "errors": ["USES_PLATFORM: evidence not an exact substring: stTrace using spatial transcriptomics"]}
+{"pmid": "41228276", "errors": ["e8: mention not in text: Multi-Omics Integration"]}
+{"pmid": "41230160", "errors": ["e5: mention not in text: Single-cell pseudotime analysis"]}
+{"pmid": "41233595", "errors": ["e7: mention not in text: Niche & Microenvironment"]}
+{"pmid": "41259666", "errors": ["e9: mention not in text: AI-based analysis"]}
+{"pmid": "41266321", "errors": ["duplicate relation ('COMPARES', 'e1', 'e2')", "duplicate relation ('COMPARES', 'e1', 'e3')"]}
+{"pmid": "41276707", "errors": ["PERFORMS_TASK: evidence not an exact substring: by analyzing cell colocalization and signaling, we find that"]}
+{"pmid": "41278888", "errors": ["PERFORMS_TASK: evidence not an exact substring: C3AR1 + immune cells were enriched in peritubular neighborho"]}
+{"pmid": "41279819", "errors": ["e3: mention not in text: in vivo multiphoton imaging", "USES_PLATFORM: evidence not an exact substring: in vivo multiphoton imaging", "PERFORMS_TASK: evidence not an exact substring: to provide cell tracking in vivo"]}
+{"pmid": "41279969", "errors": ["e6: mention not in text: An immunosuppressive SPP1-CD44 axis and oncogenic GAS6-AXL i", "PERFORMS_TASK: evidence not an exact substring: An immunosuppressive SPP1-CD44 axis and oncogenic GAS6-AXL i"]}
+{"pmid": "41280053", "errors": ["e3: mention not in text: immune checkpoint inhibitor-associated acute interstitial ne"]}
+{"pmid": "41282902", "errors": ["e2: mention not in text: In situ hybridization"]}
+{"pmid": "41284888", "errors": ["PERFORMS_TASK: evidence not an exact substring: DESI-MSI was used to differentiate malignant from benign end"]}
+{"pmid": "41287159", "errors": ["PERFORMS_TASK: evidence not an exact substring: MALDI-MSI has been proposed as a non-destructive method to d"]}
+{"pmid": "41297676", "errors": ["e3: mention not in text: spatial reconstruction of nuclear ploidy"]}
+{"pmid": "41303503", "errors": ["e6: task not in vocabulary: Spatial Proteomics Mapping"]}
+{"pmid": "41303528", "errors": ["e5: mention not in text: liver metastasis"]}
+{"pmid": "41303703", "errors": ["e4: mention not in text: gut"]}
+{"pmid": "41303559", "errors": ["e5: mention not in text: spatial transcriptomics"]}
+{"pmid": "41314481", "errors": ["e1: mention not in text: spatial transcriptomics"]}
+{"pmid": "41314983", "errors": ["e7: mention not in text: interacted with CD4+PDCD1+CXCR6+ T cells", "PERFORMS_TASK: evidence not an exact substring: we identified a key immune cell subset, CD4+PDCD1+CXCR6+ T c", "PERFORMS_TASK: evidence not an exact substring: classical dendritic cells of ICI responders interacted with "]}
+{"pmid": "41279557", "errors": ["e3: mention not in text: metastatic high-risk neuroblastomas"]}
+{"pmid": "41327861", "errors": ["e4: mention not in text: gastroesophageal junction adenocarcinoma"]}
+{"pmid": "41329022", "errors": ["e4: mention not in text: cardioembolic (CE) stroke"]}
+{"pmid": "41332101", "errors": ["STUDIES: evidence not an exact substring: uncover sex-specific transcriptomic alterations in diabetic "]}
+{"pmid": "41332677", "errors": ["e5: mention not in text: In silico perturbations", "PERFORMS_TASK: evidence not an exact substring: In silico perturbations predict the restoration of protectiv"]}
+{"pmid": "41332779", "errors": ["e8: mention not in text: cellular recruitment"]}
+{"pmid": "41344438", "errors": ["e3: mention not in text: metabolic dysfunction-associated steatohepatitis"]}
+{"pmid": "41342545", "errors": ["e7: mention not in text: Multi-omics"]}
+{"pmid": "41354084", "errors": ["e16: mention not in text: IDH-wildtype glioma"]}
+{"pmid": "41355965", "errors": ["STUDIES: evidence not an exact substring: to characterize circulating hybrid cells co-expressing KRT18"]}
+{"pmid": "41373718", "errors": ["e4: mention not in text: T-cell-mediated rejection (TCMR)"]}
+{"pmid": "41386224", "errors": ["e7: mention not in text: IDH-mutant gliomas"]}
+{"pmid": "41390483", "errors": ["STUDIES: evidence not an exact substring: APOBEC3 promotes squamous differentiation in urothelial carc"]}
+{"pmid": "41394628", "errors": ["e6: mention not in text: in silico perturbation analyses"]}
+{"pmid": "41394590", "errors": ["e5: mention not in text: whole mouse brain"]}
+{"pmid": "41402359", "errors": ["e8: mention not in text: head and neck squamous cell carcinoma"]}
+{"pmid": "41339935", "errors": ["e4: mention not in text: alcohol use disorders"]}
+{"pmid": "41409683", "errors": ["PERFORMS_TASK: evidence not an exact substring: Transcriptomic analyses identified increased expression of S"]}
+{"pmid": "41413386", "errors": ["e3: mention not in text: Spatial Alignment & Integration"]}
+{"pmid": "41415295", "errors": ["e10: mention not in text: Biomarker"]}
+{"pmid": "41405724", "errors": ["e5: mention not in text: ECM signaling pathway analysis"]}
+{"pmid": "41432052", "errors": ["STUDIES: evidence not an exact substring: In vivo studies using a rat MI model demonstrated that the J"]}
+{"pmid": "41438381", "errors": ["e8: mention not in text: In silico fecal microbiota transplantation (FMT)"]}
+{"pmid": "41438752", "errors": ["e3: mention not in text: HPV16+ high grade vulvar lesions (vHSIL)"]}
+{"pmid": "41453639", "errors": ["STUDIES: evidence not an exact substring: we sought to comprehensively define metaplastic responses to"]}
+{"pmid": "41459529", "errors": ["e4: mention not in text: Clinical Response Prediction", "e5: mention not in text: Image Processing & Feature Extraction"]}
+{"pmid": "41465245", "errors": ["e5: mention not in text: KEGG enrichment"]}
+{"pmid": "41469709", "errors": ["e4: mention not in text: Clinical Response Prediction"]}
+{"pmid": "41424847", "errors": ["PERFORMS_TASK: evidence not an exact substring: WGCNA confirmed co-module membership of P4HA2 and the RR pan"]}
+{"pmid": "41488286", "errors": ["USES_DATASET: evidence not an exact substring: High-throughput data from the Gene Expression Omnibus (GEO) "]}
+{"pmid": "41490885", "errors": ["PERFORMS_TASK: evidence not an exact substring: We show, using multiplex-immunofluorescence tissue imaging, "]}
+{"pmid": "41492853", "errors": ["e13: mention not in text: Differentially expressed genes"]}
+{"pmid": "41498747", "errors": ["e4: mention not in text: TMJ arthritis"]}
+{"pmid": "41495164", "errors": ["e6: mention not in text: Niche"]}
+{"pmid": "41502375", "errors": ["e6: mention not in text: ROC analysis"]}
+{"pmid": "41503473", "errors": ["e2: mention not in text: mass cytometry (CyTOF)", "STUDIES: evidence not an exact substring: Hereditary α-tryptasemia (HαT), defined by increased TPSAB1 "]}
+{"pmid": "41531168", "errors": ["e1: mention not in text: spatial transcriptomics"]}
+{"pmid": "41526165", "errors": ["e5: mention not in text: predict treatment response and survival"]}
+{"pmid": "41526719", "errors": ["e5: mention not in text: myocardial ischemia-reperfusion (I/R) injury"]}
+{"pmid": "41545703", "errors": ["PERFORMS_TASK: evidence not an exact substring: haCCA take advantage of modified spatial registration", "STUDIES: evidence not an exact substring: a custom dataset from Akt/Yap driven Padi4-/-ICC model"]}
+{"pmid": "41573582", "errors": ["USES_PLATFORM: evidence not an exact substring: Single-cell and spatial transcriptomic profiling revealed th", "PERFORMS_TASK: evidence not an exact substring: bioinformatic analyses were conducted to determine the assoc"]}
+{"pmid": "41560697", "errors": ["e5: mention not in text: Cell-Cell Communication"]}
+{"pmid": "41578368", "errors": ["e5: mention not in text: intercellular interactions among cancer cells, macrophages, "]}
+{"pmid": "41570280", "errors": ["e7: mention not in text: Cell-Cell Communication"]}
+{"pmid": "41592890", "errors": ["e2: task not in vocabulary: Spatial Proteomics"]}
+{"pmid": "41595180", "errors": ["e3: mention not in text: Spatially variable expression"]}
+{"pmid": "41601038", "errors": ["e1: mention not in text: single-cell RNA sequencing"]}
+{"pmid": "41608573", "errors": ["e5: mention not in text: A pathological image-based deep learning model successfully ", "PERFORMS_TASK: evidence not an exact substring: A pathological image-based deep learning model successfully "]}
+{"pmid": "41637628", "errors": ["STUDIES: evidence not an exact substring: we investigate here the role of adipocyte ATGL in a murine m"]}
+{"pmid": "41637449", "errors": ["PERFORMS_TASK: evidence not an exact substring: we developed a multimodal classification of ILC by integrati"]}
+{"pmid": "41640334", "errors": ["STUDIES: evidence not an exact substring: cDC1s were enriched in the joints of patients with ERA"]}
+{"pmid": "41647192", "errors": ["STUDIES: evidence not an exact substring: Hereditary α-tryptasemia (HαT), defined by increased TPSAB1 "]}
+{"pmid": "41647237", "errors": ["duplicate relation ('COMPARES', 'e1', 'e3')", "PERFORMS_TASK: evidence not an exact substring: In silico perturbation experiments further show that the mod"]}
+{"pmid": "41643671", "errors": ["e4: mention not in text: uncover cellular heterogeneity"]}
+{"pmid": "41626626", "errors": ["e8: mention not in text: prognostic profiles"]}
+{"pmid": "41659494", "errors": ["e4: mention not in text: asymptomatic M.tb infection"]}
+{"pmid": "41659519", "errors": ["e9: mention not in text: Multi-modal data"]}
+{"pmid": "41673899", "errors": ["e3: mention not in text: modeling temporal and spatial gene expression patterns"]}
+{"pmid": "41684943", "errors": ["e4: mention not in text: combined small-cell lung cancer (cSCLC)"]}
+{"pmid": "41676158", "errors": ["PERFORMS_TASK: evidence not an exact substring: a lactylation-related signature that correlates with immune "]}
+{"pmid": "41689080", "errors": ["e7: mention not in text: identify drug-sensitive cells"]}
+{"pmid": "41676529", "errors": ["e2: mention not in text: hippocampal CA1 Region"]}
+{"pmid": "41696450", "errors": ["e3: mention not in text: mismatch repair-deficient (dMMR) colorectal cancers"]}
+{"pmid": "41701619", "errors": ["PERFORMS_TASK: illegal head/tail P(P)->e1(Platform)"]}
+{"pmid": "41699549", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "41703574", "errors": ["e3: task not in vocabulary: Spatial Transcriptomics Analysis"]}
+{"pmid": "41706861", "errors": ["STUDIES: evidence not an exact substring: Autosomal dominant optic atrophy (ADOA) is a hereditary opti"]}
+{"pmid": "41707038", "errors": ["e3: mention not in text: pancreatic cancer", "e4: mention not in text: intraductal papillary mucinous neoplasms (IPMNs)"]}
+{"pmid": "41716417", "errors": ["PERFORMS_TASK: evidence not an exact substring: may be recruited by CD4+ Teff_like via the MIF-(CD74+CD44) p"]}
+{"pmid": "41727781", "errors": ["e3: mention not in text: ICI-induced acute interstitial nephritis (AIN)", "STUDIES: evidence not an exact substring: ICI-AIN is the leading cause of ICI-associated acute kidney "]}
+{"pmid": "41744650", "errors": ["e4: task not in vocabulary: Spatial Transcriptomics Analysis"]}
+{"pmid": "41735778", "errors": ["e5: mention not in text: post-traumatic osteoarthritis"]}
+{"pmid": "41756952", "errors": ["e4: task not in vocabulary: Spatial Proteomics Profiling"]}
+{"pmid": "41757042", "errors": ["e2: mention not in text: spatial/transcriptomics", "e5: task not in vocabulary: Spatial Transcriptomics (unspecified)", "e5: mention not in text: spatial/transcriptomics"]}
+{"pmid": "41740873", "errors": ["PERFORMS_TASK: evidence not an exact substring: Transcriptomic analyses show polarization of T-cells toward "]}
+{"pmid": "41758996", "errors": ["gold_priority 1 != 2"]}
+{"pmid": "41740341", "errors": ["e4: mention not in text: neovascular age-related macular degeneration"]}
+{"pmid": "41760260", "errors": ["PERFORMS_TASK: evidence not an exact substring: We analyzed transcriptome data from in-house and public RCC "]}
+{"pmid": "41786454", "errors": ["e4: mention not in text: immune-related hepatitis"]}
+{"pmid": "41789140", "errors": ["e8: mention not in text: Salmonella infection"]}
+{"pmid": "41776588", "errors": ["e11: mention not in text: KEGG enrichment analysis"]}
+{"pmid": "41794040", "errors": ["e10: mention not in text: immune profiling"]}
+{"pmid": "41798755", "errors": ["STUDIES: evidence not an exact substring: Alveolar echinococcosis (AE), caused by the larval stage of ", "PERFORMS_TASK: evidence not an exact substring: Spatial imaging further revealed ring-like accumulation of C"]}
+{"pmid": "41798887", "errors": ["e6: mention not in text: Niche & Microenvironment"]}
+{"pmid": "41796996", "errors": ["PROPOSES: illegal head/tail P(P)->e1(Dataset)"]}
+{"pmid": "41805895", "errors": ["e5: mention not in text: BCR repertoire profiling"]}
+{"pmid": "41831524", "errors": ["PERFORMS_TASK: evidence not an exact substring: DESI-MSI for spatial metabolic mapping"]}
+{"pmid": "41810427", "errors": ["e3: mention not in text: chromogenic in situ hybridization (CISH)", "USES_PLATFORM: evidence not an exact substring: Modified Visium Spatial Transcriptomics (ST) and Single Nucl", "USES_PLATFORM: evidence not an exact substring: Modified Visium Spatial Transcriptomics (ST) and Single Nucl", "PERFORMS_TASK: evidence not an exact substring: Machine learning was used to annotate ST data for the presen"]}
+{"pmid": "41838222", "errors": ["STUDIES: evidence not an exact substring: CAFs, as a major stromal component of the tumor microenviron"]}
+{"pmid": "41842943", "errors": ["e1: mention not in text: spatial transcriptomics"]}
+{"pmid": "41840725", "errors": ["USES_DATASET: evidence not an exact substring: TWAS validation using Genotype-Tissue Expression (GTEx) and ", "USES_DATASET: evidence not an exact substring: TWAS validation using Genotype-Tissue Expression (GTEx) and "]}
+{"pmid": "41847037", "errors": ["e3: mention not in text: repetitive mild traumatic brain injury"]}
+{"pmid": "41836417", "errors": ["e3: mention not in text: spatial niche analysis"]}
+{"pmid": "41833005", "errors": ["e4: mention not in text: laterally spreading tumors"]}
+{"pmid": "41866775", "errors": ["e12: mention not in text: head and neck"]}
+{"pmid": "41836418", "errors": ["e6: mention not in text: Integrated single-cell and spatial transcriptomic analyses", "gold_priority 3 != 2"]}
+{"pmid": "41882145", "errors": ["e5: task not in vocabulary: Spatial Proteomics Profiling"]}
+{"pmid": "41881501", "errors": ["e8: mention not in text: UMAP clustering"]}
+{"pmid": "41889113", "errors": ["PERFORMS_TASK: evidence not an exact substring: Single-cell spatial transcriptomic analysis of PAH lungs fur"]}
+{"pmid": "41898571", "errors": ["PERFORMS_TASK: evidence not an exact substring: we further identify transcription factor regulatory networks"]}
+{"pmid": "41874448", "errors": ["e4: mention not in text: spatial transcriptomics"]}
+{"pmid": "41904943", "errors": ["e5: mention not in text: liver"]}
+{"pmid": "41903118", "errors": ["e2: mention not in text: L242FAPEX2"]}
+{"pmid": "41907410", "errors": ["e4: mention not in text: single-cell transcriptomic analysis"]}
+{"pmid": "41916294", "errors": ["e3: mention not in text: lymph node metastasis"]}
+{"pmid": "41929055", "errors": ["e4: mention not in text: well-differentiated and dedifferentiated liposarcoma"]}
+{"pmid": "41936586", "errors": ["gold_priority 1 != 2"]}
+{"pmid": "41922688", "errors": ["e3: task not in vocabulary: Spatial Proteomics Analysis"]}
+{"pmid": "41949153", "errors": ["e5: mention not in text: colon adenocarcinoma"]}
+{"pmid": "41950768", "errors": ["e6: task not in vocabulary: Spatial Transcriptomics Analysis"]}
+{"pmid": "41955481", "errors": ["STUDIES: evidence not an exact substring: FSH-dependent follicle maturation constitutes the cornerston"]}
+{"pmid": "41961133", "errors": ["PERFORMS_TASK: evidence not an exact substring: MALDI-mass spectrometric imaging (MSI) using dual-polarity m"]}
+{"pmid": "41972735", "errors": ["e6: mention not in text: Spatial colocalization"]}
+{"pmid": "41985458", "errors": ["STUDIES: evidence not an exact substring: the spatiotemporal dynamics of postnatal vascularization in "]}
+{"pmid": "41986650", "errors": ["e3: mention not in text: HR + /HER2 - breast cancer"]}
+{"pmid": "41988221", "errors": ["e4: mention not in text: Aspergillus fumigatus infection"]}
+{"pmid": "41997105", "errors": ["USES_PLATFORM: evidence not an exact substring: we developed a multimodal serial-section workflow integratin"]}
+{"pmid": "41993351", "errors": ["PERFORMS_TASK: evidence not an exact substring: mapped senescence markers (p16, p21, HMGB1, 𝛾 -H2AX) at sing"]}
+{"pmid": "42007974", "errors": ["e1: bad Platform.modality"]}
+{"pmid": "42048995", "errors": ["e4: mention not in text: spatial metabolomic"]}
+{"pmid": "42038360", "errors": ["e4: mention not in text: kidney"]}
+{"pmid": "42062685", "errors": ["e2: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "42058209", "errors": ["STUDIES: evidence >300 chars"]}
+{"pmid": "42063110", "errors": ["e7: mention not in text: Multi-Omics Integration"]}
+{"pmid": "42067541", "errors": ["e5: mention not in text: single-cell imaging analysis"]}
+{"pmid": "42068085", "errors": ["e9: mention not in text: TF‒hub gene regulatory network"]}
+{"pmid": "42073611", "errors": ["e1: mention not in text: spatial transcriptomics"]}
+{"pmid": "42074532", "errors": ["STUDIES: evidence not an exact substring: cardiac embryonic development is a highly coordinated and dy"]}
+{"pmid": "42089295", "errors": ["STUDIES: evidence not an exact substring: SPP1+ macrophages play a critical role in the progression of"]}
+{"pmid": "42091693", "errors": ["e1: mention not in text: in situ hybridization chain reaction (HCR)"]}
+{"pmid": "42098407", "errors": ["e7: mention not in text: Niche"]}
+{"pmid": "42100798", "errors": ["e6: mention not in text: subtype analysis"]}
+{"pmid": "42105078", "errors": ["e4: mention not in text: mixed invasive mucinous adenocarcinoma and non-mucinous aden"]}
+{"pmid": "42119923", "errors": ["e3: mention not in text: spatial transcriptomic profiling"]}
+{"pmid": "42128883", "errors": ["e5: mention not in text: CNS disorders"]}
+{"pmid": "42107509", "errors": ["STUDIES: evidence not an exact substring: a conserved immunometabolic module within the obese white ad"]}
+{"pmid": "42131349", "errors": ["e12: mention not in text: Niche & Microenvironment"]}
+{"pmid": "42135932", "errors": ["e1: mention not in text: in situ multi-gene mRNA co-detection method"]}
+{"pmid": "42129303", "errors": ["USES_METHOD: evidence not an exact substring: we used ViralTrack software to search for evidence of activa"]}
+{"pmid": "42144099", "errors": ["e6: mention not in text: single-cell analysis"]}
+{"pmid": "42146494", "errors": ["PROPOSES: illegal head/tail P(P)->e3(Dataset)"]}
+{"pmid": "42144261", "errors": ["e2: mention not in text: relapsed or refractory (R/R) B-cell non-Hodgkin's lymphoma"]}
+{"pmid": "42146687", "errors": ["e10: mention not in text: modelling and prediction of amyloid- β pathophysiological sp", "PROPOSES: evidence not an exact substring: We then moved to an extended NDM framework (eNDM), including", "USES_METHOD: evidence not an exact substring: we expand upon the application of network diffusion models (", "STUDIES: evidence not an exact substring: Understanding the pathogenesis of amyloid- β pathology in Al", "PERFORMS_TASK: evidence not an exact substring: improving the modelling and prediction of amyloid- β pathoph"]}
+{"pmid": "42148307", "errors": ["STUDIES: evidence not an exact substring: MPTP-induced PD rats"]}
+{"pmid": "42151416", "errors": ["e5: mention not in text: metabolic dysfunction-associated steatotic liver disease"]}
+{"pmid": "42164390", "errors": ["e4: mention not in text: clear cell renal cell carcinoma"]}
+{"pmid": "42165147", "errors": ["e3: mention not in text: carotid atherosclerotic plaque"]}
+{"pmid": "42167713", "errors": ["e1: mention not in text: single-cell RNA sequencing"]}
+{"pmid": "42173359", "errors": ["e7: mention not in text: GO and KEGG enrichment analyses"]}
+{"pmid": "42174623", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "42182265", "errors": ["e3: mention not in text: in situ hybridization"]}
+{"pmid": "42182448", "errors": ["e7: mention not in text: spatial interaction features"]}
+{"pmid": "42143353", "errors": ["e4: mention not in text: colorectal cancer (CRC) tissues"]}
+{"pmid": "42188002", "errors": ["e7: mention not in text: ROC curve analyses"]}
+{"pmid": "42181748", "errors": ["COMPARES: evidence not an exact substring: Our framework achieves better adjacency matrix reconstructio"]}
+{"pmid": "42198753", "errors": ["PERFORMS_TASK: evidence not an exact substring: CyTOF and imaging mass cytometry analysis of spinal cords in"]}
+{"pmid": "42206375", "errors": ["e5: mention not in text: cardiomyopathy"]}
+{"pmid": "42208680", "errors": ["e7: task not in vocabulary: Spatial Proteomics Analysis"]}
+{"pmid": "42217188", "errors": ["STUDIES: evidence not an exact substring: FGF21 mediates tumor-suppressive cell competition in the liv"]}
+{"pmid": "42220076", "errors": ["e4: mention not in text: single-cell RNA-seq"]}
+{"pmid": "42222744", "errors": ["e3: mention not in text: PIK3CA-related overgrowth spectrum (PROS)", "STUDIES: evidence not an exact substring: PIK3CA-related overgrowth spectrum (PROS) comprises a group ", "STUDIES: evidence not an exact substring: a mouse model expressing a constitutively active PIK3CA muta"]}
+{"pmid": "42232179", "errors": ["USES_PLATFORM: evidence not an exact substring: public CRC-context single-cell and spatial transcriptomic da"]}
+{"pmid": "42236150", "errors": ["STUDIES: evidence not an exact substring: adjacent invasive prostate cancer (PCa)"]}
+{"pmid": "42237938", "errors": ["e5: mention not in text: Differential CHGB expression"]}
+{"pmid": "42236117", "errors": ["e4: mention not in text: immunotype-based profiling"]}
+{"pmid": "42239259", "errors": ["STUDIES: evidence not an exact substring: MRD predicts relapse in patients with acute myeloid leukemia"]}
+{"pmid": "42244777", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "42245668", "errors": ["e8: mention not in text: interactions between malignant epithelial cells and fibrobla"]}
+{"pmid": "42251185", "errors": ["e6: mention not in text: integrates multiple spatial ATAC-seq datasets"]}
+{"pmid": "42252624", "errors": ["e4: mention not in text: TME classification"]}
+{"pmid": "42249421", "errors": ["e12: mention not in text: single-cell RNA sequencing"]}
+{"pmid": "42210280", "errors": ["STUDIES: evidence not an exact substring: MenSCs-derived EVs may have therapeutic potential in treatin"]}
+{"pmid": "42260484", "errors": ["e7: mention not in text: Cell-Cell Communication", "e8: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "42262875", "errors": ["e7: mention not in text: Cell subsets"]}
+{"pmid": "42280124", "errors": ["e5: mention not in text: KEGG pathway enrichment analyses"]}
+{"pmid": "42282848", "errors": ["STUDIES: evidence not an exact substring: AAV-delivered anti-HIV-1 broadly neutralizing antibodies (bN"]}
+{"pmid": "42282821", "errors": ["STUDIES: evidence not an exact substring: Smooth muscle cell Foam Cells Relative to Macrophage Foam Ce"]}
+{"pmid": "42284543", "errors": ["e4: mention not in text: metastatic KRAS-mutant PDAC", "STUDIES: evidence not an exact substring: the MEKiAUTO phase I trial of patients with metastatic KRAS-"]}
+{"pmid": "42286788", "errors": ["PERFORMS_TASK: evidence not an exact substring: we successfully characterized stiffness levels of lung tissu"]}
+{"pmid": "42274572", "errors": ["PERFORMS_TASK: evidence not an exact substring: bulk RNA sequencing, alternative splicing analysis, and RT-q"]}
+{"pmid": "42276193", "errors": ["PERFORMS_TASK: evidence not an exact substring: Cell-cell communication analysis suggested that predicted vi"]}
+{"pmid": "42294095", "errors": ["e4: mention not in text: chronic rejection"]}
+{"pmid": "42288924", "errors": ["e2: mention not in text: single-cell RNA-seq"]}
+{"pmid": "42305051", "errors": ["e2: mention not in text: multiplexed immunofluorescence", "e3: mention not in text: spatial protein profiling"]}
+{"pmid": "42305508", "errors": ["e3: mention not in text: spatial transcriptomic analysis"]}
+{"pmid": "42310259", "errors": ["e10: mention not in text: Image Processing & Feature Extraction"]}
+{"pmid": "42291360", "errors": ["e6: mention not in text: Biomarker"]}
+{"pmid": "42320987", "errors": ["e5: mention not in text: immune-related adverse events"]}
+{"pmid": "42324558", "errors": ["e7: mention not in text: predict IDH mutations"]}
+{"pmid": "42327098", "errors": ["USES_METHOD: evidence not an exact substring: we evaluated computational and machine learning methods, inc"]}
+{"pmid": "42336586", "errors": ["STUDIES: evidence not an exact substring: 4-Nonylphenol (4-NP) has been found above safe limits in glo"]}
+{"pmid": "42358977", "errors": ["USES_PLATFORM: evidence not an exact substring: we integrated these data with Xenium spatial transcriptomics"]}
+{"pmid": "42353773", "errors": ["e1: mention not in text: in situ hybridization"]}
+{"pmid": "42359574", "errors": ["e11: mention not in text: predict overall survival (OS)"]}
+{"pmid": "42362560", "errors": ["e1: mention not in text: spatial transcriptomics"]}
+{"pmid": "42363173", "errors": ["e6: mention not in text: diabetic cardiomyopathy (DCM)"]}
+{"pmid": "42350068", "errors": ["e9: mention not in text: Niche & Microenvironment"]}
+{"pmid": "42371175", "errors": ["e6: mention not in text: myeloproliferative neoplasms"]}
+{"pmid": "42374618", "errors": ["e2: mention not in text: colonic mucosa"]}
+{"pmid": "42385701", "errors": ["PERFORMS_TASK: illegal head/tail P(P)->e1(Method)"]}
+{"pmid": "42373882", "errors": ["e5: mention not in text: PMI estimation model"]}
+{"pmid": "42372769", "errors": ["e9: mention not in text: cell classification"]}
+{"pmid": "42395397", "errors": ["e8: mention not in text: intestine"]}
+{"pmid": "42404353", "errors": ["e8: mention not in text: renovascular hypertension", "STUDIES: evidence not an exact substring: microvascular rarefaction in middle-aged and elder renovascu", "STUDIES: evidence not an exact substring: renovascular hypertension"]}
+{"pmid": "42412812", "errors": ["COMPARES: illegal head/tail P(P)->e2(Method)"]}
+{"pmid": "42415849", "errors": ["e3: mention not in text: sinonasal inverted papilloma"]}
+{"pmid": "42418064", "errors": ["e2: mention not in text: spatial transcriptomics", "e3: mention not in text: bladder cancer"]}
+{"pmid": "42421911", "errors": ["e2: mention not in text: HR+/HER2- early breast cancer"]}
+{"pmid": "42423408", "errors": ["e5: mention not in text: IgG4-related ophthalmic disease"]}
+{"pmid": "42432570", "errors": ["e3: task not in vocabulary: Spatial Proteomics Profiling"]}
+{"pmid": "42431961", "errors": ["e7: mention not in text: predict RFS"]}
+{"pmid": "42437806", "errors": ["e2: mention not in text: spatial transcriptomic", "e6: mention not in text: CAF subtype signature analysis"]}
+{"pmid": "42413443", "errors": ["duplicate relation ('USES_PLATFORM', 'P', 'e1')"]}
+{"pmid": "42450168", "errors": ["e5: mention not in text: Coronary atherosclerosis"]}
+{"pmid": "42455473", "errors": ["e6: mention not in text: Cell-Cell Communication & Interaction"]}
+{"pmid": "42481480", "errors": ["e8: mention not in text: spatial multi-omics"]}
+{"pmid": "42482342", "errors": ["STUDIES: evidence not an exact substring: this spatial-mechanical-CD4+ TMem cell axis was associated w"]}
+{"pmid": "42483203", "errors": ["e7: mention not in text: Niche & Microenvironment"]}
+{"pmid": "42476286", "errors": ["e4: mention not in text: HER2+ breast cancer", "STUDIES: evidence not an exact substring: HER2+ breast cancer (TUBO)"]}
+{"pmid": "42488653", "errors": ["e8: mention not in text: inflammatory CNS irAEs"]}
+{"pmid": "42494595", "errors": ["e9: mention not in text: single-cell and spatial transcriptomic analyses"]}
+{"pmid": "42491594", "errors": ["e1: mention not in text: Spatial in situ transcriptomics"]}
+{"pmid": "42495647", "errors": ["e10: mention not in text: adenocarcinoma in situ"]}
+{"pmid": "42499012", "errors": ["e4: mention not in text: predicted the clinical outcome"]}
+{"pmid": "42504247", "errors": ["e1: mention not in text: Spatial Deconvolution via Deep Gaussian Processes (SDDGP)"]}
+{"pmid": "42509235", "errors": ["e3: mention not in text: myocardial ischemia/reperfusion (I/R) injury", "STUDIES: evidence not an exact substring: myocardial ischemia/reperfusion (I/R) injury undermines the "]}
+{"pmid": "42497247", "errors": ["STUDIES: evidence not an exact substring: ELF3 is the effector gene at a kidney function GWAS locus", "STUDIES: evidence not an exact substring: ELF3 expression is induced in iPTs in both mouse models and "]}
+{"pmid": "42519065", "errors": ["e5: mention not in text: spatial transcriptomic analysis"]}
+{"pmid": "42518818", "errors": ["e6: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "42519544", "errors": ["PERFORMS_TASK: evidence not an exact substring: mapped senescence markers (p16, p21, HMGB1, and γ-H2AX) at s"]}
+{"pmid": "42510857", "errors": ["STUDIES: evidence not an exact substring: the cellular heterogeneity and spatial organization patterns"]}
+{"pmid": "42523976", "errors": ["e4: mention not in text: hepatic alveolar Echinococcosis", "e5: mention not in text: hepatic cystic Echinococcosis"]}
+{"pmid": "42526292", "errors": ["STUDIES: evidence not an exact substring: Spatial metabolic heterogeneity shapes CD8+ T cell function "]}
+{"pmid": "42538468", "errors": ["e4: mention not in text: spatial transcriptomics"]}
+{"pmid": "42539139", "errors": ["e15: mention not in text: resistant signature scoring"]}
+{"pmid": "42539492", "errors": ["e4: mention not in text: Staphylococcus infection-associated glomerulonephritis"]}
+{"pmid": "42549034", "errors": ["e3: mention not in text: EGFR-mutant lung adenocarcinoma"]}
+{"pmid": "42551507", "errors": ["e5: mention not in text: Niche & Microenvironment"]}
+{"pmid": "42553973", "errors": ["e8: mention not in text: in silico knockout"]}
+{"pmid": "42556463", "errors": ["e4: mention not in text: Biomarker"]}
+{"pmid": "42558891", "errors": ["e5: mention not in text: anti-synthetase syndrome (ASS) associated interstitial lung "]}
+{"pmid": "42579900", "errors": ["e8: mention not in text: intestine"]}
+{"pmid": "42585262", "errors": ["STUDIES: evidence not an exact substring: VEEV mutants with defined lymph node (LN) tropism in mice"]}
+{"pmid": "42586205", "errors": ["e6: mention not in text: rectal mucosa"]}
+{"pmid": "42581185", "errors": ["e4: mention not in text: spatial colocalized"]}
+{"pmid": "42581385", "errors": ["e4: mention not in text: Spatial transcriptomic sequencing"]}
+{"pmid": "42582657", "errors": ["e5: mention not in text: predict chemoimmunotherapy response"]}
+{"pmid": "42609449", "errors": ["e5: mention not in text: Multi-Omics Integration"]}
+{"pmid": "42612643", "errors": ["STUDIES: evidence not an exact substring: the vertebrate gastrointestinal diversification remain large"]}
+{"pmid": "42613631", "errors": ["STUDIES: evidence not an exact substring: iPSC-derived human kidney organoids recapitulate key feature"]}
+{"pmid": "42600259", "errors": ["e4: mention not in text: metabolic dysfunction-associated steatotic liver disease (MA"]}
+{"pmid": "42615935", "errors": ["PERFORMS_TASK: evidence not an exact substring: we further integrate this workflow with six-plex isobaric la"]}
+{"pmid": "42620287", "errors": ["e4: mention not in text: colorectal cancer"]}
+{"pmid": "42619838", "errors": ["e7: mention not in text: Niche & Microenvironment"]}
+{"pmid": "42630359", "errors": ["e8: mention not in text: RGC interactions with surrounding cells"]}
+{"pmid": "42646279", "errors": ["USES_PLATFORM: evidence not an exact substring: optimized matrix-assisted laser desorption/ionization mass s"]}
+{"pmid": "42651727", "errors": ["e7: mention not in text: single-nucleus analysis"]}
+{"pmid": "42653484", "errors": ["e5: mention not in text: myocardium"]}
+{"pmid": "42657241", "errors": ["PROPOSES: evidence not an exact substring: We report the synthesis of a bespoke ruthenium complex (TyrR"]}
+{"pmid": "42661689", "errors": ["e10: mention not in text: Biomarker & Prognosis"]}
+{"pmid": "42665842", "errors": ["PERFORMS_TASK: evidence not an exact substring: Spatial mapping demonstrated that these SPP1 +TAMs localize "]}
+{"pmid": "42673563", "errors": ["e2: mention not in text: spatial transcriptomics", "e5: mention not in text: microsatellite-stable (MSS) colorectal cancers"]}
+{"pmid": "42667131", "errors": ["e9: mention not in text: single-cell analysis"]}
+{"pmid": "42681457", "errors": ["e3: mention not in text: multiplexed and quantitative analysis of the expression"]}
+{"pmid": "42693582", "errors": ["e4: mention not in text: ischemic stroke"]}
+{"pmid": "42699526", "errors": ["e3: mention not in text: EGFR-mutant non-small cell lung cancer"]}
+{"pmid": "42699694", "errors": ["e15: mention not in text: gene prioritization"]}
+{"pmid": "42702884", "errors": ["STUDIES: evidence not an exact substring: reprograms the Renal Immune Niche in Acute Kidney Injury"]}
+{"pmid": "42709547", "errors": ["PERFORMS_TASK: evidence not an exact substring: Single-cell and Xenium spatial transcriptomics, with cytomet", "STUDIES: evidence not an exact substring: nominating MARCOhiMERTKlo macrophages as a druggable checkpo"]}
+{"pmid": "42706281", "errors": ["STUDIES: evidence not an exact substring: HER2 expression is a distinctive feature of a subgroup of ga"]}
+{"pmid": "42718887", "errors": ["STUDIES: evidence not an exact substring: In Vivo experiments confirmed that the 2 stromal subpopulati"]}
+{"pmid": "42735681", "errors": ["e3: mention not in text: IDH-mutant gliomas"]}
+{"pmid": "42722704", "errors": ["e7: mention not in text: Niche & Microenvironment"]}
+{"pmid": "42734902", "errors": ["e18: mention not in text: spatial transcriptomic validation"]}
+{"pmid": "42743160", "errors": ["STUDIES: evidence not an exact substring: CAFs are key components of the melanoma tumor microenvironme"]}
+{"pmid": "42744245", "errors": ["e3: mention not in text: ANCA-associated vasculitis"]}
+{"pmid": "42744872", "errors": ["e2: mention not in text: spatial proteomics"]}
+{"pmid": "42749362", "errors": ["STUDIES: evidence not an exact substring: HBV induces hepatic immunosuppressive macrophages to facilit"]}
+{"pmid": "42754263", "errors": ["e3: mention not in text: penile squamous cell carcinoma"]}
+{"pmid": "42756960", "errors": ["e3: mention not in text: immune checkpoint inhibitor-associated acute interstitial ne"]}
+{"pmid": "42724473", "errors": ["e4: mention not in text: spatial transcriptomics"]}
+{"pmid": "42779953", "errors": ["STUDIES: evidence not an exact substring: Group B Streptococcus (Streptococcus agalactiae) is a leadin"]}
+{"pmid": "42780281", "errors": ["e7: mention not in text: submucosal niches"]}
+{"pmid": "42788248", "errors": ["e4: mention not in text: LMNA-related dilated cardiomyopathy"]}
+{"pmid": "42792569", "errors": ["e3: mention not in text: IDH-mutant gliomas"]}
+{"pmid": "42792761", "errors": ["PERFORMS_TASK: evidence not an exact substring: Ligand-target interaction analysis of stromal cell-to-tumor "]}
+{"pmid": "42780618", "errors": ["e3: mention not in text: brain metastasis"]}
+{"pmid": "42792911", "errors": ["e18: mention not in text: Gene co-expression network analysis", "e24: mention not in text: metastatic recurrence"]}
+{"pmid": "42802277", "errors": ["PERFORMS_TASK: evidence not an exact substring: NAMPT is the strongest spatial correlate of VCAM1<sup>+</sup"]}
+{"pmid": "42807944", "errors": ["e8: mention not in text: liver"]}
+{"pmid": "42818922", "errors": ["STUDIES: evidence not an exact substring: Frontotemporal dementia (FTD) caused by progranulin (GRN) mu"]}
+{"pmid": "42822817", "errors": ["e8: mention not in text: Cell-Cell Communication & Interaction"]}
+{"pmid": "42824119", "errors": ["STUDIES: evidence not an exact substring: we focus on deep cortical neurons of the subplate and claust", "STUDIES: evidence not an exact substring: we focus on deep cortical neurons of the subplate and claust"]}
+{"pmid": "42818275", "errors": ["e2: mention not in text: miRNA profiling"]}
+{"pmid": "42824863", "errors": ["e5: mention not in text: local feature attribution"]}
+{"pmid": "42845429", "errors": ["e2: mention not in text: single-cell RNA technologies"]}
+{"pmid": "42818625", "errors": ["e8: mention not in text: decidua parietalis"]}
+{"pmid": "42859146", "errors": ["STUDIES: evidence not an exact substring: Cholangiocarcinoma is a heterogeneous biliary malignancy cha"]}
+{"pmid": "42863155", "errors": ["STUDIES: evidence not an exact substring: characterized FAP-associated stromal and FAPI imaging phenot"]}
+{"pmid": "42860643", "errors": ["e5: mention not in text: psoriatic disease"]}
+{"pmid": "42866688", "errors": ["e1: mention not in text: ANCA-associated vasculitis"]}
+{"pmid": "42869784", "errors": ["e7: mention not in text: oral mucosa"]}
+{"pmid": "42873201", "errors": ["e4: mention not in text: batch correction"]}
+{"pmid": "42874164", "errors": ["e3: mention not in text: human heart"]}
+{"pmid": "42874537", "errors": ["e7: mention not in text: Niche & Microenvironment"]}
+{"pmid": "42873820", "errors": ["e4: mention not in text: spatial transcriptomics"]}
+{"pmid": "42876116", "errors": ["e5: mention not in text: single-cell immune transcriptomics"]}
+{"pmid": "42877251", "errors": ["e10: mention not in text: multilayer gene regulatory network reconstruction"]}
+{"pmid": "42879643", "errors": ["e9: mention not in text: Niche & Microenvironment"]}
+{"pmid": "42896709", "errors": ["e2: mention not in text: Antibody Panel Design & Validation"]}
+{"pmid": "42887383", "errors": ["e9: mention not in text: donor-aware integration"]}
+{"pmid": "42897583", "errors": ["PERFORMS_TASK: evidence not an exact substring: DESI-MSI was employed to visualize the in situ spatial distr"]}
+{"pmid": "42903581", "errors": ["e6: mention not in text: 3D volumetric imaging"]}
+{"pmid": "42915275", "errors": ["STUDIES: evidence not an exact substring: formal-fixed paraffin-embedded (FFPE) mouse kidney sections"]}
+{"pmid": "42916743", "errors": ["USES_PLATFORM: evidence not an exact substring: formal-fixed specimens were subjected to serial mass spectro"]}
+{"pmid": "42927345", "errors": ["PERFORMS_TASK: evidence not an exact substring: Cell-cell communication analysis, and drug repositioning wer"]}
+{"pmid": "42929042", "errors": ["e3: mention not in text: carotid atherosclerotic plaque instability"]}
+{"pmid": "42934162", "errors": ["e3: mention not in text: single-cell and spatial transcriptomics"]}
+{"pmid": "42940099", "errors": ["e10: mention not in text: single-cell analysis"]}
+{"pmid": "42941933", "errors": ["e2: mention not in text: oral squamous cell carcinoma"]}
+{"pmid": "42941916", "errors": ["STUDIES: evidence not an exact substring: in the ovarian tumor microenvironment"]}
+{"pmid": "42958376", "errors": ["e6: mention not in text: Biomarker"]}
+{"pmid": "42966626", "errors": ["STUDIES: evidence not an exact substring: Desmoplastic small round cell tumor (DSRCT) is an EWSR1::WT1"]}
+{"pmid": "42980364", "errors": ["PERFORMS_TASK: evidence not an exact substring: Spatial proteomic profiling was performed across intimal and"]}
+{"pmid": "42983526", "errors": ["e2: mention not in text: on-tissue chemical derivatization (OTCD)"]}
+{"pmid": "42989715", "errors": ["e1: mention not in text: TRBC1 immunohistochemistry"]}
+{"pmid": "42990442", "errors": ["e3: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "42996682", "errors": ["e7: mention not in text: Spatial Domain Identification", "e8: mention not in text: Niche & Microenvironment", "e9: mention not in text: Biomarker & Prognosis", "e10: mention not in text: Multi-Omics Integration"]}
+{"pmid": "42990516", "errors": ["e2: mention not in text: spatial transcriptomics"]}
+{"pmid": "42997234", "errors": ["e11: mention not in text: WSI-based pathology prediction"]}
+{"pmid": "42999057", "errors": ["e8: mention not in text: spatial profiling"]}
+{"pmid": "43002971", "errors": ["e9: mention not in text: single-cell analysis", "USES_METHOD: evidence not an exact substring: PTGDS was consistently prioritized by random forest, XGBoost", "USES_METHOD: evidence not an exact substring: PTGDS was consistently prioritized by random forest, XGBoost", "USES_METHOD: evidence not an exact substring: PTGDS was consistently prioritized by random forest, XGBoost"]}
+{"pmid": "42994246", "errors": ["e1: mention not in text: 6-plex multiplex immunofluorescence (mIF)"]}
+{"pmid": "43003652", "errors": ["e6: mention not in text: bone metastases"]}
+{"pmid": "43019391", "errors": ["e3: mention not in text: Ductal carcinoma in situ (DCIS)"]}
+{"pmid": "42999620", "errors": ["STUDIES: evidence not an exact substring: MYH11 links stemness to immunotherapy resistance in non-smal", "STUDIES: evidence not an exact substring: a MYH11-high stemness subpopulation linked to immunotherapy "]}
+{"pmid": "43020064", "errors": ["e2: mention not in text: single-cell RNA technologies"]}
+{"pmid": "43019438", "errors": ["STUDIES: evidence not an exact substring: T helper 1 (TH1)-like immune architectures in mismatch repai", "PERFORMS_TASK: evidence not an exact substring: Clonal analyses revealed that stem-like CD4+ T cells differe"]}
+{"pmid": "43027946", "errors": ["e8: mention not in text: spatial immune-topic analysis"]}
+{"pmid": "43048383", "errors": ["USES_PLATFORM: evidence not an exact substring: we evaluate how multiplex imaging, spatial transcriptomics, ", "USES_PLATFORM: evidence not an exact substring: we evaluate how multiplex imaging, spatial transcriptomics, ", "USES_PLATFORM: evidence not an exact substring: we evaluate how multiplex imaging, spatial transcriptomics, ", "USES_PLATFORM: evidence not an exact substring: we evaluate how multiplex imaging, spatial transcriptomics, ", "USES_PLATFORM: evidence not an exact substring: we evaluate how multiplex imaging, spatial transcriptomics, "]}
+{"pmid": "43052438", "errors": ["PROPOSES: evidence not an exact substring: combining an anterograde trans-neuronal fluorescent tracer (", "USES_PLATFORM: evidence not an exact substring: combining an anterograde trans-neuronal fluorescent tracer ("]}
+{"pmid": "43060120", "errors": ["e17: mention not in text: Data Simulation"]}
+{"pmid": "43053329", "errors": ["PROPOSES: illegal head/tail P(P)->e1(Dataset)"]}
+{"pmid": "43053226", "errors": ["e8: mention not in text: Spatial Trajectory Inference"]}
+{"pmid": "43060671", "errors": ["e2: mention not in text: trans-QTL mapping"]}
+{"pmid": "43062850", "errors": ["e5: mention not in text: Spatial Alignment & Integration"]}
+{"pmid": "43067866", "errors": ["e1: mention not in text: hiPSC-derived cerebral organoid (CO) platform"]}
+{"pmid": "43069127", "errors": ["e1: mention not in text: spatial metabolomics"]}
+{"pmid": "43072367", "errors": ["e3: mention not in text: spatial tumor-stromal-immune interactions"]}
+{"pmid": "43060380", "errors": ["e5: mention not in text: interstitial lung disease"]}
+{"pmid": "43060361", "errors": ["PERFORMS_TASK: evidence not an exact substring: we identify an age-enriched cellular community centered on b"]}
+{"pmid": "43087705", "errors": ["PERFORMS_TASK: evidence not an exact substring: Elevated CCR5 expression predicted significantly worse overa", "PERFORMS_TASK: evidence not an exact substring: Functional annotation indicated that CCR5 was predominantly ", "STUDIES: evidence not an exact substring: Experimental validation confirmed increased CCR5 protein exp"]}
+{"pmid": "43088404", "errors": ["STUDIES: evidence not an exact substring: mapping immune suppression in ovarian cancer"]}
+{"pmid": "43089447", "errors": ["e4: mention not in text: Data Simulation"]}
+{"pmid": "43094604", "errors": ["PERFORMS_TASK: evidence not an exact substring: we integrated transcriptomic analyses of both diseases and u", "PERFORMS_TASK: evidence not an exact substring: we integrated transcriptomic analyses of both diseases and u", "PERFORMS_TASK: evidence not an exact substring: we integrated transcriptomic analyses of both diseases and u"]}
+{"pmid": "43099707", "errors": ["PERFORMS_TASK: illegal head/tail P(P)->e1(Platform)"]}
+{"pmid": "43056411", "errors": ["e9: mention not in text: spatial sensitivity analyses"]}
+{"pmid": "43090068", "errors": ["e5: mention not in text: colorectal cancer metastasis"]}
+{"pmid": "43105162", "errors": ["e8: mention not in text: single-cell comparisons"]}
+{"pmid": "43107318", "errors": ["e7: mention not in text: Clinical Response Prediction"]}
+{"pmid": "43124302", "errors": ["e2: task not in vocabulary: Spatial Proteomics"]}
+{"pmid": "43130074", "errors": ["e5: mention not in text: lymph node metastasis"]}
+{"pmid": "43136356", "errors": ["e5: mention not in text: multi-omics characterization"]}
+{"pmid": "43136282", "errors": ["e8: task not in vocabulary: Spatial Transcriptomics"]}
+{"pmid": "43141128", "errors": ["e2: mention not in text: in situ hybridization"]}
+{"pmid": "43135029", "errors": ["PERFORMS_TASK: evidence not an exact substring: to characterize longitudinal candidate cytomegalovirus (CMV)"]}

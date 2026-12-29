@@ -13,3 +13,4 @@ dependencies:
   - lxml
   - tqdm
   - tabulate
+  - matplotlib

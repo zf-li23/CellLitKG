@@ -42,11 +42,18 @@ def prep(a):
     gold = [json.loads(l) for l in open(a.gold) if l.strip()]
     paths = {json.loads(l)["pmid"]: json.loads(l).get("fulltext_path") for l in open(a.inputs) if l.strip()}
     gold = [g for g in gold if paths.get(g["pmid"]) and g.get("relations")]
+    excl = set()
+    for fp in a.exclude_judged or []:
+        excl |= {json.loads(l)["pmid"] for l in open(fp) if l.strip()}
+    if excl:
+        gold = [g for g in gold if g["pmid"] not in excl]
+        print(f"排除已抽检 PMID {len(excl)} 篇，剩余候选 {len(gold)} 篇")
     random.Random(a.seed).shuffle(gold)
     AUD.mkdir(parents=True, exist_ok=True)
     n_rel = 0
     rng = random.Random(a.seed)
-    with open(AUD / "audit_sheet.jsonl", "w") as f:
+    out = Path(a.out) if a.out else AUD / "audit_sheet.jsonl"
+    with open(out, "w") as f:
         for g in gold[: a.n]:
             ents = {e["id"]: e for e in g.get("entities", [])}
             name = lambda i: "PAPER" if i == "P" else f"{ents.get(i, {}).get('type')}:{ents.get(i, {}).get('norm')}"
@@ -70,13 +77,14 @@ def prep(a):
                                     "type": r["type"], "head": name(r["head"]), "tail": name(r["tail"]),
                                     "evidence": r.get("evidence"), "attrs": r.get("attrs"),
                                     "evidence_found": i >= 0, "context": ctx,
-                                    "verdict": None, "note": None}, ensure_ascii=False) + "\n")
+                                    "verdict": None, "error_type": None, "note": None}, ensure_ascii=False) + "\n")
                 n_rel += 1
-    print(f"抽检 {min(a.n, len(gold))} 篇，{n_rel} 条关系 → {AUD / 'audit_sheet.jsonl'}")
+    print(f"抽检 {min(a.n, len(gold))} 篇，{n_rel} 条关系 → {out}")
 
 
 def score(a):
-    rows = [json.loads(l) for l in open(a.judged) if l.strip()]
+    raw = [json.loads(l) for fp in a.judged for l in open(fp) if l.strip()]
+    rows = raw
     rows = [r for r in rows if r.get("verdict") in ("correct", "wrong", "unsupported")]
     by = collections.defaultdict(collections.Counter)
     for r in rows:
@@ -91,11 +99,14 @@ def score(a):
         lo, hi = wilson(c["correct"], n)
         lines.append(f"| {t} | {n} | {c['correct']} | {c['wrong']} | {c['unsupported']} | "
                      f"{c['correct'] / n:.1%} | [{lo:.1%}, {hi:.1%}] |")
-    missed = [json.loads(l) for l in open(a.judged) if l.strip() and json.loads(l).get("missed")]
+    errs = collections.Counter(r.get("error_type") or "(未分类)" for r in rows if r["verdict"] != "correct")
+    if errs:
+        lines += ["", "| 错误类型 | 条数 |", "|---|---|"] + [f"| {e} | {n} |" for e, n in errs.most_common()]
+    missed = [r for r in raw if r.get("missed")]
     if missed:
         n_m = sum(len(m["missed"]) for m in missed)
         lines += ["", f"- 抽检者列出的明显漏标：{n_m} 条（每篇最多 3 条，只用于粗估召回）。"]
-    out = ROOT / "reports" / "audit_gold.md"
+    out = Path(a.out) if a.out else ROOT / "reports" / "audit_gold.md"
     out.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
@@ -109,8 +120,11 @@ def main():
     p.add_argument("--n", type=int, default=20)
     p.add_argument("--max-per-paper", type=int, default=12)
     p.add_argument("--seed", type=int, default=20261228)
+    p.add_argument("--exclude-judged", nargs="*", default=None, help="已抽检的 judged 文件，其中的 PMID 不再抽")
+    p.add_argument("--out", default=None, help="抽检表输出路径（默认 annotations/audit/audit_sheet.jsonl）")
     s = sub.add_parser("score")
-    s.add_argument("--judged", required=True)
+    s.add_argument("--judged", required=True, nargs="+", help="可给多个文件，合并统计")
+    s.add_argument("--out", default=None, help="报告输出路径（默认 reports/audit_gold.md）")
     a = ap.parse_args()
     prep(a) if a.cmd == "prep" else score(a)
 

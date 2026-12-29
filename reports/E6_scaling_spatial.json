@@ -1,0 +1,1332 @@
+{
+  "name": "E6_scaling_spatial",
+  "generated": "2026-12-29T11:22:01",
+  "extract": [
+    "annotations/deepseek_abstract/spatial_all_extract-v1-none.jsonl"
+  ],
+  "kg": "kg_spatial_v1",
+  "source": [
+    "deepseek-flash|extract-v1-effort-none"
+  ],
+  "extraction": {
+    "n_records": 19399,
+    "prompt_versions": {
+      "extract-v1-effort-none": 19399
+    },
+    "evidence_levels": {
+      "abstract": 19399
+    },
+    "n_error_papers": 970,
+    "error_rate": 0.050002577452446004,
+    "error_kinds": {
+      "mention 不在原文": 617,
+      "evidence 不是原文子串": 314,
+      "其他": 78,
+      "重复关系": 9,
+      "非法 subtype": 4,
+      "非法字段/取值": 1
+    },
+    "in_scope": {
+      "peripheral": 3903,
+      "applied": 6679,
+      "core": 8817
+    },
+    "category": {
+      "Research": 10746,
+      "Review": 3092,
+      "Technology": 3727,
+      "Protocol": 948,
+      "Benchmark": 244,
+      "Data Resource": 642
+    },
+    "empty_relation_rate": 0.2011959379349451,
+    "mean_entities": 4.784370328367442,
+    "mean_relations": 4.784576524563122
+  },
+  "usage": {
+    "n_calls": 19399,
+    "n_items_billed": 19399,
+    "calls_per_item": 1.0,
+    "total_cost_cny": 58.551304,
+    "total_cost_offpeak_cny": 58.560614560000005,
+    "cost_per_item_cny": 0.0030182640342285684,
+    "cost_per_item_offpeak_cny": 0.003018743984741482,
+    "cost_parts_per_item_cny": {
+      "cache_hit": 0.0001484646919944327,
+      "cache_miss": 0.0005939912366616836,
+      "output": 0.002276288056085365
+    },
+    "tokens_per_item": {
+      "cache_hit": 7423.234599721635,
+      "cache_miss": 593.9912366616836,
+      "output": 569.0720140213413,
+      "reasoning": 0.0
+    },
+    "cache_hit_ratio": 0.9259106268447539,
+    "latency_s": {
+      "median": 2.28,
+      "p90": 3.44
+    },
+    "first_ts": "2026-12-29 01:54:04",
+    "last_ts": "2026-12-29 02:49:47",
+    "active_hours": 0.7986111111111112,
+    "items_per_min": 404.84869565217394
+  },
+  "growth_fit": {
+    "ALL": {
+      "beta": 0.7726641188612525,
+      "K": 7.809730524642001,
+      "final": 13865
+    },
+    "AnalysisTask": {
+      "beta": 0.7294647636852342,
+      "K": 2.1836273149436,
+      "final": 2635
+    },
+    "Dataset": {
+      "beta": 1.4087018001072946,
+      "K": 0.001657169399321107,
+      "final": 1341
+    },
+    "Disease": {
+      "beta": 0.7717964283608714,
+      "K": 1.721543341109034,
+      "final": 2874
+    },
+    "Method": {
+      "beta": 0.8745207161377493,
+      "K": 0.8920938526601837,
+      "final": 4119
+    },
+    "Platform": {
+      "beta": 0.6009242691401032,
+      "K": 5.76260474163458,
+      "final": 1889
+    },
+    "Tissue": {
+      "beta": 0.6606200948694311,
+      "K": 1.7330938246474967,
+      "final": 1007
+    }
+  },
+  "growth": [
+    {
+      "type": "ALL",
+      "n_papers": 50,
+      "n_entities": 153
+    },
+    {
+      "type": "ALL",
+      "n_papers": 63,
+      "n_entities": 180
+    },
+    {
+      "type": "ALL",
+      "n_papers": 80,
+      "n_entities": 219
+    },
+    {
+      "type": "ALL",
+      "n_papers": 102,
+      "n_entities": 279
+    },
+    {
+      "type": "ALL",
+      "n_papers": 130,
+      "n_entities": 333
+    },
+    {
+      "type": "ALL",
+      "n_papers": 165,
+      "n_entities": 411
+    },
+    {
+      "type": "ALL",
+      "n_papers": 209,
+      "n_entities": 486
+    },
+    {
+      "type": "ALL",
+      "n_papers": 266,
+      "n_entities": 574
+    },
+    {
+      "type": "ALL",
+      "n_papers": 338,
+      "n_entities": 694
+    },
+    {
+      "type": "ALL",
+      "n_papers": 429,
+      "n_entities": 840
+    },
+    {
+      "type": "ALL",
+      "n_papers": 545,
+      "n_entities": 1034
+    },
+    {
+      "type": "ALL",
+      "n_papers": 693,
+      "n_entities": 1222
+    },
+    {
+      "type": "ALL",
+      "n_papers": 880,
+      "n_entities": 1461
+    },
+    {
+      "type": "ALL",
+      "n_papers": 1117,
+      "n_entities": 1786
+    },
+    {
+      "type": "ALL",
+      "n_papers": 1419,
+      "n_entities": 2139
+    },
+    {
+      "type": "ALL",
+      "n_papers": 1803,
+      "n_entities": 2552
+    },
+    {
+      "type": "ALL",
+      "n_papers": 2289,
+      "n_entities": 3078
+    },
+    {
+      "type": "ALL",
+      "n_papers": 2908,
+      "n_entities": 3661
+    },
+    {
+      "type": "ALL",
+      "n_papers": 3693,
+      "n_entities": 4408
+    },
+    {
+      "type": "ALL",
+      "n_papers": 4690,
+      "n_entities": 5319
+    },
+    {
+      "type": "ALL",
+      "n_papers": 5956,
+      "n_entities": 6369
+    },
+    {
+      "type": "ALL",
+      "n_papers": 7565,
+      "n_entities": 7685
+    },
+    {
+      "type": "ALL",
+      "n_papers": 9607,
+      "n_entities": 9317
+    },
+    {
+      "type": "ALL",
+      "n_papers": 12201,
+      "n_entities": 11304
+    },
+    {
+      "type": "ALL",
+      "n_papers": 15496,
+      "n_entities": 13865
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 50,
+      "n_entities": 33
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 63,
+      "n_entities": 40
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 80,
+      "n_entities": 49
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 102,
+      "n_entities": 61
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 130,
+      "n_entities": 71
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 165,
+      "n_entities": 87
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 209,
+      "n_entities": 105
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 266,
+      "n_entities": 126
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 338,
+      "n_entities": 148
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 429,
+      "n_entities": 179
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 545,
+      "n_entities": 219
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 693,
+      "n_entities": 257
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 880,
+      "n_entities": 300
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 1117,
+      "n_entities": 367
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 1419,
+      "n_entities": 436
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 1803,
+      "n_entities": 533
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 2289,
+      "n_entities": 635
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 2908,
+      "n_entities": 734
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 3693,
+      "n_entities": 868
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 4690,
+      "n_entities": 1026
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 5956,
+      "n_entities": 1189
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 7565,
+      "n_entities": 1417
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 9607,
+      "n_entities": 1725
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 12201,
+      "n_entities": 2111
+    },
+    {
+      "type": "AnalysisTask",
+      "n_papers": 15496,
+      "n_entities": 2635
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 50,
+      "n_entities": 2
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 63,
+      "n_entities": 2
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 80,
+      "n_entities": 2
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 102,
+      "n_entities": 2
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 130,
+      "n_entities": 3
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 165,
+      "n_entities": 4
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 209,
+      "n_entities": 7
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 266,
+      "n_entities": 7
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 338,
+      "n_entities": 7
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 429,
+      "n_entities": 7
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 545,
+      "n_entities": 14
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 693,
+      "n_entities": 18
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 880,
+      "n_entities": 22
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 1117,
+      "n_entities": 27
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 1419,
+      "n_entities": 41
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 1803,
+      "n_entities": 64
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 2289,
+      "n_entities": 90
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 2908,
+      "n_entities": 124
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 3693,
+      "n_entities": 184
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 4690,
+      "n_entities": 250
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 5956,
+      "n_entities": 355
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 7565,
+      "n_entities": 492
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 9607,
+      "n_entities": 679
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 12201,
+      "n_entities": 933
+    },
+    {
+      "type": "Dataset",
+      "n_papers": 15496,
+      "n_entities": 1341
+    },
+    {
+      "type": "Disease",
+      "n_papers": 50,
+      "n_entities": 31
+    },
+    {
+      "type": "Disease",
+      "n_papers": 63,
+      "n_entities": 36
+    },
+    {
+      "type": "Disease",
+      "n_papers": 80,
+      "n_entities": 45
+    },
+    {
+      "type": "Disease",
+      "n_papers": 102,
+      "n_entities": 63
+    },
+    {
+      "type": "Disease",
+      "n_papers": 130,
+      "n_entities": 79
+    },
+    {
+      "type": "Disease",
+      "n_papers": 165,
+      "n_entities": 96
+    },
+    {
+      "type": "Disease",
+      "n_papers": 209,
+      "n_entities": 113
+    },
+    {
+      "type": "Disease",
+      "n_papers": 266,
+      "n_entities": 131
+    },
+    {
+      "type": "Disease",
+      "n_papers": 338,
+      "n_entities": 155
+    },
+    {
+      "type": "Disease",
+      "n_papers": 429,
+      "n_entities": 176
+    },
+    {
+      "type": "Disease",
+      "n_papers": 545,
+      "n_entities": 221
+    },
+    {
+      "type": "Disease",
+      "n_papers": 693,
+      "n_entities": 263
+    },
+    {
+      "type": "Disease",
+      "n_papers": 880,
+      "n_entities": 318
+    },
+    {
+      "type": "Disease",
+      "n_papers": 1117,
+      "n_entities": 391
+    },
+    {
+      "type": "Disease",
+      "n_papers": 1419,
+      "n_entities": 479
+    },
+    {
+      "type": "Disease",
+      "n_papers": 1803,
+      "n_entities": 563
+    },
+    {
+      "type": "Disease",
+      "n_papers": 2289,
+      "n_entities": 676
+    },
+    {
+      "type": "Disease",
+      "n_papers": 2908,
+      "n_entities": 807
+    },
+    {
+      "type": "Disease",
+      "n_papers": 3693,
+      "n_entities": 975
+    },
+    {
+      "type": "Disease",
+      "n_papers": 4690,
+      "n_entities": 1187
+    },
+    {
+      "type": "Disease",
+      "n_papers": 5956,
+      "n_entities": 1430
+    },
+    {
+      "type": "Disease",
+      "n_papers": 7565,
+      "n_entities": 1718
+    },
+    {
+      "type": "Disease",
+      "n_papers": 9607,
+      "n_entities": 2052
+    },
+    {
+      "type": "Disease",
+      "n_papers": 12201,
+      "n_entities": 2423
+    },
+    {
+      "type": "Disease",
+      "n_papers": 15496,
+      "n_entities": 2874
+    },
+    {
+      "type": "Method",
+      "n_papers": 50,
+      "n_entities": 20
+    },
+    {
+      "type": "Method",
+      "n_papers": 63,
+      "n_entities": 22
+    },
+    {
+      "type": "Method",
+      "n_papers": 80,
+      "n_entities": 33
+    },
+    {
+      "type": "Method",
+      "n_papers": 102,
+      "n_entities": 47
+    },
+    {
+      "type": "Method",
+      "n_papers": 130,
+      "n_entities": 52
+    },
+    {
+      "type": "Method",
+      "n_papers": 165,
+      "n_entities": 71
+    },
+    {
+      "type": "Method",
+      "n_papers": 209,
+      "n_entities": 88
+    },
+    {
+      "type": "Method",
+      "n_papers": 266,
+      "n_entities": 110
+    },
+    {
+      "type": "Method",
+      "n_papers": 338,
+      "n_entities": 150
+    },
+    {
+      "type": "Method",
+      "n_papers": 429,
+      "n_entities": 189
+    },
+    {
+      "type": "Method",
+      "n_papers": 545,
+      "n_entities": 223
+    },
+    {
+      "type": "Method",
+      "n_papers": 693,
+      "n_entities": 265
+    },
+    {
+      "type": "Method",
+      "n_papers": 880,
+      "n_entities": 338
+    },
+    {
+      "type": "Method",
+      "n_papers": 1117,
+      "n_entities": 426
+    },
+    {
+      "type": "Method",
+      "n_papers": 1419,
+      "n_entities": 510
+    },
+    {
+      "type": "Method",
+      "n_papers": 1803,
+      "n_entities": 614
+    },
+    {
+      "type": "Method",
+      "n_papers": 2289,
+      "n_entities": 780
+    },
+    {
+      "type": "Method",
+      "n_papers": 2908,
+      "n_entities": 947
+    },
+    {
+      "type": "Method",
+      "n_papers": 3693,
+      "n_entities": 1165
+    },
+    {
+      "type": "Method",
+      "n_papers": 4690,
+      "n_entities": 1442
+    },
+    {
+      "type": "Method",
+      "n_papers": 5956,
+      "n_entities": 1767
+    },
+    {
+      "type": "Method",
+      "n_papers": 7565,
+      "n_entities": 2207
+    },
+    {
+      "type": "Method",
+      "n_papers": 9607,
+      "n_entities": 2734
+    },
+    {
+      "type": "Method",
+      "n_papers": 12201,
+      "n_entities": 3370
+    },
+    {
+      "type": "Method",
+      "n_papers": 15496,
+      "n_entities": 4119
+    },
+    {
+      "type": "Platform",
+      "n_papers": 50,
+      "n_entities": 36
+    },
+    {
+      "type": "Platform",
+      "n_papers": 63,
+      "n_entities": 47
+    },
+    {
+      "type": "Platform",
+      "n_papers": 80,
+      "n_entities": 56
+    },
+    {
+      "type": "Platform",
+      "n_papers": 102,
+      "n_entities": 63
+    },
+    {
+      "type": "Platform",
+      "n_papers": 130,
+      "n_entities": 80
+    },
+    {
+      "type": "Platform",
+      "n_papers": 165,
+      "n_entities": 95
+    },
+    {
+      "type": "Platform",
+      "n_papers": 209,
+      "n_entities": 111
+    },
+    {
+      "type": "Platform",
+      "n_papers": 266,
+      "n_entities": 133
+    },
+    {
+      "type": "Platform",
+      "n_papers": 338,
+      "n_entities": 162
+    },
+    {
+      "type": "Platform",
+      "n_papers": 429,
+      "n_entities": 201
+    },
+    {
+      "type": "Platform",
+      "n_papers": 545,
+      "n_entities": 236
+    },
+    {
+      "type": "Platform",
+      "n_papers": 693,
+      "n_entities": 284
+    },
+    {
+      "type": "Platform",
+      "n_papers": 880,
+      "n_entities": 331
+    },
+    {
+      "type": "Platform",
+      "n_papers": 1117,
+      "n_entities": 404
+    },
+    {
+      "type": "Platform",
+      "n_papers": 1419,
+      "n_entities": 478
+    },
+    {
+      "type": "Platform",
+      "n_papers": 1803,
+      "n_entities": 552
+    },
+    {
+      "type": "Platform",
+      "n_papers": 2289,
+      "n_entities": 615
+    },
+    {
+      "type": "Platform",
+      "n_papers": 2908,
+      "n_entities": 710
+    },
+    {
+      "type": "Platform",
+      "n_papers": 3693,
+      "n_entities": 813
+    },
+    {
+      "type": "Platform",
+      "n_papers": 4690,
+      "n_entities": 939
+    },
+    {
+      "type": "Platform",
+      "n_papers": 5956,
+      "n_entities": 1069
+    },
+    {
+      "type": "Platform",
+      "n_papers": 7565,
+      "n_entities": 1204
+    },
+    {
+      "type": "Platform",
+      "n_papers": 9607,
+      "n_entities": 1381
+    },
+    {
+      "type": "Platform",
+      "n_papers": 12201,
+      "n_entities": 1607
+    },
+    {
+      "type": "Platform",
+      "n_papers": 15496,
+      "n_entities": 1889
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 50,
+      "n_entities": 31
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 63,
+      "n_entities": 33
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 80,
+      "n_entities": 34
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 102,
+      "n_entities": 43
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 130,
+      "n_entities": 48
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 165,
+      "n_entities": 58
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 209,
+      "n_entities": 62
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 266,
+      "n_entities": 67
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 338,
+      "n_entities": 72
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 429,
+      "n_entities": 88
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 545,
+      "n_entities": 121
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 693,
+      "n_entities": 135
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 880,
+      "n_entities": 152
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 1117,
+      "n_entities": 171
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 1419,
+      "n_entities": 195
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 1803,
+      "n_entities": 226
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 2289,
+      "n_entities": 282
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 2908,
+      "n_entities": 339
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 3693,
+      "n_entities": 403
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 4690,
+      "n_entities": 475
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 5956,
+      "n_entities": 559
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 7565,
+      "n_entities": 647
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 9607,
+      "n_entities": 746
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 12201,
+      "n_entities": 860
+    },
+    {
+      "type": "Tissue",
+      "n_papers": 15496,
+      "n_entities": 1007
+    }
+  ],
+  "by_year": [
+    {
+      "year": 2016,
+      "papers": 141,
+      "entities_seen": 360,
+      "new_entities": 360,
+      "new_per_paper": 2.5531914893617023
+    },
+    {
+      "year": 2017,
+      "papers": 182,
+      "entities_seen": 417,
+      "new_entities": 317,
+      "new_per_paper": 1.7417582417582418
+    },
+    {
+      "year": 2018,
+      "papers": 187,
+      "entities_seen": 433,
+      "new_entities": 291,
+      "new_per_paper": 1.5561497326203209
+    },
+    {
+      "year": 2019,
+      "papers": 242,
+      "entities_seen": 525,
+      "new_entities": 318,
+      "new_per_paper": 1.3140495867768596
+    },
+    {
+      "year": 2020,
+      "papers": 352,
+      "entities_seen": 740,
+      "new_entities": 487,
+      "new_per_paper": 1.3835227272727273
+    },
+    {
+      "year": 2021,
+      "papers": 582,
+      "entities_seen": 1014,
+      "new_entities": 663,
+      "new_per_paper": 1.1391752577319587
+    },
+    {
+      "year": 2022,
+      "papers": 877,
+      "entities_seen": 1404,
+      "new_entities": 914,
+      "new_per_paper": 1.0421892816419613
+    },
+    {
+      "year": 2023,
+      "papers": 1410,
+      "entities_seen": 1993,
+      "new_entities": 1309,
+      "new_per_paper": 0.9283687943262411
+    },
+    {
+      "year": 2024,
+      "papers": 2186,
+      "entities_seen": 2952,
+      "new_entities": 1897,
+      "new_per_paper": 0.8677950594693504
+    },
+    {
+      "year": 2025,
+      "papers": 3565,
+      "entities_seen": 4421,
+      "new_entities": 2848,
+      "new_per_paper": 0.7988779803646564
+    },
+    {
+      "year": 2026,
+      "papers": 5731,
+      "entities_seen": 6901,
+      "new_entities": 4421,
+      "new_per_paper": 0.7714186005932647
+    },
+    {
+      "year": 2027,
+      "papers": 41,
+      "entities_seen": 146,
+      "new_entities": 40,
+      "new_per_paper": 0.975609756097561
+    }
+  ],
+  "alias": {
+    "kg_keys": 13865,
+    "kg_keys_multi_surface": 488,
+    "kg_multi_surface_examples": [
+      {
+        "type": "Platform",
+        "key": "spatialtranscriptomicsunspecified",
+        "forms": [
+          "Spatial Transcriptomics (unspecified)",
+          "Spatial transcriptomics (unspecified)"
+        ],
+        "n": 7619
+      },
+      {
+        "type": "AnalysisTask",
+        "key": "celltypeannotationphenotyping",
+        "forms": [
+          "Cell Type Annotation & Phenotyping",
+          "Cell-Type Annotation & Phenotyping"
+        ],
+        "n": 3424
+      },
+      {
+        "type": "Platform",
+        "key": "multipleximmunofluorescence",
+        "forms": [
+          "Multiplex Immunofluorescence",
+          "Multiplex immunofluorescence",
+          "multiplex immunofluorescence"
+        ],
+        "n": 1574
+      },
+      {
+        "type": "Platform",
+        "key": "multipleximmunohistochemistry",
+        "forms": [
+          "Multiplex Immunohistochemistry",
+          "Multiplex immunohistochemistry",
+          "multiplex immunohistochemistry"
+        ],
+        "n": 706
+      },
+      {
+        "type": "Platform",
+        "key": "imagingmasscytometry",
+        "forms": [
+          "Imaging Mass Cytometry",
+          "Imaging mass cytometry"
+        ],
+        "n": 624
+      },
+      {
+        "type": "Disease",
+        "key": "headandnecksquamouscellcarcinoma",
+        "forms": [
+          "head and neck squamous cell carcinoma",
+          "head-and-neck squamous cell carcinoma"
+        ],
+        "n": 167
+      },
+      {
+        "type": "Platform",
+        "key": "spatialmultiomicsunspecified",
+        "forms": [
+          "Spatial multi-omics (unspecified)",
+          "Spatial multiomics (unspecified)"
+        ],
+        "n": 158
+      },
+      {
+        "type": "Platform",
+        "key": "singlenucleusrnasequencingunspecified",
+        "forms": [
+          "Single nucleus RNA sequencing (unspecified)",
+          "Single-nucleus RNA sequencing (unspecified)"
+        ],
+        "n": 137
+      },
+      {
+        "type": "Platform",
+        "key": "singlenucleusrnasequnspecified",
+        "forms": [
+          "Single-nucleus RNA-seq (unspecified)",
+          "single-nucleus RNA-seq (unspecified)"
+        ],
+        "n": 120
+      },
+      {
+        "type": "AnalysisTask",
+        "key": "otherunsupervisedclustering",
+        "forms": [
+          "OTHER:Unsupervised Clustering",
+          "OTHER:Unsupervised clustering",
+          "OTHER:unsupervised clustering"
+        ],
+        "n": 99
+      },
+      {
+        "type": "AnalysisTask",
+        "key": "otherclustering",
+        "forms": [
+          "OTHER:Clustering",
+          "OTHER:clustering"
+        ],
+        "n": 94
+      },
+      {
+        "type": "Platform",
+        "key": "massspectrometryimaging",
+        "forms": [
+          "Mass Spectrometry Imaging",
+          "Mass spectrometry imaging"
+        ],
+        "n": 77
+      },
+      {
+        "type": "Method",
+        "key": "cibersort",
+        "forms": [
+          "CIBERSORT",
+          "Cibersort"
+        ],
+        "n": 70
+      },
+      {
+        "type": "AnalysisTask",
+        "key": "otherspatialtranscriptomicsprofiling",
+        "forms": [
+          "OTHER:Spatial Transcriptomics Profiling",
+          "OTHER:Spatial transcriptomics profiling",
+          "OTHER:spatial transcriptomics profiling"
+        ],
+        "n": 70
+      },
+      {
+        "type": "AnalysisTask",
+        "key": "othermoleculardocking",
+        "forms": [
+          "OTHER:Molecular Docking",
+          "OTHER:Molecular docking",
+          "OTHER:molecular docking"
+        ],
+        "n": 68
+      }
+    ],
+    "mention_keys": 14254,
+    "mention_keys_multi_surface": 2690,
+    "mention_surface_per_key": 2.7496842991441,
+    "fuzzy_threshold": 92,
+    "fuzzy_per_type": {
+      "AnalysisTask": {
+        "keys_compared": 2635,
+        "pairs": 301,
+        "digit_only_pairs": 0
+      },
+      "Dataset": {
+        "keys_compared": 1289,
+        "pairs": 27,
+        "digit_only_pairs": 6
+      },
+      "Disease": {
+        "keys_compared": 2871,
+        "pairs": 126,
+        "digit_only_pairs": 5
+      },
+      "Method": {
+        "keys_compared": 3714,
+        "pairs": 110,
+        "digit_only_pairs": 10
+      },
+      "Platform": {
+        "keys_compared": 1856,
+        "pairs": 332,
+        "digit_only_pairs": 9
+      },
+      "Tissue": {
+        "keys_compared": 972,
+        "pairs": 8,
+        "digit_only_pairs": 4
+      }
+    },
+    "fuzzy_pairs_total": 904
+  },
+  "estimate": [
+    {
+      "since": "全部",
+      "papers": 62309,
+      "cost_offpeak_cny": 188.094918945257,
+      "cost_peak_cny": 376.189837890514,
+      "cost_len_adj_cny": 187.84278204803078,
+      "abstract_len_ratio": 0.9931875145912409,
+      "hours_at_measured_rate": 2.5651146823146664
+    },
+    {
+      "since": "≥2018",
+      "papers": 60375,
+      "cost_offpeak_cny": 182.25666807876698,
+      "cost_peak_cny": 364.51333615753396,
+      "cost_len_adj_cny": 182.19171259293097,
+      "abstract_len_ratio": 0.9981887489346309,
+      "hours_at_measured_rate": 2.4854964602986405
+    },
+    {
+      "since": "≥2020",
+      "papers": 57751,
+      "cost_offpeak_cny": 174.33548386280532,
+      "cost_peak_cny": 348.67096772561064,
+      "cost_len_adj_cny": 174.56424337154658,
+      "abstract_len_ratio": 1.0066686758642225,
+      "hours_at_measured_rate": 2.37747256445063
+    },
+    {
+      "since": "≥2022",
+      "papers": 51009,
+      "cost_offpeak_cny": 153.98311191767826,
+      "cost_peak_cny": 307.9662238353565,
+      "cost_len_adj_cny": 154.73043969655708,
+      "abstract_len_ratio": 1.02466517938833,
+      "hours_at_measured_rate": 2.0999203137618774
+    },
+    {
+      "since": "≥2023",
+      "papers": 45560,
+      "cost_offpeak_cny": 137.53397594482192,
+      "cost_peak_cny": 275.06795188964384,
+      "cost_len_adj_cny": 138.53364653626886,
+      "abstract_len_ratio": 1.0369396828949269,
+      "hours_at_measured_rate": 1.87559782577567
+    },
+    {
+      "since": "≥2024",
+      "papers": 38594,
+      "cost_offpeak_cny": 116.50540534711276,
+      "cost_peak_cny": 233.0108106942255,
+      "cost_len_adj_cny": 117.68396431940026,
+      "abstract_len_ratio": 1.0514104598146878,
+      "hours_at_measured_rate": 1.5888240230023312
+    },
+    {
+      "since": "≥2025",
+      "papers": 29813,
+      "cost_offpeak_cny": 89.9978144170978,
+      "cost_peak_cny": 179.9956288341956,
+      "cost_len_adj_cny": 91.22667545354768,
+      "abstract_len_ratio": 1.0693932225925862,
+      "hours_at_measured_rate": 1.2273309477579026
+    },
+    {
+      "since": "≥2026",
+      "papers": 17485,
+      "cost_offpeak_cny": 52.78273857320481,
+      "cost_peak_cny": 105.56547714640962,
+      "cost_len_adj_cny": 53.81547780330196,
+      "abstract_len_ratio": 1.0994363101438283,
+      "hours_at_measured_rate": 0.7198162419597802
+    }
+  ]
+}

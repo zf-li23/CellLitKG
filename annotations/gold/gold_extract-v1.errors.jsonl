@@ -1,2 +1,37 @@
 {"pmid": "42687963", "errors": ["USES_PLATFORM: evidence not an exact substring: four spatial transcriptomics datasets (Table 2: MERFISH mous", "USES_PLATFORM: evidence not an exact substring: four spatial transcriptomics datasets (Table 2: MERFISH mous", "USES_PLATFORM: evidence not an exact substring: four spatial transcriptomics datasets (Table 2: MERFISH mous", "USES_PLATFORM: evidence not an exact substring: four spatial transcriptomics datasets (Table 2: MERFISH mous"]}
 {"pmid": "37961699", "errors": ["PERFORMS_TASK: evidence not an exact substring: precisely delineates cell type boundaries, and identifies ra", "PERFORMS_TASK: evidence not an exact substring: We simulate cell centers as uniformly random perturbation of"]}
+{"pmid": "35378748", "errors": ["e10: mention not in text: cell types ... were annotated"]}
+{"pmid": "36513651", "errors": ["USES_DATASET: evidence not an exact substring: we leveraged as reference the preprocessed public scRNA-seq "]}
+{"pmid": "35349708", "errors": ["PERFORMS_TASK: evidence not an exact substring: we selected genes with spatial variation using SPARK (11) wi", "USES_METHOD: evidence not an exact substring: we selected genes with spatial variation using SPARK (11) wi", "duplicate relation ('COMPARES', 'e1', 'e11')"]}
+{"pmid": "36879008", "errors": ["DeepSeek 调用失败（fulltext:36879008）：HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violati"]}
+{"pmid": "37410813", "errors": ["e15: mention not in text: cell-type colocalization"]}
+{"pmid": "38971915", "errors": ["STUDIES: evidence not an exact substring: we also validated ComSeg on an in-house experimental dataset"]}
+{"pmid": "37429865", "errors": ["USES_PLATFORM: evidence not an exact substring: measured with the Slide-seqV24 platform4"]}
+{"pmid": "39187683", "errors": ["PERFORMS_TASK: evidence not an exact substring: we used non-negative spatial factorization4 to construct 20 "]}
+{"pmid": "40662813", "errors": ["e14: mention not in text: human cerebral cortex"]}
+{"pmid": "41279640", "errors": ["PROPOSES: evidence not an exact substring: Here, we present MERFISH+, an enhanced version of Multiplexe"]}
+{"pmid": "40249782", "errors": ["USES_PLATFORM: evidence not an exact substring: The Visium CytAssist slide was placed on the Visium slide st"]}
+{"pmid": "42188057", "errors": ["e34: mention not in text: Moran's I", "PERFORMS_TASK: evidence not an exact substring: Moran's I was calculated for each cluster using a one-vs-res"]}
+{"pmid": "40236180", "errors": ["e13: bad Method.kind"]}
+{"pmid": "41896691", "errors": ["e3: bad Method.kind", "e4: bad Method.kind", "e5: bad Method.kind", "e6: bad Method.kind", "e7: bad Method.kind", "e8: bad Method.kind", "e9: bad Method.kind", "e10: bad Method.kind", "e11: bad Method.kind", "e12: bad Method.kind", "e13: bad Method.kind", "e14: bad Method.kind", "e15: bad Method.kind", "e16: bad Method.kind", "e17: bad Method.kind", "e18: bad Method.kind"]}
+{"pmid": "37862237", "errors": ["USES_DATASET: evidence not an exact substring: we compared the performance of these models with stVAE on th"]}
+{"pmid": "37275261", "errors": ["PERFORMS_TASK: evidence not an exact substring: 7-UP, a machine learning framework that can computationally "]}
+{"pmid": "37214923", "errors": ["PROPOSES: evidence not an exact substring: we split the cluster using an algorithm that we call Longest"]}
+{"pmid": "36959190", "errors": ["USES_PLATFORM: evidence not an exact substring: we applied the human pancreatic10, breast cancer12 IMC datas", "STUDIES: evidence not an exact substring: in breast cancer dataset, CD3, CD20, CD45, CD68, c-Myc, EGFR"]}
+{"pmid": "39095360", "errors": ["e12: bad Platform.modality"]}
+{"pmid": "41023784", "errors": ["USES_METHOD: evidence not an exact substring: the gene expression in each bin was further normalized by th"]}
+{"pmid": "41687601", "errors": ["USES_METHOD: evidence not an exact substring: The Cellpose CP model was trained and executed on individual"]}
+{"pmid": "42737743", "errors": ["PERFORMS_TASK: evidence not an exact substring: Biological identities were assigned using reference-based an"]}
+{"pmid": "35659756", "errors": ["e15: mention not in text: integrating spatial transcriptomics with single-cell transcr"]}
+{"pmid": "41286944", "errors": ["e26: mention not in text: The Cancer Genome Atlas (TCGA)"]}
+{"pmid": "35585605", "errors": ["e3: mention not in text: Spatial Transcriptomics (ST)"]}
+{"pmid": "40719080", "errors": ["e2: mention not in text: single-cell ATAC sequencing", "USES_PLATFORM: evidence not an exact substring: A total of 15 randomly selected embryos from three pregnant "]}
+{"pmid": "38854051", "errors": ["e13: bad Platform.modality", "e14: bad Platform.modality"]}
+{"pmid": "39541982", "errors": ["e16: bad Method.kind", "e17: bad Method.kind", "e18: bad Method.kind"]}
+{"pmid": "40518290", "errors": ["e1: bad Method.kind"]}
+{"pmid": "40206396", "errors": ["e15: mention not in text: The Cancer Genome Atlas (TCGA)"]}
+{"pmid": "40719154", "errors": ["DeepSeek 调用失败（fulltext:40719154）：HTTPSConnectionPool(host='api.deepseek.com', port=443): Max retries exceeded with url: /chat/completions (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violati"]}
+{"pmid": "42304499", "errors": ["USES_METHOD: evidence not an exact substring: using the GSEA function (Gene Set Enrichment Analysis) from "]}
+{"pmid": "41613532", "errors": ["USES_METHOD: evidence not an exact substring: single-sample Gene Set En En Enrichment Analysis (ssGSEA) im"]}
+{"pmid": "42163252", "errors": ["USES_METHOD: evidence not an exact substring: Cell–cell communication was analyzed using CellPhoneDB (v4.1", "PERFORMS_TASK: evidence not an exact substring: Cell–cell communication was analyzed using CellPhoneDB (v4.1"]}
+{"pmid": "38291743", "errors": ["USES_PLATFORM: evidence >300 chars", "USES_PLATFORM: evidence >300 chars", "USES_PLATFORM: evidence >300 chars"]}

@@ -312,6 +312,8 @@
 - 本文工具的**内部子模块**（SPACEL 的 Spoint/Splane/Scube）不单独成实体，只标主工具；子模块作为独立软件发布并单独评测时例外。
 - 宿主框架内嵌的新功能（SPATA2 中的新分析模块）：新功能是本文提出的 → PROPOSES 新功能 + 新功能 DERIVED_FROM(adopts_component) 宿主框架。
 
+- 综述（`category = Review`）不标 `USES_METHOD` / `USES_DATASET` / `PERFORMS_TASK` / `COMPARES`；综述覆盖的对象一律用 `COVERS`，引用他人 benchmark 的结论不算本文的 COMPARES（金标准抽检中综述的这些边精度仅 58%）。
+
 ### 10.6 Tissue
 疾病已隐含组织时不标 Tissue（v1 已有），**除非**论文同时测了正常组织作为研究对象（如"tumor and adjacent normal lung"→ 标 lung）。
 

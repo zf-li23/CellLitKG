@@ -33,6 +33,7 @@ ONTO = ROOT / "data" / "vocab" / "ontology_map.tsv"
 TRACKER_MAP = {"technology": ("USES_PLATFORM", "Platform"), "tags": ("PERFORMS_TASK", "AnalysisTask"),
                "biological_topic": ("STUDIES", "Topic")}
 CONF = {"high": 0.9, "medium": 0.6, "low": 0.3}
+REVIEW_DROP = {"USES_METHOD", "PERFORMS_TASK", "COMPARES", "USES_DATASET"}
 
 
 def key(s) -> str:
@@ -79,7 +80,12 @@ def from_jsonl(path: str, amap):
         a = rec.get("annotator") or {}
         source = f"{a.get('model')}|{a.get('prompt_version')}"
         ents = {e["id"]: e for e in rec.get("entities", [])}
+        is_review = rec.get("category") == "Review" or rec.get("category_tracker") == "Review"
         for r in rec.get("relations", []):
+            # 金标准抽检（reports/audit_gold_r2.md）：综述里"介绍/引用"的方法、任务、比较常被标成本文的使用，精度只有 58%；
+            # 综述只保留 USES_PLATFORM（schema v1 允许表示"覆盖了该技术"）、STUDIES 等
+            if is_review and r.get("type") in REVIEW_DROP:
+                continue
             t = ents.get(r.get("tail"))
             if not t:
                 continue

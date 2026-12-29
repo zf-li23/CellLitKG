@@ -115,9 +115,60 @@ class Snapshot:
         mat = vec.fit_transform([" ".join(docs[n][:200]) for n in self.nodes])
         self.tfidf = {n: mat[i] for i, n in enumerate(self.nodes)}
 
+    def set_vocab(self, min_node_deg):
+        """候选只在 T 年前至少出现在 min_node_deg 篇论文里的实体之间生成（DeepSeek 图谱长尾实体很多）。"""
+        self.vocab = {n for n in self.nodes if self.deg[n] >= min_node_deg}
+        self.by_type = collections.defaultdict(list)
+        for n in sorted(self.vocab):
+            self.by_type[ntype(n)].append(n)
+
+    def space_size(self, mode):
+        bt = self.by_type
+        if mode == "pair":
+            sizes = [len(v) for v in bt.values()]
+            return (sum(sizes) ** 2 - sum(x * x for x in sizes)) // 2
+        ctx = sum(len(bt.get(t, [])) for t in CONTEXT_TYPES)
+        return len(bt.get("Platform", [])) * len(bt.get("AnalysisTask", [])) * ctx
+
+    def in_vocab(self, c):
+        return all(n in self.vocab for n in c)
+
     def candidates(self, mode):
-        allc = set(combos(self.nodes, mode))
+        allc = set(combos(sorted(self.vocab), mode))
         return sorted(allc - self.seen[mode])
+
+    def sample_negatives(self, mode, k, exclude, rng, weighted=True):
+        """候选空间太大时随机抽负例（拒绝采样），不枚举全集。
+        weighted=True：每个位置的实体按度数加权抽取，使负例的流行度分布接近正例；
+        均匀抽取时负例几乎全是冷门实体的组合，流行度基线就能轻松分开（AUROC 虚高到 0.96）。"""
+        bt = self.by_type
+        out = set()
+        pw = {t: np.array([self.deg[n] for n in v], float) for t, v in bt.items()}
+        pw = {t: w / w.sum() for t, w in pw.items() if len(w)}
+
+        def pick(nodes, t):
+            return nodes[rng.choice(len(nodes), p=pw[t])] if weighted else nodes[rng.integers(len(nodes))]
+        if mode == "pair":
+            types = [t for t in sorted(bt, key=TYPE_ORDER.index) if bt[t]]
+            w = np.array([len(bt[t]) for t in types], float)
+        else:
+            ctx = [n for t in CONTEXT_TYPES for n in bt.get(t, [])]
+            cw = np.array([self.deg[n] for n in ctx], float)
+            cw /= cw.sum()
+        tries = 0
+        while len(out) < k and tries < 50 * k:
+            tries += 1
+            if mode == "pair":
+                i, j = rng.choice(len(types), 2, replace=False, p=w / w.sum())
+                t1, t2 = sorted([types[i], types[j]], key=TYPE_ORDER.index)
+                c = (pick(bt[t1], t1), pick(bt[t2], t2))
+            else:
+                c = (pick(bt["Platform"], "Platform"), pick(bt["AnalysisTask"], "AnalysisTask"),
+                     ctx[rng.choice(len(ctx), p=cw)] if weighted else ctx[rng.integers(len(ctx))])
+            if c in self.seen[mode] or c in exclude:
+                continue
+            out.add(c)
+        return out
 
     def pair_feats(self, a, b):
         da, db = self.deg[a], self.deg[b]
@@ -173,14 +224,26 @@ def metrics(y, s, ks):
     return out
 
 
-def build_xy(snap, papers, mode, min_support, max_cands, rng):
-    cands = snap.candidates(mode)
-    if max_cands and len(cands) > max_cands:  # 三元组候选太多时随机下采样负例，但保留全部正例
-        y_all, _ = labels(papers, snap.T, mode, cands, min_support)
-        pos = [c for c, y in zip(cands, y_all) if y]
-        neg = [c for c, y in zip(cands, y_all) if not y]
-        neg = [neg[i] for i in rng.choice(len(neg), max_cands - len(pos), replace=False)]
-        cands = sorted(pos + neg)
+def build_xy(snap, papers, mode, min_support, max_cands, rng, min_node_deg=1, neg="degree"):
+    snap.set_vocab(min_node_deg)
+    total = snap.space_size(mode)
+    if max_cands and total > 3 * max_cands:
+        # 候选空间太大：正例全部保留，负例随机拒绝采样（AP 受采样比例影响，报告里给出基线正例率）
+        nxt = papers[(papers.year == snap.T + 1) & (papers.cat != "Review")]
+        cnt = collections.Counter()
+        for r in nxt.itertuples():
+            cnt.update(c for c in set(combos([n for n in r.nodes if n in snap.vocab], mode)) if c not in snap.seen[mode])
+        pos = {c for c, v in cnt.items() if v >= min_support}
+        neg = snap.sample_negatives(mode, max(0, max_cands - len(pos)), pos | set(cnt), rng, neg == "degree")
+        cands = sorted(pos | neg)
+    else:
+        cands = snap.candidates(mode)
+        if max_cands and len(cands) > max_cands:
+            y_all, _ = labels(papers, snap.T, mode, cands, min_support)
+            pos = [c for c, y in zip(cands, y_all) if y]
+            neg = [c for c, y in zip(cands, y_all) if not y]
+            neg = [neg[i] for i in rng.choice(len(neg), max(0, max_cands - len(pos)), replace=False)]
+            cands = sorted(pos + neg)
     y, n_unseen = labels(papers, snap.T, mode, cands, min_support)
     X = pd.DataFrame([snap.feats(c) for c in cands])
     return cands, X, y, n_unseen
@@ -195,6 +258,10 @@ def main():
     ap.add_argument("--mode", nargs="+", default=["pair", "triple"])
     ap.add_argument("--min-support", type=int, default=1)
     ap.add_argument("--max-cands", type=int, default=60000)
+    ap.add_argument("--neg-sampling", choices=["degree", "uniform"], default="degree",
+                    help="候选空间太大需要抽负例时的抽法（只在空间 > 3×max-cands 时生效）")
+    ap.add_argument("--min-node-deg", type=int, default=1,
+                    help="候选组合中的实体在 T 年前至少出现在多少篇论文里（DeepSeek 图谱建议 5）")
     ap.add_argument("--corpus", default=str(CORPUS))
     args = ap.parse_args()
     rng = np.random.default_rng(0)
@@ -204,7 +271,7 @@ def main():
     print(f"论文 {len(papers)} 篇；年份 {papers.year.min()}–{papers.year.max()}")
 
     results, lines = [], [f"# 前沿预测：{args.name}", "",
-                          f"- 图谱 `{args.kg}`，来源 {args.source or '全部'}；最小支持度 {args.min_support}；"
+                          f"- 图谱 `{args.kg}`，来源 {args.source or '全部'}；最小支持度 {args.min_support}；实体最小出现篇数 {args.min_node_deg}；负例抽法 {args.neg_sampling}（仅候选空间过大时）；"
                           f"逻辑回归用 T-1 → T 训练，在 T → T+1 上测试。", ""]
     snaps = {}
     for T in sorted(set(args.splits) | {t - 1 for t in args.splits}):
@@ -212,8 +279,8 @@ def main():
     for mode in args.mode:
         ks = [50, 100, 500] if mode == "pair" else [100, 500, 2000]
         for T in args.splits:
-            ctr, Xtr, ytr, _ = build_xy(snaps[T - 1], papers, mode, args.min_support, args.max_cands, rng)
-            cte, Xte, yte, n_unseen = build_xy(snaps[T], papers, mode, args.min_support, args.max_cands, rng)
+            ctr, Xtr, ytr, _ = build_xy(snaps[T - 1], papers, mode, args.min_support, args.max_cands, rng, args.min_node_deg, args.neg_sampling)
+            cte, Xte, yte, n_unseen = build_xy(snaps[T], papers, mode, args.min_support, args.max_cands, rng, args.min_node_deg, args.neg_sampling)
             untyped = [c for c in Xte.columns if not c.startswith("t_") and c != "pa3"] + (["pa3"] if mode == "triple" else [])
             typed = list(Xte.columns)
             scorers = {

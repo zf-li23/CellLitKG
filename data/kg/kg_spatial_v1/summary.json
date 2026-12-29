@@ -1,0 +1,28 @@
+{
+  "sources": [
+    "tracker",
+    "annotations/deepseek_abstract/spatial_all_extract-v1-none.jsonl"
+  ],
+  "n_papers": 18954,
+  "n_paper_entity_edges": 159438,
+  "n_entity_relations": 923,
+  "entities_by_type": {
+    "Method": 4074,
+    "Disease": 2874,
+    "AnalysisTask": 2582,
+    "Platform": 1897,
+    "Dataset": 1325,
+    "Tissue": 1007,
+    "Topic": 17
+  },
+  "edges_by_rel": {
+    "PERFORMS_TASK": 72962,
+    "STUDIES": 42142,
+    "USES_PLATFORM": 34551,
+    "USES_METHOD": 3589,
+    "PROPOSES": 3409,
+    "USES_DATASET": 2508,
+    "PRODUCES_DATASET": 273,
+    "COMPARES": 4
+  }
+}
