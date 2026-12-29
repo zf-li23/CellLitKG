@@ -12,7 +12,7 @@
 
 ## 2. 数据规模
 
-- 去重后的 COMPARES 边按来源：{'金标准(DeepSeek全文)': 738, '图谱(DeepSeek摘要全量)': 721, '银标准(Claude摘要)': 55}；category=Benchmark 的论文中有 COMPARES 的共 78 篇。
+- 去重后的 COMPARES 边按来源：{'金标准(DeepSeek全文)': 738, '图谱(DeepSeek摘要全量)': 693, '银标准(Claude摘要)': 55}；category=Benchmark 的论文中有 COMPARES 的共 78 篇。
 - 自报“X 优于 Y”的方法对：691 对（来自 273 篇论文）。
 - Benchmark 判定分布：{'无独立证据': 690, '一致': 1}
 - 第三方判定分布：{'无独立证据': 689, '一致': 2}

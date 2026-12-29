@@ -16,10 +16,10 @@
 
 | 模型 | 图谱论文数 | 银标准论文数 | 金标准论文数 | 备注 | 任一 |
 |---|---|---|---|---|---|
-| cell2location | 20 | 7 | 26 |  | 53 |
+| cell2location | 18 | 7 | 26 |  | 51 |
 | X-Cell | 13 | 0 | 3 | 语料中为 xCell（免疫浸润反卷积工具） | 16 |
 | scVI | 2 | 1 | 13 |  | 16 |
-| scGPT | 4 | 2 | 8 |  | 14 |
+| scGPT | 3 | 2 | 8 |  | 13 |
 | Geneformer | 3 | 2 | 4 |  | 9 |
 | gimVI | 2 | 2 | 5 |  | 9 |
 | ST-Align | 2 | 1 | 5 | 语料中为 STalign（空间配准工具） | 8 |
@@ -28,27 +28,27 @@
 | stFormer | 2 | 2 | 0 | 语料中混有同名的 STFormer 模型 | 4 |
 | STPath | 2 | 1 | 1 |  | 4 |
 | STORM | 4 | 0 | 0 | 语料中多为 STORM 超分辨显微或同名空间方法 | 4 |
-| OmiCLIP | 3 | 1 | 0 |  | 4 |
-| KRONOS | 1 | 1 | 1 |  | 3 |
 | scTranslator | 2 | 1 | 0 |  | 3 |
 | GeneCompass | 1 | 1 | 1 |  | 3 |
 | GenePT | 1 | 1 | 1 |  | 3 |
-| scBERT | 1 | 1 | 0 |  | 2 |
-| Novae | 1 | 1 | 0 |  | 2 |
-| SpatialFusion | 1 | 1 | 0 |  | 2 |
-| UCE | 0 | 1 | 1 |  | 2 |
+| OmiCLIP | 2 | 1 | 0 |  | 3 |
 | totalVI | 0 | 0 | 2 |  | 2 |
-| C2S-Scale | 0 | 0 | 1 |  | 1 |
+| SpatialFusion | 1 | 1 | 0 |  | 2 |
+| Novae | 1 | 1 | 0 |  | 2 |
+| KRONOS | 0 | 1 | 1 |  | 2 |
+| UCE | 0 | 1 | 1 |  | 2 |
 | BERT | 1 | 0 | 0 |  | 1 |
-| Enformer | 1 | 0 | 0 |  | 1 |
+| C2S-Scale | 0 | 0 | 1 |  | 1 |
 | CellPLM | 0 | 0 | 1 |  | 1 |
+| Enformer | 1 | 0 | 0 |  | 1 |
+| Gigapath | 0 | 0 | 1 |  | 1 |
 | SATURN | 0 | 0 | 1 |  | 1 |
 | Performer | 1 | 0 | 0 |  | 1 |
 | Cell2Sentence | 0 | 0 | 1 |  | 1 |
-| Gigapath | 0 | 0 | 1 |  | 1 |
-| Seurat v4 | 0 | 0 | 1 |  | 1 |
 | SToFM | 0 | 0 | 1 |  | 1 |
+| Seurat v4 | 0 | 0 | 1 |  | 1 |
 | scFoundation | 0 | 1 | 0 |  | 1 |
+| scBERT | 0 | 1 | 0 |  | 1 |
 | scCello | 0 | 0 | 1 |  | 1 |
 
 
